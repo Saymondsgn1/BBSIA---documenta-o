@@ -131,7 +131,7 @@ export const ChapterSectionBody: React.FC<{
             return (
               <a
                 key={idx}
-                href="https://www.figma.com/board/W6o3gmlsSsaV75embF0xoj/Transpar%C3%AAnc.IA-Arquitetura-da-Informa%C3%A7%C3%A3o?t=DY1RSdY0Lok7BOvb-6"
+                href="https://www.figma.com/board/WfqNYMU8kxBgkwqw8TKTwZ/Arquitetura-da-informa%C3%A7%C3%A3o-BBSIA?t=paDCrMR58Uhradpy-6"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-[8px] bg-[#EDF5FF] px-4 py-3 font-rawline font-semibold text-[15px] text-[#1351B4] hover:underline hover:bg-[#D4E5FF]/60 active:bg-[#D4E5FF] transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
