@@ -1,0 +1,845 @@
+{
+  "n": "02 · Arquitetura e navegação",
+  "k": [
+    "REVISÃO 16.11.2026",
+    {
+      "n": "Abertura, legenda e índice",
+      "k": [
+        {
+          "n": "Abertura",
+          "k": [
+            {
+              "n": "Título e síntese",
+              "k": [
+                {
+                  "n": "Frame 2",
+                  "k": [
+                    {
+                      "n": "Frame 1",
+                      "k": [
+                        "Arquitetura e navegação",
+                        "Mapa do portal, rotas, fluxos e critérios para conectar problemas públicos a soluções, recursos e oportunidades de participação."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Arara 3 - Soluções de IA",
+              "img": "10058:21034",
+              "w": 364,
+              "h": 214
+            }
+          ]
+        },
+        {
+          "n": "Como ler",
+          "k": [
+            {
+              "n": "OBSERVADO",
+              "k": [
+                "OBSERVADO",
+                "Páginas, rótulos e links presentes nas fontes públicas consultadas."
+              ]
+            },
+            {
+              "n": "PROPOSTO",
+              "k": [
+                "PROPOSTO",
+                "Regras de experiência e critérios de aceite para evolução do produto."
+              ]
+            },
+            {
+              "n": "A VALIDAR",
+              "k": [
+                "A VALIDAR",
+                "Comportamentos dinâmicos e hipóteses que exigem teste funcional ou pesquisa."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Neste capítulo",
+          "k": [
+            "Conteúdo",
+            {
+              "n": "Índice",
+              "k": [
+                "01 · Como o banco se organiza",
+                "02 · Camadas e orientação",
+                "03 · Fluxos"
+              ]
+            },
+            {
+              "n": "Índice",
+              "k": [
+                "04 · Participação sem ambiguidade",
+                "05 · Vocabulário, busca e estados",
+                "06· Acessibilidade e critérios de aceite"
+              ]
+            },
+            {
+              "n": "Índice",
+              "k": [
+                "07 · Decisões e próximos ajustes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "01 · Como o banco se organiza",
+      "k": [
+        "01 · Como o banco se organiza",
+        "A arquitetura combina acervos de descoberta, conteúdo de aprendizado e portas de participação. O mapa abaixo agrupa os destinos para leitura da documentação; esses quatro grupos não representam novos menus ou novas páginas do site.",
+        "Clique aqui para acessar a arquitetura da informação/sitemap completo do BBSIA",
+        {
+          "n": "Frame 3",
+          "k": [
+            {
+              "n": "Sitemap visual • agrupamento analítico",
+              "k": [
+                {
+                  "n": "Raiz",
+                  "k": [
+                    {
+                      "n": "Início · /",
+                      "k": [
+                        "Início",
+                        "Entradas por busca, acervo e participação"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Grupos de destinos",
+                  "k": [
+                    {
+                      "n": "01 / EXPLORAR",
+                      "k": [
+                        "01 / EXPLORAR",
+                        {
+                          "n": "Soluções de IA",
+                          "k": [
+                            "Soluções de IA",
+                            "/catalogo"
+                          ]
+                        },
+                        {
+                          "n": "Recursos reutilizáveis",
+                          "k": [
+                            "Recursos reutilizáveis",
+                            "/fundacao"
+                          ]
+                        },
+                        {
+                          "n": "Dados para IA",
+                          "k": [
+                            "Dados para IA",
+                            "/prontidao"
+                          ]
+                        },
+                        {
+                          "n": "Modelos abertos",
+                          "k": [
+                            "Modelos abertos",
+                            "/modelos"
+                          ]
+                        },
+                        {
+                          "n": "Prompts",
+                          "k": [
+                            "Prompts",
+                            "/prompts"
+                          ]
+                        },
+                        {
+                          "n": "Judiciário",
+                          "k": [
+                            "Judiciário",
+                            "/judiciario"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "02 / APRENDER",
+                      "k": [
+                        "02 / APRENDER",
+                        {
+                          "n": "Capacitação",
+                          "k": [
+                            "Capacitação",
+                            "/capacitacao"
+                          ]
+                        },
+                        {
+                          "n": "Notícias",
+                          "k": [
+                            "Notícias",
+                            "/noticias"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "03 / PARTICIPAR",
+                      "k": [
+                        "03 / PARTICIPAR",
+                        {
+                          "n": "Desafios públicos",
+                          "k": [
+                            "Desafios públicos",
+                            "/desafios"
+                          ]
+                        },
+                        {
+                          "n": "Problemas públicos",
+                          "k": [
+                            "Problemas públicos",
+                            "/problemas-publicos"
+                          ]
+                        },
+                        {
+                          "n": "Ideias públicas",
+                          "k": [
+                            "Ideias públicas",
+                            "/ideias-publicas"
+                          ]
+                        },
+                        {
+                          "n": "Compartilhar solução",
+                          "k": [
+                            "Compartilhar solução",
+                            "/contribuir"
+                          ]
+                        },
+                        {
+                          "n": "Enviar problema / ideia",
+                          "k": [
+                            "Enviar problema / ideia",
+                            "/problemas · /ideias"
+                          ]
+                        },
+                        {
+                          "n": "Sugestões / voluntariado",
+                          "k": [
+                            "Sugestões / voluntariado",
+                            "/sugerir · /voluntarios"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "04 / ENTENDER",
+                      "k": [
+                        "04 / ENTENDER",
+                        {
+                          "n": "Como funciona",
+                          "k": [
+                            "Como funciona",
+                            "/como-funciona"
+                          ]
+                        },
+                        {
+                          "n": "Como contamos",
+                          "k": [
+                            "Como contamos",
+                            "/numeros"
+                          ]
+                        },
+                        {
+                          "n": "Ética e LGPD",
+                          "k": [
+                            "Ética e LGPD",
+                            "/etica-e-lgpd"
+                          ]
+                        },
+                        {
+                          "n": "Privacidade",
+                          "k": [
+                            "Privacidade",
+                            "/privacidade"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Notas de documentação",
+              "k": [
+                {
+                  "n": "Leitura do produto",
+                  "k": [
+                    "Leitura do produto",
+                    "O contexto institucional enfatiza o problema público e o reaproveitamento de iniciativas. Para a navegação, isso implica oferecer entradas por tarefa e tema, além de nomes técnicos. Fonte: Ibict, anúncio do BBSIA [R1]."
+                  ]
+                },
+                {
+                  "n": "Limites desta análise",
+                  "k": [
+                    "Limites desta análise",
+                    "Levantamento documental das páginas e links públicos em 16/11/2026. Não houve teste com participantes, envio de formulários ou validação de leitor de tela. Estados dinâmicos, retorno, mobile e persistência estão sinalizados como critérios a verificar."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "02 · Camadas e orientação",
+      "k": [
+        "02 · Camadas e orientação",
+        "Cada camada responde a uma pergunta diferente: onde posso ir, onde estou, o que posso fazer aqui e como retorno ao contexto anterior.",
+        {
+          "n": "Tabela • 02 · Camadas e orientação",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Camada",
+                "Evidência no site",
+                "Diretriz de navegação"
+              ]
+            },
+            {
+              "n": "Global",
+              "k": [
+                "Global",
+                "Header com 9 destinos, incluindo Início; ações de solução e voluntariado.",
+                "Manter ordem e nomes estáveis. O item ativo deve ser perceptível além da cor."
+              ]
+            },
+            {
+              "n": "Local",
+              "k": [
+                "Local",
+                "Desafios públicos, Problemas públicos e Ideias formam uma navegação entre páginas relacionadas.",
+                "Diferenciar mudança de página de filtros na mesma lista. Conservar o contexto do conjunto."
+              ]
+            },
+            {
+              "n": "Por tarefa",
+              "k": [
+                "Por tarefa",
+                "Recursos apresenta categorias de esforço e alternância Grade / Lista.",
+                "Separar categoria, apresentação e busca. Cada controle deve comunicar o que altera."
+              ]
+            },
+            {
+              "n": "Contextual",
+              "k": [
+                "Contextual",
+                "Links para sugerir, compartilhar e consultar critérios próximos ao conteúdo.",
+                "Usar verbos que antecipem a ação e o destino. Não misturar inscrição com consulta."
+              ]
+            },
+            {
+              "n": "Institucional",
+              "k": [
+                "Institucional",
+                "Rodapé distribui Páginas, Participe, Sobre e Contato.",
+                "Garantir alternativa de acesso a informações institucionais e participação."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Hierarquia e histórico são relações diferentes",
+              "k": [
+                "Hierarquia e histórico são relações diferentes",
+                "Breadcrumb orienta a posição no acervo. “Voltar aos resultados” recupera o percurso anterior. Proposta: oferecer ambos no detalhe quando forem úteis, sem transformar o breadcrumb em histórico de cliques. "
+              ]
+            },
+            {
+              "n": "Exemplo de especificação • proposta",
+              "k": [
+                "Exemplo de especificação • proposta",
+                "Posição: Início › Soluções de IA › Nome da solução.\nRetorno contextual: ← Voltar aos resultados.\nEntrada por link direto: retorno seguro para Soluções de IA, mesmo sem busca anterior."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "04 · Percursos de descoberta",
+      "k": [
+        "03 · Fluxos",
+        "Os fluxos combinam entradas e destinos observados com regras propostas de recuperação. As decisões de interface indicadas como proposta devem ser validadas antes do handoff.",
+        {
+          "n": "Fluxo F01 • descoberta e recuperação",
+          "k": [
+            "F01  /  DA INTENÇÃO AO PRÓXIMO PASSO",
+            {
+              "n": "Entrada e exploração",
+              "k": [
+                {
+                  "n": "Entrada",
+                  "k": [
+                    "Entrada",
+                    "Início / catálogo\nDefinir a necessidade"
+                  ]
+                },
+                {
+                  "n": "Consulta",
+                  "k": [
+                    "Consulta",
+                    "Buscar e filtrar\nLer o escopo da busca"
+                  ]
+                },
+                {
+                  "n": "Decisão",
+                  "k": [
+                    "Decisão",
+                    "Há item relevante?\nAvaliar correspondência"
+                  ]
+                }
+              ]
+            },
+            "Entrada → Consulta → Decisão",
+            {
+              "n": "Resultados da decisão",
+              "k": [
+                {
+                  "n": "SIM  ↓  Explorar detalhe",
+                  "k": [
+                    "SIM: Explorar detalhe",
+                    "Abrir item → avaliar contexto → acessar fonte.\n\nRetorno proposto: recuperar a lista com o estado anterior."
+                  ]
+                },
+                {
+                  "n": "NÃO  ↓  Recuperar a busca",
+                  "k": [
+                    "NÃO: Recuperar a busca",
+                    "Revisar termo → remover filtros → tentar novamente.\n\nPersistindo a necessidade: oferecer acesso para registrar um problema."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "F01 • Encontrar e avaliar uma solução",
+              "k": [
+                "F01 • Encontrar e avaliar uma solução",
+                "Entrada pelo catálogo ou pela busca → explicitar o escopo consultado → ler os resultados → abrir um detalhe → avaliar contexto, responsável e acesso → seguir para a fonte. Se não houver correspondência, manter a consulta editável e oferecer revisão dos filtros. A recuperação é uma proposta, não um resultado de teste."
+              ]
+            },
+            {
+              "n": "F02 • Encontrar um recurso para uma tarefa",
+              "k": [
+                "F02 • Encontrar um recurso para uma tarefa",
+                "Em recursos reutilizáveis /fundacao, escolher o esforço compatível com a equipe: instalar, conectar, desenvolver ou estudar. Grade / Lista modifica a apresentação; categoria restringe o conjunto. Proposta: manter termo e categoria ao alternar apresentação, inclusive após recarregar a página."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "F03 • Usar um prompt",
+              "k": [
+                "F03 • Usar um prompt",
+                "Buscar a tarefa em /prompts → abrir o prompt → ler instruções → copiar → adaptar os campos → revisar o resultado na ferramenta autorizada. A cópia exige feedback perceptível; falha de cópia deve permitir seleção manual. Não afirmar integração ou execução de IA dentro do banco."
+              ]
+            },
+            {
+              "n": "F04 • Aprender ou acompanhar notícias",
+              "k": [
+                "F04 • Aprender ou acompanhar notícias",
+                "Escolher tema → comparar o resumo e a origem → acessar a instituição ou órgão. O ponto de conclusão no BBSIA é o encaminhamento informado. Matrícula, certificado e leitura integral pertencem ao destino externo; não devem parecer funcionalidades internas."
+              ]
+            }
+          ]
+        },
+        "Fluxo completo na seção 03 · Busca, catálogo e detalhes *"
+      ]
+    },
+    {
+      "n": "05 · Participação sem ambiguidade",
+      "k": [
+        "04 · Participação sem ambiguidade",
+        "A decisão inicial depende do que a pessoa já tem. A documentação precisa preservar a diferença entre publicar uma demanda, propor um caminho e compartilhar uma solução existente.",
+        {
+          "n": "Árvore de escolha de contribuição",
+          "k": [
+            "O QUE VOCÊ QUER COMPARTILHAR?",
+            {
+              "n": "Três portas de entrada",
+              "k": [
+                {
+                  "n": "Já existe uma solução",
+                  "k": [
+                    "Já existe uma solução",
+                    "Solução + endereço de acesso\n↓\nCompartilhar solução\n/contribuir"
+                  ]
+                },
+                {
+                  "n": "Existe uma necessidade",
+                  "k": [
+                    "Existe uma necessidade",
+                    "Problema público a resolver\n↓\nInscrever problema\n/problemas"
+                  ]
+                },
+                {
+                  "n": "Existe uma proposta",
+                  "k": [
+                    "Existe uma proposta",
+                    "Ideia ainda sem solução pronta\n↓\nCompartilhar ideia\n/ideias"
+                  ]
+                }
+              ]
+            },
+            "Encaminhamento documentado pelo banco: envio → triagem → avaliação / encaminhamento → decisão de publicação quando aplicável. O envio não equivale à publicação."
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Solução • /contribuir",
+              "k": [
+                "Solução • /contribuir",
+                "Para uma iniciativa existente com endereço de acesso. A página oferece seis etapas: Identificação, Problema, Solução, Uso, Governança e Fechamento. São entradas locais no formulário; não há evidência suficiente para descrevê-las como seis telas independentes."
+              ]
+            },
+            {
+              "n": "Problema • /problemas",
+              "k": [
+                "Problema • /problemas",
+                "Para registrar uma necessidade pública. Consultar /problemas-publicos é uma tarefa distinta de inscrever um novo problema. Na listagem, o detalhe ajuda a conectar a demanda a ideias ou soluções."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Ideia • /ideias",
+              "k": [
+                "Ideia • /ideias",
+                "Para uma proposta ainda sem solução pronta. A listagem /ideias-publicas é separada do envio. Na consulta, não havia ideias publicadas e o portal oferecia uma chamada para contribuir; é um estado de acervo vazio, não um erro de busca."
+              ]
+            },
+            {
+              "n": "Sugestão e voluntariado",
+              "k": [
+                "Sugestão e voluntariado",
+                "/sugerir recebe indicações; /voluntarios apresenta os papéis de revisor e embaixador. Proposta: carregar o contexto da chamada de origem e permitir alterá-lo conscientemente, sem obrigar a pessoa a repetir a escolha."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Após o envio • validar com a equipe",
+              "k": [
+                "Após o envio • validar com a equipe",
+                "A confirmação deve informar recebimento, próximo passo e canal de contato, sem prometer publicação imediata. Em erro, preservar os dados preenchidos e orientar a correção. Não foi realizado envio real nesta análise."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "06 · Vocabulário, busca e estados",
+      "k": [
+        "05 · Vocabulário, busca e estados",
+        "Uma arquitetura compreensível depende de nomes consistentes e de respostas claras quando a navegação não segue o caminho ideal.",
+        {
+          "n": "Tabela • 06 · Vocabulário, busca e estados",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Distinção",
+                "Proposta",
+                "Como verificar"
+              ]
+            },
+            {
+              "n": "Solução × recurso × modelo",
+              "k": [
+                "Solução × recurso × modelo",
+                "Explicar o uso esperado com exemplos de tarefa. Modelo também aparece como tipo de ativo no catálogo; evitar a impressão de duplicação sem contexto.",
+                "Tree test com tarefas reais; registrar primeira escolha e desvios."
+              ]
+            },
+            {
+              "n": "Recursos × Dados para IA",
+              "k": [
+                "Recursos × Dados para IA",
+                "Recursos apoia o reaproveitamento; Dados detalha condições de uso de bases. Explicar a relação onde houver sobreposição.",
+                "Pedir que a pessoa encontre uma API e depois avalie uma base para IA."
+              ]
+            },
+            {
+              "n": "Desafios × problemas × ideias",
+              "k": [
+                "Desafios × problemas × ideias",
+                "Desafio: oportunidade publicada. Problema: necessidade registrada. Ideia: caminho proposto. Usar esses termos de modo consistente.",
+                "Testar escolha de destino para consultar, inscrever e responder."
+              ]
+            },
+            {
+              "n": "Busca geral × busca local",
+              "k": [
+                "Busca geral × busca local",
+                "Nomear o conjunto pesquisado. Ao mudar de acervo, informar se a consulta foi mantida ou reiniciada.",
+                "Comparar a mesma tarefa na home e em cada acervo."
+              ]
+            },
+            {
+              "n": "Filtro × ordenação × visualização",
+              "k": [
+                "Filtro × ordenação × visualização",
+                "Filtro altera o conjunto; ordenação altera a sequência; visualização altera o formato. Não assumir ordenação onde não foi observada.",
+                "Combinar termo e categoria; alternar Grade / Lista e retornar."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Sem resultados • proposta",
+              "k": [
+                "Sem resultados • proposta",
+                "Mostrar a consulta, explicar que os critérios não encontraram itens e manter edição disponível. Oferecer remover filtros individualmente, limpar filtros ou ampliar termos. Diferenciar “sem resultados” de falha de carregamento."
+              ]
+            },
+            {
+              "n": "Carregamento e falha • proposta",
+              "k": [
+                "Carregamento e falha • proposta",
+                "Informar atualização sem apagar o contexto. Em falha, manter a consulta e oferecer Tentar novamente. Uma rota inexistente precisa oferecer saída para o acervo ou Início; um item removido não deve gerar um ciclo de retorno."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Retorno e URL • proposta",
+              "k": [
+                "Retorno e URL • proposta",
+                "Persistir termo, filtros, página e apresentação quando aplicáveis. Alterar filtro deve voltar à primeira página. Voltar do detalhe deve restaurar a seleção e, quando possível, o ponto da lista. O parâmetro retorno observado é indício de contexto, não comprovação de persistência completa."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "07 · Acessibilidade e critérios de aceite",
+      "k": [
+        "06 · Acessibilidade e critérios de aceite",
+        "Checklist de validação para os fluxos documentados. Estes itens são requisitos propostos; esta análise não certifica conformidade nem apresenta resultados de testes de acessibilidade.",
+        {
+          "n": "Tabela • 07 · Acessibilidade e critérios de aceite",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Cenário",
+                "Resultado esperado",
+                "Evidência a registrar"
+              ]
+            },
+            {
+              "n": "Entrar por uma URL interna",
+              "k": [
+                "Entrar por uma URL interna",
+                "Título identifica o conteúdo; posição e saída são claras sem passagem pela home.",
+                "URL, título, breadcrumb e destino de retorno."
+              ]
+            },
+            {
+              "n": "Navegar só pelo teclado",
+              "k": [
+                "Navegar só pelo teclado",
+                "Acesso ao conteúdo, menu, busca e filtros; foco visível; ordem coerente; ausência de bloqueio.",
+                "Vídeo curto e sequência de foco."
+              ]
+            },
+            {
+              "n": "Abrir menu ou filtros em mobile",
+              "k": [
+                "Abrir menu ou filtros em mobile",
+                "Controle informa aberto/fechado; fechamento devolve o foco; conteúdo e ações continuam acessíveis.",
+                "Teste em tela estreita, zoom e teclado."
+              ]
+            },
+            {
+              "n": "Aplicar busca e filtros",
+              "k": [
+                "Aplicar busca e filtros",
+                "Resumo dos critérios e contagem correspondem à lista; atualizações são anunciadas quando necessárias.",
+                "Consulta, filtros, quantidade e anúncio observado."
+              ]
+            },
+            {
+              "n": "Ir ao detalhe e voltar",
+              "k": [
+                "Ir ao detalhe e voltar",
+                "Contexto anterior restaurado ou limitação comunicada; sem repetir toda a tarefa.",
+                "Estado antes/depois e URL."
+              ]
+            },
+            {
+              "n": "Acionar um link externo",
+              "k": [
+                "Acionar um link externo",
+                "Destino e abertura de nova aba, quando houver, são compreensíveis antes do clique.",
+                "Nome acessível do link e comportamento."
+              ]
+            },
+            {
+              "n": "Corrigir um formulário",
+              "k": [
+                "Corrigir um formulário",
+                "Erro identifica o campo, explica correção e mantém valores; foco permite localizar o problema.",
+                "Mensagem, posição do foco e dados preservados."
+              ]
+            },
+            {
+              "n": "Copiar um prompt",
+              "k": [
+                "Copiar um prompt",
+                "Sucesso/falha é comunicado de forma perceptível; existe alternativa quando a cópia não funciona.",
+                "Feedback visual e anúncio assistivo."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Pesquisa recomendada",
+              "k": [
+                "Pesquisa recomendada",
+                "Aplicar tree testing para categorias e rótulos; teste de primeiro clique para entradas; teste moderado para busca, retorno e contribuição. Incluir servidores com diferentes níveis de familiaridade com IA e pessoas que usem tecnologias assistivas. Amostra e recrutamento ainda devem ser definidos."
+              ]
+            },
+            {
+              "n": "Métricas sem números inventados",
+              "k": [
+                "Métricas sem números inventados",
+                "Medir sucesso por tarefa, primeiro clique correto, desvios, necessidade de ajuda e entendimento do destino externo. Registrar contexto e gravidade de cada dificuldade. Metas e resultados só devem entrar na documentação após alinhamento e coleta."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "08 · Decisões e próximos ajustes",
+      "k": [
+        "07 · Decisões e próximos ajustes",
+        "Prioridades sugeridas pela leitura da estrutura, sem atribuir gravidade de usabilidade a problemas que ainda não foram testados.",
+        {
+          "n": "Tabela • 08 · Decisões e próximos ajustes",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Prioridade proposta",
+                "Questão",
+                "Ação / responsável sugerido"
+              ]
+            },
+            {
+              "n": "P1 · Clareza dos destinos",
+              "k": [
+                "P1 · Clareza dos destinos",
+                "Consulta pública e envio compartilham vocabulário próximo.",
+                "UX + conteúdo: diferenciar verbo, rótulo e contexto nas chamadas."
+              ]
+            },
+            {
+              "n": "P1 · Continuidade",
+              "k": [
+                "P1 · Continuidade",
+                "O catálogo expõe retorno; persistência completa ainda não foi testada.",
+                "Verificar busca, filtros, paginação, rolagem e entrada direta."
+              ]
+            },
+            {
+              "n": "P1 · Limites do serviço",
+              "k": [
+                "P1 · Limites do serviço",
+                "Curso, notícia e desafio podem terminar fora do banco.",
+                "UX + conteúdo: manter origem e saída explícitas; auditar nomes acessíveis."
+              ]
+            },
+            {
+              "n": "P2 · Organização dos acervos",
+              "k": [
+                "P2 · Organização dos acervos",
+                "Há proximidade semântica entre recursos, dados e tipos de solução.",
+                "Research + curadoria: validar rótulos e relacionamentos com tarefas reais."
+              ]
+            },
+            {
+              "n": "P2 · Consistência documental",
+              "k": [
+                "P2 · Consistência documental",
+                "Menu vigente inclui Prompts, Capacitação e Notícias.",
+                "Design: manter sitemap, inventário e protótipo alinhados ao que está publicado."
+              ]
+            },
+            {
+              "n": "P2 · Cobertura funcional",
+              "k": [
+                "P2 · Cobertura funcional",
+                "Busca geral, estados de erro e mobile não foram exercitados.",
+                "QA + UX: executar cenários antes de marcar comportamentos como validados."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Notas de documentação",
+          "k": [
+            {
+              "n": "Governança da arquitetura",
+              "k": [
+                "Governança da arquitetura",
+                "Para cada nova área, registrar: necessidade atendida, nome de navegação, rota, posição no mapa, origem das entradas, destino de saída, regras de retorno e responsável pelo conteúdo. Revisar links e rótulos quando houver alteração de estrutura. Responsáveis nominais e periodicidade ficam a definir."
+              ]
+            },
+            {
+              "n": "Escopo deste capítulo",
+              "k": [
+                "Escopo deste capítulo",
+                "Inclui estrutura, caminhos, rótulos, transições e critérios de navegação. Pesquisas completas, personas, especificação visual de todos os componentes e resultados de testes pertencem aos respectivos capítulos e não são apresentados aqui como trabalho já realizado."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

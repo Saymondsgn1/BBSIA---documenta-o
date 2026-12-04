@@ -1,0 +1,2939 @@
+{
+  "n": "05 · Telas e decisões de design",
+  "k": [
+    "REVISÃO 01.12.2026",
+    {
+      "n": "Abertura",
+      "k": [
+        {
+          "n": "Apresentação do capítulo",
+          "k": [
+            "Telas e decisões de design",
+            "Conceitos, hierarquia, particularidades e variações das telas do BBSIA — da descoberta à contribuição. Uma leitura do handoff para orientar decisões e implementação, sem transformar inferências em requisitos confirmados.",
+            "HANDOFF DEVS / NOVO ESCOPO · EXEMPLOS NO TEMA CLARO"
+          ]
+        },
+        {
+          "n": "Arara · abertura da documentação",
+          "mockup": "10058:23453",
+          "w": 260,
+          "h": 261
+        }
+      ]
+    },
+    {
+      "n": "Índice do capítulo",
+      "k": [
+        "Conteúdo",
+        {
+          "n": "Entradas do índice 1",
+          "k": [
+            {
+              "n": "Atalho · 01 · Como ler as telas",
+              "k": [
+                "01 · Como ler as telas"
+              ]
+            },
+            {
+              "n": "Atalho · 02 · Estrutura comum e hierarquia",
+              "k": [
+                "02 · Estrutura comum e hierarquia"
+              ]
+            },
+            {
+              "n": "Atalho · 03 · Início: orientar, explorar e participar",
+              "k": [
+                "03 · Início: orientar, explorar e participar"
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Entradas do índice 2",
+          "k": [
+            {
+              "n": "Atalho · 04 · Busca transversal e recuperação",
+              "k": [
+                "04 · Busca transversal e recuperação"
+              ]
+            },
+            {
+              "n": "Atalho · 05 · Catálogos: um padrão, quatro objetos",
+              "k": [
+                "05 · Catálogos: um padrão, quatro objetos"
+              ]
+            },
+            {
+              "n": "Atalho · 06 · Fichas: decidir antes de reutilizar",
+              "k": [
+                "06 · Fichas: decidir antes de reutilizar"
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Entradas do índice 3",
+          "k": [
+            {
+              "n": "Atalho · 07 · Recortes, problemas e desafios",
+              "k": [
+                "07 · Recortes, problemas e desafios"
+              ]
+            },
+            {
+              "n": "Atalho · 08 · Submeter solução: da orientação ao envio",
+              "k": [
+                "08 · Submeter solução: da orientação ao envio"
+              ]
+            },
+            {
+              "n": "Atalho · 09 · Inscrever um problema",
+              "k": [
+                "09 · Inscrever um problema"
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Entradas do índice 4",
+          "k": [
+            {
+              "n": "Atalho · 10 · Voluntariado e privacidade",
+              "k": [
+                "10 · Voluntariado e privacidade"
+              ]
+            },
+            {
+              "n": "Atalho · 11 · Estados e continuidade da experiência",
+              "k": [
+                "11 · Estados e continuidade da experiência"
+              ]
+            },
+            {
+              "n": "Atalho · 12 · Matriz de variações e decisões abertas",
+              "k": [
+                "12 · Matriz de variações e decisões abertas"
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Entradas do índice 5",
+          "k": [
+            {
+              "n": "Atalho · 13 · Contrato de handoff e critérios de aceite",
+              "k": [
+                "13 · Contrato de handoff e critérios de aceite"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "01 · Como ler as telas",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "01 · Como ler as telas",
+        "Este capítulo descreve a composição e as particularidades das telas em HANDOFF. Os exemplos visuais são recortes reais do Figma: ilustram conceitos e não substituem a coleção completa nem uma especificação de comportamento implementado.",
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Evidência no desenho",
+              "k": [
+                "Evidência no desenho",
+                "Rótulos, campos, hierarquia, metadados, mensagens e alternativas encontrados nas telas. A presença de um controle não comprova seu funcionamento."
+              ]
+            },
+            {
+              "n": "Interpretação de design",
+              "k": [
+                "Interpretação de design",
+                "Leitura do papel de cada escolha na experiência. É uma hipótese explicativa, não um histórico de decisão aprovado ou um resultado de pesquisa."
+              ]
+            },
+            {
+              "n": "A validar",
+              "k": [
+                "A validar",
+                "Comportamentos, conteúdo editorial e critérios ainda não demonstrados. Devem ser fechados com produto, design e desenvolvimento antes de virar regra."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Matriz · Família",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Família",
+                  "k": [
+                    "Família"
+                  ]
+                },
+                {
+                  "n": "Célula · Pergunta que a tela ajuda a responder",
+                  "k": [
+                    "Pergunta que a tela ajuda a responder"
+                  ]
+                },
+                {
+                  "n": "Célula · O que não confundir",
+                  "k": [
+                    "O que não confundir"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Descoberta",
+              "k": [
+                {
+                  "n": "Célula · Família",
+                  "k": [
+                    "Descoberta"
+                  ]
+                },
+                {
+                  "n": "Célula · Pergunta que a tela ajuda a responder",
+                  "k": [
+                    "Por onde começar e onde encontrar um ativo ou uma oportunidade?"
+                  ]
+                },
+                {
+                  "n": "Célula · O que não confundir",
+                  "k": [
+                    "Home e busca transversal não têm a mesma função de uma listagem especializada."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Avaliação e reutilização",
+              "k": [
+                {
+                  "n": "Célula · Família",
+                  "k": [
+                    "Avaliação e reutilização"
+                  ]
+                },
+                {
+                  "n": "Célula · Pergunta que a tela ajuda a responder",
+                  "k": [
+                    "Este item atende à necessidade? Quais são as condições para usá-lo?"
+                  ]
+                },
+                {
+                  "n": "Célula · O que não confundir",
+                  "k": [
+                    "Solução, recurso, modelo e fonte de dados pedem metadados diferentes."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Participação",
+              "k": [
+                {
+                  "n": "Célula · Família",
+                  "k": [
+                    "Participação"
+                  ]
+                },
+                {
+                  "n": "Célula · Pergunta que a tela ajuda a responder",
+                  "k": [
+                    "Como compartilhar uma solução, registrar um problema ou colaborar?"
+                  ]
+                },
+                {
+                  "n": "Célula · O que não confundir",
+                  "k": [
+                    "Submissão de solução, inscrição de problema e voluntariado são percursos distintos."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Confiança e continuidade",
+              "k": [
+                {
+                  "n": "Célula · Família",
+                  "k": [
+                    "Confiança e continuidade"
+                  ]
+                },
+                {
+                  "n": "Célula · Pergunta que a tela ajuda a responder",
+                  "k": [
+                    "O que aconteceu, qual é o próximo passo e quais dados serão públicos?"
+                  ]
+                },
+                {
+                  "n": "Célula · O que não confundir",
+                  "k": [
+                    "404, ausência de conteúdo, carregamento e falha de envio não são o mesmo estado."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Recorte documental",
+          "k": [
+            "Recorte documental",
+            "Foram consideradas as telas de Novo escopo no tema claro, inclusive variações de grade/lista, busca e revisão. Não foi eleita uma versão definitiva. Conteúdo demonstrativo, contagens, avaliações, datas e afirmações técnicas do desenho não foram verificados externamente. A versão dark e o comportamento responsivo não foram auditados neste capítulo."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "02 · Estrutura comum e hierarquia",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "02 · Estrutura comum e hierarquia",
+        {
+          "n": "Matriz · Camada",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Camada",
+                  "k": [
+                    "Camada"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Evidência"
+                  ]
+                },
+                {
+                  "n": "Célula · Interpretação / critério de leitura",
+                  "k": [
+                    "Interpretação / critério de leitura"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Navegação global",
+              "k": [
+                {
+                  "n": "Célula · Camada",
+                  "k": [
+                    "Navegação global"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Identidade do BBSIA; Início, Soluções, Recursos, Dados e Modelos; ações Submeter solução e Seja voluntário(a)."
+                  ]
+                },
+                {
+                  "n": "Célula · Interpretação / critério de leitura",
+                  "k": [
+                    "Acesso aos acervos e às contribuições permanece reconhecível em diferentes famílias."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Orientação local",
+              "k": [
+                {
+                  "n": "Célula · Camada",
+                  "k": [
+                    "Orientação local"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Breadcrumb, título e, em parte dos catálogos, banner ilustrado com arara."
+                  ]
+                },
+                {
+                  "n": "Célula · Interpretação / critério de leitura",
+                  "k": [
+                    "O contexto local explica onde a pessoa está. Breadcrumbs herdados não devem definir rotas definitivas."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Descoberta",
+              "k": [
+                {
+                  "n": "Célula · Camada",
+                  "k": [
+                    "Descoberta"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Campo de pesquisa, Buscar, chips e seletores. O conjunto de filtros varia por família."
+                  ]
+                },
+                {
+                  "n": "Célula · Interpretação / critério de leitura",
+                  "k": [
+                    "Separar consulta, recorte e apresentação de resultados; não pressupor que chips, filtros e navegação fazem a mesma coisa."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Resultado ou tarefa",
+              "k": [
+                {
+                  "n": "Célula · Camada",
+                  "k": [
+                    "Resultado ou tarefa"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Cartões, linhas, ficha, formulário ou mensagem central, conforme a finalidade da tela."
+                  ]
+                },
+                {
+                  "n": "Célula · Interpretação / critério de leitura",
+                  "k": [
+                    "A hierarquia deve priorizar decidir, comparar ou preencher, e não replicar um único template indiscriminadamente."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Continuidade",
+              "k": [
+                {
+                  "n": "Célula · Camada",
+                  "k": [
+                    "Continuidade"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Paginação, fonte externa, ações de envio/retorno e rodapé institucional."
+                  ]
+                },
+                {
+                  "n": "Célula · Interpretação / critério de leitura",
+                  "k": [
+                    "Explicitar destino e próxima ação. Persistência, foco e recuperação precisam de validação funcional."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Constância visual",
+              "k": [
+                "Constância visual",
+                "Azuis institucionais, cartões claros, chips e títulos sustentam reconhecimento. Ilustrações têm maior presença na Home e em alguns banners; Dados e Modelos começam de forma mais utilitária."
+              ]
+            },
+            {
+              "n": "Densidade intencional",
+              "k": [
+                "Densidade intencional",
+                "Grade favorece identidade e leitura por blocos. Lista compacta aproxima metadados para comparação. Essa é uma interpretação; os desenhos não registram uma escolha final entre ambas."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Atenção à origem do conteúdo",
+          "k": [
+            "Atenção à origem do conteúdo",
+            "Há breadcrumbs e textos herdados de outras famílias, como Recursos reutilizáveis em contextos diferentes e referências a um assistente em fichas de outro objeto. Documentar a composição observada não significa aprovar esses rótulos ou rotas."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "03 · Início: orientar, explorar e participar",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "03 · Início: orientar, explorar e participar",
+        "A Home apresenta o banco como ecossistema de IA para o bem público. Sua composição alterna descoberta, demonstração de uso, contexto institucional, valores e convite à contribuição.",
+        {
+          "n": "Exemplos das telas",
+          "k": [
+            {
+              "n": "Exemplo · abertura da Home",
+              "k": [
+                "Exemplo · abertura da Home",
+                {
+                  "n": "Recorte ilustrativo · Exemplo · abertura da Home",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 8391:260721",
+                      "mockup": "10058:23617",
+                      "w": 1344,
+                      "h": 4496
+                    }
+                  ]
+                },
+                "Fonte: Home › Início. Recorte superior da tela; a continuação inclui soluções em uso, projeto, valores, submissão e participantes."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Matriz · Sequência no desenho",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Sequência no desenho",
+                  "k": [
+                    "Sequência no desenho"
+                  ]
+                },
+                {
+                  "n": "Célula · Conteúdo e ações",
+                  "k": [
+                    "Conteúdo e ações"
+                  ]
+                },
+                {
+                  "n": "Célula · Leitura da decisão",
+                  "k": [
+                    "Leitura da decisão"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Apresentar e explorar",
+              "k": [
+                {
+                  "n": "Célula · Sequência no desenho",
+                  "k": [
+                    "Apresentar e explorar"
+                  ]
+                },
+                {
+                  "n": "Célula · Conteúdo e ações",
+                  "k": [
+                    "IA para o bem público.; busca, Buscar, Explorar Soluções e atalhos Soluções, Recursos, Dados e Modelos."
+                  ]
+                },
+                {
+                  "n": "Célula · Leitura da decisão",
+                  "k": [
+                    "Interpretação: combinar uma entrada por necessidade com acesso direto aos acervos."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Dimensionar e demonstrar",
+              "k": [
+                {
+                  "n": "Célula · Sequência no desenho",
+                  "k": [
+                    "Dimensionar e demonstrar"
+                  ]
+                },
+                {
+                  "n": "Célula · Conteúdo e ações",
+                  "k": [
+                    "Indicadores; IAs que geram impacto no Brasil; três cartões e Ver todas as soluções."
+                  ]
+                },
+                {
+                  "n": "Célula · Leitura da decisão",
+                  "k": [
+                    "Interpretação: tornar a oferta tangível antes de aprofundar a explicação institucional."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Contextualizar e confiar",
+              "k": [
+                {
+                  "n": "Célula · Sequência no desenho",
+                  "k": [
+                    "Contextualizar e confiar"
+                  ]
+                },
+                {
+                  "n": "Célula · Conteúdo e ações",
+                  "k": [
+                    "Sobre o projeto, notícia, valores da iniciativa e marcas participantes."
+                  ]
+                },
+                {
+                  "n": "Célula · Leitura da decisão",
+                  "k": [
+                    "Interpretação: explicar a proposta e sua base institucional. Marcas e números não comprovam resultados por si só."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Convidar a contribuir",
+              "k": [
+                {
+                  "n": "Célula · Sequência no desenho",
+                  "k": [
+                    "Convidar a contribuir"
+                  ]
+                },
+                {
+                  "n": "Célula · Conteúdo e ações",
+                  "k": [
+                    "Cinco etapas de submissão e ação Submeter solução."
+                  ]
+                },
+                {
+                  "n": "Célula · Leitura da decisão",
+                  "k": [
+                    "Evidência: o desenho antecipa o percurso e os tipos de informação que serão pedidos."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Indicadores não são regras de negócio",
+          "k": [
+            "Indicadores não são regras de negócio",
+            "A Home contém métricas e categorias repetidas, inclusive quatro ocorrências de Fontes de dados públicas. Os valores são conteúdo de exemplo; não inferir atualização automática, composição do acervo ou equivalência entre mapeado e publicado. O placeholder da busca menciona base, API e software, enquanto a mensagem institucional é mais ampla: alinhar o vocabulário é uma decisão editorial pendente."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "04 · Busca transversal e recuperação",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "04 · Busca transversal e recuperação",
+        "Buscar no banco reúne objetos diferentes em uma mesma entrada. As duas telas identificadas como v1 e v2 representam composições e estados distintos, não uma evolução confirmada de uma para a outra.",
+        {
+          "n": "Matriz · Variação",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "Variação"
+                  ]
+                },
+                {
+                  "n": "Célula · O que aparece",
+                  "k": [
+                    "O que aparece"
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade e limite",
+                  "k": [
+                    "Particularidade e limite"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · v1 · com resultados",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "v1 · com resultados"
+                  ]
+                },
+                {
+                  "n": "Célula · O que aparece",
+                  "k": [
+                    "Consulta API; chips e filtros; cartões institucionais; grupos Soluções de IA, Modelos e Recursos de IA."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade e limite",
+                  "k": [
+                    "Preserva formas de apresentação próprias de cada família. Há contadores e ações de continuação por grupo."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · v2 · composição vazia",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "v2 · composição vazia"
+                  ]
+                },
+                {
+                  "n": "Célula · O que aparece",
+                  "k": [
+                    "Mantém consulta API e Buscar; mostra 0 problemas publicados, Nenhum problema publicado no momento. e retorno à página inicial."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade e limite",
+                  "k": [
+                    "O texto fala em ausência de publicações, não em ausência de correspondência para API. O significado do estado precisa ser definido."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Entradas institucionais",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "Entradas institucionais"
+                  ]
+                },
+                {
+                  "n": "Célula · O que aparece",
+                  "k": [
+                    "Judiciário e outras instituições aparecem como cartões com contagens na v1."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade e limite",
+                  "k": [
+                    "São portas para recortes de acervo; não há evidência de que todos os destinos compartilham a mesma taxonomia."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Interpretação · descoberta transversal",
+              "k": [
+                "Interpretação · descoberta transversal",
+                "Agrupar resultados por tipo ajuda a entender que uma necessidade pode ser atendida por uma solução aplicada, por um modelo ou por um recurso. Não pressupõe a mesma lógica de ranqueamento entre os grupos."
+              ]
+            },
+            {
+              "n": "A validar · sem resultado não é sem acervo",
+              "k": [
+                "A validar · sem resultado não é sem acervo",
+                "Separar nenhum registro publicado, nenhuma correspondência para a consulta e falha de busca. Definir mensagens, preservação do termo/filtros e ações para continuar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "05 · Catálogos: um padrão, quatro objetos",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "05 · Catálogos: um padrão, quatro objetos",
+        "Busca, filtros e resultados formam uma base visual comum, mas cada catálogo precisa apoiar um tipo de avaliação. As diferenças de conteúdo são parte central do conceito, não apenas variações de aparência.",
+        {
+          "n": "Matriz · Catálogo",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Catálogo",
+                  "k": [
+                    "Catálogo"
+                  ]
+                },
+                {
+                  "n": "Célula · Objeto e metadados observados",
+                  "k": [
+                    "Objeto e metadados observados"
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades da listagem",
+                  "k": [
+                    "Particularidades da listagem"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Soluções",
+              "k": [
+                {
+                  "n": "Célula · Catálogo",
+                  "k": [
+                    "Soluções"
+                  ]
+                },
+                {
+                  "n": "Célula · Objeto e metadados observados",
+                  "k": [
+                    "Aplicação contextualizada: tema, maturidade, instituição, descrição, tecnologias, nota, versão e acesso."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades da listagem",
+                  "k": [
+                    "Destaques editoriais em três cartões; Todas as soluções com contagem e Ordenar por: Relevância. Abaixo, há variações de grade e lista."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Recursos",
+              "k": [
+                {
+                  "n": "Célula · Catálogo",
+                  "k": [
+                    "Recursos"
+                  ]
+                },
+                {
+                  "n": "Célula · Objeto e metadados observados",
+                  "k": [
+                    "Bases, APIs, softwares públicos e repositórios reutilizáveis. Lista mostra chips técnicos, nota, versão e Piloto; grade expõe outro conjunto de metadados."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades da listagem",
+                  "k": [
+                    "Não é só troca de layout: também mudam exemplos, conteúdo dos cartões e banner. Um emblema de bandeira não explica sozinho soberania."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Modelos",
+              "k": [
+                {
+                  "n": "Célula · Catálogo",
+                  "k": [
+                    "Modelos"
+                  ]
+                },
+                {
+                  "n": "Célula · Objeto e metadados observados",
+                  "k": [
+                    "Modelo e organização, imagem/miniatura, chips, atualização e indicador quantitativo."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades da listagem",
+                  "k": [
+                    "Não é só troca de layout: também mudam exemplos, conteúdo dos cartões e banner"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Dados",
+              "k": [
+                {
+                  "n": "Célula · Catálogo",
+                  "k": [
+                    "Dados"
+                  ]
+                },
+                {
+                  "n": "Célula · Objeto e metadados observados",
+                  "k": [
+                    "Fonte pública classificada pelo esforço e pelas condições de uso: acesso, autenticação, licença, granularidade, cadência e restrições."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades da listagem",
+                  "k": [
+                    "Listagem por linhas com Parcial e nível de ingestão. Não usa o mesmo conjunto de nota, versão e maturidade das Soluções."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Matriz · Recorte",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Recorte",
+                  "k": [
+                    "Recorte"
+                  ]
+                },
+                {
+                  "n": "Célula · Filtros visíveis",
+                  "k": [
+                    "Filtros visíveis"
+                  ]
+                },
+                {
+                  "n": "Célula · Não presumir",
+                  "k": [
+                    "Não presumir"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Soluções / Recursos / Modelos",
+              "k": [
+                {
+                  "n": "Célula · Recorte",
+                  "k": [
+                    "Soluções / Recursos / Modelos"
+                  ]
+                },
+                {
+                  "n": "Célula · Filtros visíveis",
+                  "k": [
+                    "Capacidade Técnica; Tema Prioritário; Fase da Política; Maturidade; Órgão; Limpar Filtros."
+                  ]
+                },
+                {
+                  "n": "Célula · Não presumir",
+                  "k": [
+                    "Opções disponíveis, combinação lógica, persistência e relação entre chips e filtros não foram demonstradas."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Dados",
+              "k": [
+                {
+                  "n": "Célula · Recorte",
+                  "k": [
+                    "Dados"
+                  ]
+                },
+                {
+                  "n": "Célula · Filtros visíveis",
+                  "k": [
+                    "Capacidade Técnica; Tema Prioritário; Fase da Política; Limpar Filtros."
+                  ]
+                },
+                {
+                  "n": "Célula · Não presumir",
+                  "k": [
+                    "Maturidade e Órgão não aparecem nessa barra. Não incluir filtros só por existirem em outra família."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Soluções em destaque",
+              "k": [
+                {
+                  "n": "Célula · Recorte",
+                  "k": [
+                    "Soluções em destaque"
+                  ]
+                },
+                {
+                  "n": "Célula · Filtros visíveis",
+                  "k": [
+                    "Texto declara seleção por relevância, maturidade ou impacto."
+                  ]
+                },
+                {
+                  "n": "Célula · Não presumir",
+                  "k": [
+                    "Critério editorial declarado não equivale a algoritmo de ordenação validado."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Exemplos das telas",
+          "k": [
+            {
+              "n": "Variação · catálogo geral em grade",
+              "k": [
+                "Variação · catálogo geral em grade",
+                {
+                  "n": "Recorte ilustrativo · Variação · catálogo geral em grade",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 7152:145847",
+                      "mockup": "10058:23791",
+                      "w": 664,
+                      "h": 1179
+                    }
+                  ]
+                },
+                "Fonte: Soluções de IA › Busca de soluções a partir do problema. Recorte da área de destaques e resultados."
+              ]
+            },
+            {
+              "n": "Variação · catálogo geral em lista",
+              "k": [
+                "Variação · catálogo geral em lista",
+                {
+                  "n": "Recorte ilustrativo · Variação · catálogo geral em lista",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 9165:146953",
+                      "mockup": "10058:23796",
+                      "w": 664,
+                      "h": 1220
+                    }
+                  ]
+                },
+                "Fonte: Soluções de IA › Busca de soluções a partir do problema. Os destaques continuam em cartões; a mudança está principalmente em Todas as soluções."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Dados · o nível descreve acesso, não qualidade",
+          "k": [
+            "Dados · o nível descreve acesso, não qualidade",
+            "A legenda distingue Nível 1 · Ingestão direta; Nível 2 · Ingestão com engenharia; Nível 3 · Acesso mediado. Parcial indica que o nível vale para o regime mais acessível da fonte. Não interpretar Parcial automaticamente como baixa qualidade, incompletude da verificação ou autorização para uso irrestrito."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "06 · Fichas: decidir antes de reutilizar",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "06 · Fichas: decidir antes de reutilizar",
+        "O cartão ajuda a escolher o que abrir. A ficha aprofunda condições de uso, origem e limitações. O objeto determina o conteúdo necessário: nem toda ficha deve ter as mesmas abas, ações ou metadados.",
+        {
+          "n": "Matriz · Ficha",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Ficha",
+                  "k": [
+                    "Ficha"
+                  ]
+                },
+                {
+                  "n": "Célula · Detalhes que a distinguem",
+                  "k": [
+                    "Detalhes que a distinguem"
+                  ]
+                },
+                {
+                  "n": "Célula · Ação e cuidados",
+                  "k": [
+                    "Ação e cuidados"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Solução",
+              "k": [
+                {
+                  "n": "Célula · Ficha",
+                  "k": [
+                    "Solução"
+                  ]
+                },
+                {
+                  "n": "Célula · Detalhes que a distinguem",
+                  "k": [
+                    "Conteúdo principal e lateral; abas Visão Geral, Maturidade e Soberania e Avaliações; resumo de circulação e colaboração."
+                  ]
+                },
+                {
+                  "n": "Célula · Ação e cuidados",
+                  "k": [
+                    "Baixar solução no exemplo. Só Visão Geral está exposta: não descrever o conteúdo das outras abas, formato de download ou funções sociais como implementados."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Recurso",
+              "k": [
+                {
+                  "n": "Célula · Ficha",
+                  "k": [
+                    "Recurso"
+                  ]
+                },
+                {
+                  "n": "Célula · Detalhes que a distinguem",
+                  "k": [
+                    "Como funciona, Sobre o recurso, tecnologia, área, links; ficha técnica com tipo, licença, uso, stack, categoria, conferência e soberania."
+                  ]
+                },
+                {
+                  "n": "Célula · Ação e cuidados",
+                  "k": [
+                    "Acessar fonte oficial. No exemplo LibreSign, o foco é adoção de um ativo técnico; licença e dependências importam à decisão de reutilizar."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Modelo",
+              "k": [
+                {
+                  "n": "Célula · Ficha",
+                  "k": [
+                    "Modelo"
+                  ]
+                },
+                {
+                  "n": "Célula · Detalhes que a distinguem",
+                  "k": [
+                    "Casos de uso, preparação, infraestrutura e variantes, modalidades/idiomas, abertura, fontes e Limitações e cuidados."
+                  ]
+                },
+                {
+                  "n": "Célula · Ação e cuidados",
+                  "k": [
+                    "Acessar fonte oficial, termos, repositório e documentação. O exemplo BERTimbau explicita que não gera texto nem conversa: não tratá-lo como chatbot genérico."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Fonte de dados",
+              "k": [
+                {
+                  "n": "Célula · Ficha",
+                  "k": [
+                    "Fonte de dados"
+                  ]
+                },
+                {
+                  "n": "Célula · Detalhes que a distinguem",
+                  "k": [
+                    "Ficha larga com forma de acesso, autenticação, licença, granularidade, cadência, restrição legal e limite técnico; usos, cuidados, apontadores e verificação datada."
+                  ]
+                },
+                {
+                  "n": "Célula · Ação e cuidados",
+                  "k": [
+                    "A informação exige avaliação técnica, jurídica e metodológica. Uma data de verificação registra uma leitura, não garante disponibilidade futura."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Exemplos das telas",
+          "k": [
+            {
+              "n": "Exemplo · condições de uso de um modelo",
+              "k": [
+                "Exemplo · condições de uso de um modelo",
+                {
+                  "n": "Recorte ilustrativo · Exemplo · condições de uso de um modelo",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 7152:144128",
+                      "mockup": "10058:23851",
+                      "w": 664,
+                      "h": 1108
+                    }
+                  ]
+                },
+                "Fonte: Modelos › Modelos - aberto. Recorte da ficha BERTimbau. Declarações técnicas do mockup não foram testadas neste documento."
+              ]
+            },
+            {
+              "n": "Exemplo · leitura operacional de dados",
+              "k": [
+                "Exemplo · leitura operacional de dados",
+                {
+                  "n": "Recorte ilustrativo · Exemplo · leitura operacional de dados",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 7183:160556",
+                      "mockup": "10058:23856",
+                      "w": 664,
+                      "h": 1276
+                    }
+                  ]
+                },
+                "Fonte: Dados › Dados - aberto. Recorte da ficha IBAMA. A tabela torna explícitas condições e restrições da fonte."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Interpretação · resumo e aprofundamento",
+              "k": [
+                "Interpretação · resumo e aprofundamento",
+                "Soluções, Recursos e Modelos usam uma lateral para acesso e metadados de leitura rápida. Dados dá maior protagonismo à tabela de condições. A diferença reflete o tipo de decisão, não apenas uma composição alternativa."
+              ]
+            },
+            {
+              "n": "Campo volátil",
+              "k": [
+                "Campo volátil",
+                "O auxílio em Dados avisa que um campo pode mudar sem quebrar a URL. Disponibilidade do endereço e estabilidade do conteúdo são dimensões diferentes. Gatilho, foco e persistência desse auxílio ainda precisam ser definidos."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Exemplos não devem virar regras por acidente",
+          "k": [
+            "Exemplos não devem virar regras por acidente",
+            "Há conteúdo provisório em Soluções, trechos sobre dados repetidos em Modelos e mistura de referências IBAMA/IBGE na ficha de Dados. Esses pontos devem ser saneados antes da publicação. Não usar a documentação para homologar licença, capacidades, avaliações, disponibilidade ou dados legais de itens demonstrativos."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "07 · Recortes, problemas e desafios",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "07 · Recortes, problemas e desafios",
+        "Essas telas conectam necessidades públicas, oportunidades de inovação, recortes institucionais e transparência do acervo. A distinção entre os objetos precisa continuar clara mesmo quando compartilham cartões, filtros ou banners.",
+        {
+          "n": "Matriz · Tela / família",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Tela / família",
+                  "k": [
+                    "Tela / família"
+                  ]
+                },
+                {
+                  "n": "Célula · Conceito e composição observados",
+                  "k": [
+                    "Conceito e composição observados"
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade que precisa permanecer clara",
+                  "k": [
+                    "Particularidade que precisa permanecer clara"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Desafios e problemas",
+              "k": [
+                {
+                  "n": "Célula · Tela / família",
+                  "k": [
+                    "Desafios e problemas"
+                  ]
+                },
+                {
+                  "n": "Célula · Conceito e composição observados",
+                  "k": [
+                    "Entrada com Problemas públicos e Desafios públicos; blocos alternados de imagem, explicação e ação."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade que precisa permanecer clara",
+                  "k": [
+                    "É uma bifurcação de exploração, não a mesma lista com dois títulos. Há textos provisórios e explicações reaproveitadas a revisar."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Desafios públicos",
+              "k": [
+                {
+                  "n": "Célula · Tela / família",
+                  "k": [
+                    "Desafios públicos"
+                  ]
+                },
+                {
+                  "n": "Célula · Conceito e composição observados",
+                  "k": [
+                    "Chamadas, editais e hackathons; indicadores, busca, inscrição, filtros, lista, status, Fonte e paginação."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade que precisa permanecer clara",
+                  "k": [
+                    "Filtros: Situação, Área, Tipo de chamada, Esfera, Abrangência e Ano da edição. Status incluem inscrições abertas/encerradas e programa recorrente; não são estágios de maturidade de solução."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Problemas públicos",
+              "k": [
+                {
+                  "n": "Célula · Tela / família",
+                  "k": [
+                    "Problemas públicos"
+                  ]
+                },
+                {
+                  "n": "Célula · Conceito e composição observados",
+                  "k": [
+                    "Variações com nove cartões em grade ou nove linhas compactas; busca, inscrição, chips, filtros e paginação."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade que precisa permanecer clara",
+                  "k": [
+                    "A lista trunca a descrição em uma linha. Aberta na grade e Protótipo na lista não expressam a mesma dimensão: situação da oportunidade e maturidade não são sinônimos."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Judiciário",
+              "k": [
+                {
+                  "n": "Célula · Tela / família",
+                  "k": [
+                    "Judiciário"
+                  ]
+                },
+                {
+                  "n": "Célula · Conceito e composição observados",
+                  "k": [
+                    "Soluções do Judiciário com categorias por atividade e contador 193 projetos de 193; variações em grade e lista."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade que precisa permanecer clara",
+                  "k": [
+                    "Situação, Tipo de IA e Risco são filtros próprios. O recorte não se resume ao filtro Órgão do catálogo geral; definições e origem das contagens precisam ser confirmadas."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Números do banco",
+              "k": [
+                {
+                  "n": "Célula · Tela / família",
+                  "k": [
+                    "Números do banco"
+                  ]
+                },
+                {
+                  "n": "Célula · Conceito e composição observados",
+                  "k": [
+                    "Banner, oito indicadores, busca e cartões de detalhamento com estados de publicação."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade que precisa permanecer clara",
+                  "k": [
+                    "Trata de agregados, não de itens individuais. Repetições de valores, categorias e subtotais impedem tratar a amostra como série estatística conciliada."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Interpretação · separar os objetos",
+              "k": [
+                "Interpretação · separar os objetos",
+                "Problema descreve uma necessidade; desafio estrutura uma oportunidade de mobilização; solução apresenta uma resposta; números sintetizam o acervo. Essa leitura ajuda a avaliar rótulos e conteúdo sem supor que todos os exemplos já estejam editorialmente consistentes."
+              ]
+            },
+            {
+              "n": "A validar · taxonomia e contagem",
+              "k": [
+                "A validar · taxonomia e contagem",
+                "Os exemplos repetem chamadas e prazos com status diferentes, trazem chips de APIs/Modelos em oportunidades e duplicam categorias no Judiciário. Confirmar vocabulário, origem, data-base e regra de cálculo antes de implementar filtros ou painéis."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "08 · Submeter solução: da orientação ao envio",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "08 · Submeter solução: da orientação ao envio",
+        "O percurso combina uma tela de instruções com cinco etapas. A ordem deve ser lida pelo indicador e pelos textos de próxima etapa, não pela posição dos frames no canvas.",
+        {
+          "n": "Matriz · Etapa",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "Etapa"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Informações solicitadas"
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "Particularidades do desenho"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Entrada · Instruções",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "Entrada · Instruções"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Apresenta Identificação, A solução, Uso e Soberania, Compartilhamento e Revisão; ações Cancelar e Iniciar."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "Antecipar esforço e percurso é uma interpretação de design. A tela é orientação, não uma etapa de preenchimento."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · 1 · Identificação",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "1 · Identificação"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Nome, cargo, e-mail institucional, telefone, órgão/entidade/empresa, nível de governo, UF e município."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "Todos têm asterisco no formulário. Campos em duas colunas com proporções distintas; UF é compacto e órgão/município ocupam mais espaço."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · 2 · Solução",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "2 · Solução"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Nome curto, área de atuação, tipo de ativo e problema resolvido; tecnologia e funcionamento opcionais."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "A orientação pede linguagem simples. Tipo de ativo e tecnologia mostram ajuda; seu conteúdo não está exposto."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · 3 · Uso e Soberania",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "3 · Uso e Soberania"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Uso por outras pessoas/equipes, estágio e abertura/reutilização; recursos públicos e dependências de software/agente/API são opcionais."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "A condição software/agente/API aparece no rótulo, mas não prova ocultação dinâmica. Problema e funcionamento reaparecem: esclarecer se são repetição ou informações distintas."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · 4 · Compartilhamento",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "4 · Compartilhamento"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Links da solução, disposição para compartilhar código/documentação/conhecimento; resultados e observações opcionais."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "Links pedem repositório, documentação, site ou demo, evitando notícias. Há exemplos editoriais inadequados para URL e resultado a revisar."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · 5 · Revisão",
+              "k": [
+                {
+                  "n": "Célula · Etapa",
+                  "k": [
+                    "5 · Revisão"
+                  ]
+                },
+                {
+                  "n": "Célula · Informações solicitadas",
+                  "k": [
+                    "Resumo em quatro blocos, aviso de informações abertas, concordância com privacidade e Enviar solução."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidades do desenho",
+                  "k": [
+                    "O indicador distingue etapa atual, concluídas e futuras. Avanço, validação e persistência não foram comprovados pelo desenho."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Exemplos das telas",
+          "k": [
+            {
+              "n": "Variação · revisão em resumo",
+              "k": [
+                "Variação · revisão em resumo",
+                {
+                  "n": "Recorte ilustrativo · Variação · revisão em resumo",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 8312:212192",
+                      "mockup": "10058:23995",
+                      "w": 664,
+                      "h": 1576
+                    }
+                  ]
+                },
+                "Fonte: Submeter solução › Revise as informações. Recorte inicial da etapa 5, com informações agrupadas para conferência."
+              ]
+            },
+            {
+              "n": "Variação · revisão aberta",
+              "k": [
+                "Variação · revisão aberta",
+                {
+                  "n": "Recorte ilustrativo · Variação · revisão aberta",
+                  "k": [
+                    {
+                      "n": "Tela de referência · 8312:211955",
+                      "mockup": "10058:24000",
+                      "w": 664,
+                      "h": 2067
+                    }
+                  ]
+                },
+                "Fonte: Submeter solução › Revise as informações - aberto. Recorte com campos editáveis; a ação final exibida é Salvar."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Matriz · Variação",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "Variação"
+                  ]
+                },
+                {
+                  "n": "Célula · Diferença observada",
+                  "k": [
+                    "Diferença observada"
+                  ]
+                },
+                {
+                  "n": "Célula · Decisão em aberto",
+                  "k": [
+                    "Decisão em aberto"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Revisão-resumo",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "Revisão-resumo"
+                  ]
+                },
+                {
+                  "n": "Célula · Diferença observada",
+                  "k": [
+                    "Valores em leitura, quatro blocos numerados e ação Enviar solução."
+                  ]
+                },
+                {
+                  "n": "Célula · Decisão em aberto",
+                  "k": [
+                    "As instruções falam em Editar por seção e retorno à etapa; a tela mostra um ícone geral de edição. Fechar o mecanismo de edição."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Revisão aberta",
+              "k": [
+                {
+                  "n": "Célula · Variação",
+                  "k": [
+                    "Revisão aberta"
+                  ]
+                },
+                {
+                  "n": "Célula · Diferença observada",
+                  "k": [
+                    "Inputs, seletores e áreas de texto; maior extensão vertical; ação Salvar."
+                  ]
+                },
+                {
+                  "n": "Célula · Decisão em aberto",
+                  "k": [
+                    "Não assumir edição inline, retorno automático ao resumo ou persistência. O campo de funcionamento não está presente nessa variação de Uso e soberania."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Publicação e consentimento são partes da tarefa",
+          "k": [
+            "Publicação e consentimento são partes da tarefa",
+            "A revisão avisa para não enviar dados pessoais de terceiros, segredos, chaves, credenciais, bases completas ou informação sigilosa. O checkbox de privacidade tem asterisco. Definir quais dados serão públicos, o que fica restrito e como tratar recusa, erro de envio, duplicidade e recuperação de preenchimento."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "09 · Inscrever um problema",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "09 · Inscrever um problema",
+        "O formulário organiza a descrição de uma necessidade, seu contexto institucional e um contato. É um percurso de página única e não deve herdar automaticamente as cinco etapas da submissão de solução.",
+        {
+          "n": "Matriz · Grupo",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Grupo",
+                  "k": [
+                    "Grupo"
+                  ]
+                },
+                {
+                  "n": "Célula · Campos e orientação",
+                  "k": [
+                    "Campos e orientação"
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade",
+                  "k": [
+                    "Particularidade"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · O problema",
+              "k": [
+                {
+                  "n": "Célula · Grupo",
+                  "k": [
+                    "O problema"
+                  ]
+                },
+                {
+                  "n": "Célula · Campos e orientação",
+                  "k": [
+                    "Qual o problema? obrigatório; Contexto opcional. Descrever o que acontece, para quem e com que frequência."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade",
+                  "k": [
+                    "Impacto, tentativas anteriores e dados existentes ajudam a contextualizar sem exigir uma solução técnica previamente definida."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Onde ele acontece",
+              "k": [
+                {
+                  "n": "Célula · Grupo",
+                  "k": [
+                    "Onde ele acontece"
+                  ]
+                },
+                {
+                  "n": "Célula · Campos e orientação",
+                  "k": [
+                    "Órgão/instituição, nível de governo e UF obrigatórios; área opcional."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade",
+                  "k": [
+                    "A orientação permite deixar Área em branco para classificação pela coordenação."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Quem está inscrevendo",
+              "k": [
+                {
+                  "n": "Célula · Grupo",
+                  "k": [
+                    "Quem está inscrevendo"
+                  ]
+                },
+                {
+                  "n": "Célula · Campos e orientação",
+                  "k": [
+                    "Nome e e-mail obrigatórios; telefone e cargo/função opcionais."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade",
+                  "k": [
+                    "Separar dados de contato da descrição publicável do problema."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Publicação e privacidade",
+              "k": [
+                {
+                  "n": "Célula · Grupo",
+                  "k": [
+                    "Publicação e privacidade"
+                  ]
+                },
+                {
+                  "n": "Célula · Campos e orientação",
+                  "k": [
+                    "Autorização opcional para publicar descrição/contexto sem nome e contato, após leitura; concordância obrigatória de privacidade."
+                  ]
+                },
+                {
+                  "n": "Célula · Particularidade",
+                  "k": [
+                    "O grupo se chama Publicar o problema (opcional), mas inclui uma concordância obrigatória. Revisar a abrangência do rótulo para evitar ambiguidade."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Interpretação · baixar a barreira de entrada",
+              "k": [
+                "Interpretação · baixar a barreira de entrada",
+                "Começar pela necessidade e oferecer contexto opcional permite registrar um problema antes de conhecer tecnologia ou solução. O texto deve exemplificar um problema, não funcionalidades de uma plataforma."
+              ]
+            },
+            {
+              "n": "A validar · depois do envio",
+              "k": [
+                "A validar · depois do envio",
+                "As ações são Voltar e Inscrever problema. Não há revisão intermediária ou retorno específico demonstrado. Definir mensagem, próximos passos, eventual autorização de publicação e tratamento do contato."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10 · Voluntariado e privacidade",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "10 · Voluntariado e privacidade",
+        "O voluntariado combina perfil, interesse, repertório e disponibilidade. O aviso de privacidade é uma tela própria, mas seu conteúdo precisa ser coerente com cada formulário em que é apresentado.",
+        {
+          "n": "Matriz · Bloco do voluntariado",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Bloco do voluntariado",
+                  "k": [
+                    "Bloco do voluntariado"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Evidência"
+                  ]
+                },
+                {
+                  "n": "Célula · Implicação para leitura e handoff",
+                  "k": [
+                    "Implicação para leitura e handoff"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Quem é você",
+              "k": [
+                {
+                  "n": "Célula · Bloco do voluntariado",
+                  "k": [
+                    "Quem é você"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Nome, e-mail, UF, instituição e cargo/função obrigatórios; telefone opcional."
+                  ]
+                },
+                {
+                  "n": "Célula · Implicação para leitura e handoff",
+                  "k": [
+                    "Identificação e contato são distintos do repertório técnico; não pressupor publicação desses dados."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Como participar",
+              "k": [
+                {
+                  "n": "Célula · Bloco do voluntariado",
+                  "k": [
+                    "Como participar"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Papel; contribuições e preferências multisseleção; tempo; disponibilidade institucional."
+                  ]
+                },
+                {
+                  "n": "Célula · Implicação para leitura e handoff",
+                  "k": [
+                    "Papel oferece Revisor(a), Embaixador(a) ou ambos. O texto restringe revisão a técnicos do governo e indicados; nenhuma lógica de elegibilidade está demonstrada."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Relação com tecnologia",
+              "k": [
+                {
+                  "n": "Célula · Bloco do voluntariado",
+                  "k": [
+                    "Relação com tecnologia"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Autodescrição e familiaridades; é possível marcar várias opções; não é preciso atuar na área técnica."
+                  ]
+                },
+                {
+                  "n": "Célula · Implicação para leitura e handoff",
+                  "k": [
+                    "Há opções de UX/acessibilidade, conteúdo, articulação, dados e desenvolvimento. Não reduzir a colaboração a programação."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Disponibilidade",
+              "k": [
+                {
+                  "n": "Célula · Bloco do voluntariado",
+                  "k": [
+                    "Disponibilidade"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Até 2h, 2–4h, 4–8h, mais de 8h/mês ou pontualmente; diferentes condições de autorização institucional."
+                  ]
+                },
+                {
+                  "n": "Célula · Implicação para leitura e handoff",
+                  "k": [
+                    "O texto diz que nenhuma resposta de disponibilidade desqualifica. Confirmar a relação dessa diretriz com as restrições do papel revisor."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Antes de enviar",
+              "k": [
+                {
+                  "n": "Célula · Bloco do voluntariado",
+                  "k": [
+                    "Antes de enviar"
+                  ]
+                },
+                {
+                  "n": "Célula · Evidência",
+                  "k": [
+                    "Sem remuneração, bolsa ou ajuda de custo; inscrição indica interesse e não obriga participação futura; três concordâncias obrigatórias."
+                  ]
+                },
+                {
+                  "n": "Célula · Implicação para leitura e handoff",
+                  "k": [
+                    "As concordâncias tratam de ausência de remuneração, contato e privacidade. A ação final é Enviar inscrição."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Privacidade · conteúdo da tela",
+              "k": [
+                "Privacidade · conteúdo da tela",
+                "O aviso reúne Finalidade; Controlador e contato; Base legal; Dados coletados; Retenção; Compartilhamento; Direitos; Logs e segurança. Cita LIIA/ENAP e o contato ia@enap.gov.br. O contato de DPO está explicitamente a confirmar."
+              ]
+            },
+            {
+              "n": "A validar · consistência entre documentos",
+              "k": [
+                "A validar · consistência entre documentos",
+                "O aviso chama cargo e telefone de opcionais para solução, mas Identificação os marca obrigatórios. Também menciona voluntariado, embora a redação geral continue centrada em soluções. Ajustar cobertura para inscrição de problemas e validar juridicamente antes de publicar."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Pendências do formulário, não regras definitivas",
+          "k": [
+            "Pendências do formulário, não regras definitivas",
+            "A pergunta sobre relação com tecnologia mantém placeholder de órgão/instituição. Outra não tem campo complementar demonstrado. Opções de seletores aparecem em referências auxiliares fora da tela principal. As afirmações sobre autenticação, anonimização, logs ou RLS presentes no aviso não foram verificadas tecnicamente."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "11 · Estados e continuidade da experiência",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "11 · Estados e continuidade da experiência",
+        "Cada estado precisa explicar o que aconteceu e oferecer uma continuação coerente com a tarefa. As telas estáticas mostram mensagens e composições; não comprovam animação, progresso real, integração ou recuperação.",
+        {
+          "n": "Matriz · Estado",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Estado",
+                  "k": [
+                    "Estado"
+                  ]
+                },
+                {
+                  "n": "Célula · O que foi desenhado",
+                  "k": [
+                    "O que foi desenhado"
+                  ]
+                },
+                {
+                  "n": "Célula · O que ainda precisa ser definido",
+                  "k": [
+                    "O que ainda precisa ser definido"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Sucesso",
+              "k": [
+                {
+                  "n": "Célula · Estado",
+                  "k": [
+                    "Sucesso"
+                  ]
+                },
+                {
+                  "n": "Célula · O que foi desenhado",
+                  "k": [
+                    "Obrigada por contribuir!; recebimento e processamento futuro; Ler notícias e Continuar navegando pelas soluções."
+                  ]
+                },
+                {
+                  "n": "Célula · O que ainda precisa ser definido",
+                  "k": [
+                    "Qual contribuição foi recebida, próximo passo, eventual protocolo e acompanhamento. Não há prazo ou garantia de publicação nessa tela."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · 404",
+              "k": [
+                {
+                  "n": "Célula · Estado",
+                  "k": [
+                    "404"
+                  ]
+                },
+                {
+                  "n": "Célula · O que foi desenhado",
+                  "k": [
+                    "404, Página não encontrada e Voltar para a página inicial."
+                  ]
+                },
+                {
+                  "n": "Célula · O que ainda precisa ser definido",
+                  "k": [
+                    "É rota inexistente, não falha de formulário. Definir retorno contextual quando possível e não reutilizar a mesma mensagem para erro de envio."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Carregando",
+              "k": [
+                {
+                  "n": "Célula · Estado",
+                  "k": [
+                    "Carregando"
+                  ]
+                },
+                {
+                  "n": "Célula · O que foi desenhado",
+                  "k": [
+                    "Arara, spinner, Só um momento..., Estamos buscando pelo que você pediu., barra e 25%."
+                  ]
+                },
+                {
+                  "n": "Célula · O que ainda precisa ser definido",
+                  "k": [
+                    "Se o progresso é mensurável, indeterminado ou ilustrativo; descrição acessível, demora, falha e possibilidade de tentar novamente."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Busca vazia",
+              "k": [
+                {
+                  "n": "Célula · Estado",
+                  "k": [
+                    "Busca vazia"
+                  ]
+                },
+                {
+                  "n": "Célula · O que foi desenhado",
+                  "k": [
+                    "0 problemas publicados e Nenhum problema publicado no momento. na v2 de Busca."
+                  ]
+                },
+                {
+                  "n": "Célula · O que ainda precisa ser definido",
+                  "k": [
+                    "Distinguir catálogo vazio, filtros sem correspondência e indisponibilidade. A mensagem atual não explica a relação com a consulta API."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Não representados",
+              "k": [
+                {
+                  "n": "Célula · Estado",
+                  "k": [
+                    "Não representados"
+                  ]
+                },
+                {
+                  "n": "Célula · O que foi desenhado",
+                  "k": [
+                    "Sem estados específicos de erro por campo, falha de envio, duplicidade ou recuperação nos formulários examinados."
+                  ]
+                },
+                {
+                  "n": "Célula · O que ainda precisa ser definido",
+                  "k": [
+                    "Definir mensagens localizadas, foco, manutenção do que foi preenchido, reenvio seguro e modo de continuar sem perder contexto."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Critério proposto, não comportamento observado",
+          "k": [
+            "Critério proposto, não comportamento observado",
+            "Após uma ação, comunicar resultado de forma perceptível além da cor e manter uma saída útil. Em carregamento e mensagens assíncronas, prever anúncio acessível sem deslocar foco arbitrariamente. Testar a implementação: a existência da tela de estado não demonstra que o fluxo a alcance corretamente."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "12 · Matriz de variações e decisões abertas",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "12 · Matriz de variações e decisões abertas",
+        "As alternativas abaixo permanecem documentadas sem ranking de aprovação ou escolha de uma versão definitiva. Algumas mudam a apresentação; outras também mudam conteúdo, unidade, mensagem ou dimensão de status.",
+        {
+          "n": "Matriz · Família / alternativas",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Família / alternativas"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "O que muda de fato"
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "O que a decisão deve esclarecer"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Recursos · lista / grade",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Recursos · lista / grade"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Densidade, exemplos, metadados expostos e ilustração do banner."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Quais atributos pertencem ao objeto e devem existir independentemente da visualização."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Modelos · grade / lista",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Modelos · grade / lista"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Imagem grande versus miniatura; chips, autoria, atualização e indicador 31 B versus 31 mb."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Semântica e unidade do indicador; metadados corretos por modelo; relação entre as apresentações."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Soluções · grade / lista",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Soluções · grade / lista"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Os destaques permanecem em cartões; muda principalmente Todas as soluções."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Se a visualização é alternável, em quais condições e como seleção, filtros e ordenação são preservados."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Judiciário · grade / lista",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Judiciário · grade / lista"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Cartões versus linhas com menor destaque para instituição."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Metadados indispensáveis para comparação e definições das categorias e do risco."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Problemas públicos · grade / lista",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Problemas públicos · grade / lista"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Distribuição dos metadados, truncagem e status Aberta versus Protótipo."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Separar situação, tipo de oportunidade e maturidade; harmonizar o objeto apresentado."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Busca · v1 / v2",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Busca · v1 / v2"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Grupos de resultados e instituições versus mensagem de nenhum problema publicado."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Se é estado vazio de acervo ou da consulta; adequar mensagem, filtros disponíveis e continuação."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Revisão · resumo / aberta",
+              "k": [
+                {
+                  "n": "Célula · Família / alternativas",
+                  "k": [
+                    "Revisão · resumo / aberta"
+                  ]
+                },
+                {
+                  "n": "Célula · O que muda de fato",
+                  "k": [
+                    "Leitura dos dados versus campos editáveis; Enviar solução versus Salvar."
+                  ]
+                },
+                {
+                  "n": "Célula · O que a decisão deve esclarecer",
+                  "k": [
+                    "Edição por etapa ou inline, retorno ao resumo, validação, consentimento e efeito de Salvar."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Matriz · Prioridade documental",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Prioridade documental",
+                  "k": [
+                    "Prioridade documental"
+                  ]
+                },
+                {
+                  "n": "Célula · Pendência concreta",
+                  "k": [
+                    "Pendência concreta"
+                  ]
+                },
+                {
+                  "n": "Célula · Fechamento esperado",
+                  "k": [
+                    "Fechamento esperado"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Vocabulário e contexto",
+              "k": [
+                {
+                  "n": "Célula · Prioridade documental",
+                  "k": [
+                    "Vocabulário e contexto"
+                  ]
+                },
+                {
+                  "n": "Célula · Pendência concreta",
+                  "k": [
+                    "Breadcrumbs herdados, chamadas de continuação inconsistentes, chips de recursos em desafios e conteúdo de licitação em Problemas públicos."
+                  ]
+                },
+                {
+                  "n": "Célula · Fechamento esperado",
+                  "k": [
+                    "Vocabulário e taxonomia revisados por família; rótulos e destinos com dono definido."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Conteúdo das fichas",
+              "k": [
+                {
+                  "n": "Célula · Prioridade documental",
+                  "k": [
+                    "Conteúdo das fichas"
+                  ]
+                },
+                {
+                  "n": "Célula · Pendência concreta",
+                  "k": [
+                    "Texto provisório, trechos duplicados e mistura IBAMA/IBGE; informações técnicas de modelos e recursos."
+                  ]
+                },
+                {
+                  "n": "Célula · Fechamento esperado",
+                  "k": [
+                    "Ficha editorialmente íntegra, com origem e data-base; nenhuma alegação técnica homologada só por aparecer no layout."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Publicação e dados pessoais",
+              "k": [
+                {
+                  "n": "Célula · Prioridade documental",
+                  "k": [
+                    "Publicação e dados pessoais"
+                  ]
+                },
+                {
+                  "n": "Célula · Pendência concreta",
+                  "k": [
+                    "Obrigatoriedade divergente entre formulário e aviso; publicação opcional junto de consentimento obrigatório."
+                  ]
+                },
+                {
+                  "n": "Célula · Fechamento esperado",
+                  "k": [
+                    "Mapa de dados públicos/restritos, textos coerentes e revisão de privacidade aplicável a cada contribuição."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Métricas e estados",
+              "k": [
+                {
+                  "n": "Célula · Prioridade documental",
+                  "k": [
+                    "Métricas e estados"
+                  ]
+                },
+                {
+                  "n": "Célula · Pendência concreta",
+                  "k": [
+                    "Totais repetidos, subtotais sem conciliação, datas relativas e status distintos para o mesmo exemplo."
+                  ]
+                },
+                {
+                  "n": "Célula · Fechamento esperado",
+                  "k": [
+                    "Definição, origem, período e atualização de cada indicador; modelo de estados sem ambiguidades."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Como registrar a decisão",
+          "k": [
+            "Como registrar a decisão",
+            "Para cada ponto, registrar alternativa escolhida ou regra de coexistência, justificativa, responsável, data e impacto em conteúdo, componentes e desenvolvimento. Até esse registro existir, este capítulo descreve evidências e interpretações — não inventa um histórico de aprovação."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "13 · Contrato de handoff e critérios de aceite",
+      "k": [
+        "TELAS BBSIA / LEITURA DO HANDOFF",
+        "13 · Contrato de handoff e critérios de aceite",
+        "A leitura profunda da tela termina num contrato verificável: conteúdo, estados, comportamento, dados, acessibilidade e responsabilidade. Os itens abaixo são critérios propostos para fechar o handoff, não resultados de teste.",
+        {
+          "n": "Matriz · Dimensão",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Dimensão"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "O que especificar por tela"
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Como conferir"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Tarefa e navegação",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Tarefa e navegação"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Objetivo, entradas, destino das ações, breadcrumb, retorno e contexto preservado."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Percorrer entradas diretas e pelo fluxo; conferir se rótulo e destino coincidem e se voltar não exige reconstruir a tarefa."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Busca e resultados",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Busca e resultados"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Escopo, combinação de filtros, ordenação, paginação, contagem e diferença entre grade e lista."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Aplicar e limpar recortes, navegar páginas e cobrir resultado, ausência e falha. Não inferir lógica apenas pelo layout."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Formulários",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Formulários"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Tipo e obrigatoriedade de cada campo, ajudas, condições, validações, revisão, envio, edição e recuperação."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Testar teclado, dados inválidos, campos opcionais, consentimentos, falha de rede, reenvio e retorno sem perda de preenchimento."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Conteúdo e dados",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Conteúdo e dados"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Modelo por família, fonte, data de referência, licença, indicador e dados públicos/restritos."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Revisar exemplos e rotulagem; não publicar placeholders, unidades divergentes ou dados pessoais demonstrativos."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Acessibilidade",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Acessibilidade"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Hierarquia de títulos, nomes acessíveis, foco visível, ordem de leitura, mensagens, contraste e ajuda contextual."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Testar teclado e leitor de tela; status além da cor; tooltip acessível; rótulos não substituídos por placeholder; tabela com cabeçalhos associados."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Responsividade",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Responsividade"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Refluxo de colunas, navegação, filtros, tabelas, ações e ordem de leitura em telas estreitas e zoom."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "As fontes deste recorte são desktop. Validar os comportamentos mobile, sem assumir que a simples redução proporcional resolve a experiência."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Implementação e manutenção",
+              "k": [
+                {
+                  "n": "Célula · Dimensão",
+                  "k": [
+                    "Implementação e manutenção"
+                  ]
+                },
+                {
+                  "n": "Célula · O que especificar por tela",
+                  "k": [
+                    "Origem de dados, integrações, estados assíncronos, versão, responsáveis e atualização documental."
+                  ]
+                },
+                {
+                  "n": "Célula · Como conferir",
+                  "k": [
+                    "Conferir a implementação com o desenho e registrar desvios; nenhuma chamada externa, animação ou persistência foi comprovada aqui."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Cartões de leitura",
+          "k": [
+            {
+              "n": "Escopo coberto",
+              "k": [
+                "Escopo coberto",
+                "Home; Busca; Soluções; Recursos; Modelos; Dados e auxílio de campo volátil; Judiciário; Números do banco; Desafios e problemas; Desafios públicos; Problemas públicos; submissão de solução; inscrição de problema; voluntariado; privacidade; sucesso; 404 e carregamento."
+              ]
+            },
+            {
+              "n": "Fonte de verdade para a coleção",
+              "k": [
+                "Fonte de verdade para a coleção",
+                "HANDOFF DEVS › Novo escopo. Consultar o conjunto completo para comparar variantes e detalhes não reproduzidos. Este capítulo explica o conceito e usa somente alguns exemplos; não substitui as telas nem o registro de decisões."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Limite da evidência e continuidade",
+          "k": [
+            "Limite da evidência e continuidade",
+            "O conteúdo foi produzido a partir das telas e referências auxiliares existentes no Figma. Não houve teste com usuários, execução dos formulários, verificação de APIs, auditoria jurídica ou validação funcional. Confirmar as particularidades com os responsáveis e manter este capítulo sincronizado a cada decisão de escopo ou publicação."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "14 · Mascotes, personagens e ilustrações",
+      "k": [
+        "14 · Mascotes, personagens e ilustrações",
+        "A arara aparece como personagem recorrente do BBSIA. As pranchas abaixo reproduzem as artes do projeto e mostram como a mesma identidade acompanha assuntos diferentes.",
+        {
+          "n": "Prancha · identidade, poses e aplicações",
+          "k": [
+            "A arara em três poses",
+            "A silhueta, a plumagem azul e a modelagem permitem reconhecer a mascote quando o gesto muda. Escolha a pose a partir da posição do título, dos cartões e da ação na composição.",
+            {
+              "n": "Três poses da arara",
+              "k": [
+                {
+                  "n": "Mascote 1",
+                  "k": [
+                    {
+                      "n": "Arte original · Mascote 1",
+                      "mockup": "10058:24422",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Dúvida",
+                    "O ponto de interrogação explicita a dúvida. Combine a pose com uma pergunta escrita ou com ajuda contextual."
+                  ]
+                },
+                {
+                  "n": "Mascote 2",
+                  "k": [
+                    {
+                      "n": "Arte original · Mascote 2",
+                      "mockup": "10058:24426",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Indicação",
+                    "A ponta da asa conduz o olhar. Posicione o elemento indicado no lado para o qual a asa aponta."
+                  ]
+                },
+                {
+                  "n": "Mascote 3",
+                  "k": [
+                    {
+                      "n": "Arte original · Mascote 3",
+                      "mockup": "10058:24430",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Voo",
+                    "As asas abertas ocupam a largura da cena. Reserve margem lateral para preservar a silhueta em recortes menores."
+                  ]
+                }
+              ]
+            },
+            "Ilustrações por assunto",
+            "O título identifica a área do portal. A cena acrescenta contexto para quem a vê. Os links abrem as artes originais e permitem conferir recorte, cores e proporção.",
+            {
+              "n": "Notícias, desafios e modelos",
+              "k": [
+                {
+                  "n": "Notícias",
+                  "k": [
+                    {
+                      "n": "Arte original · Notícias",
+                      "mockup": "10058:24437",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Notícias",
+                    "O jornal e a leitura conjunta situam a notícia."
+                  ]
+                },
+                {
+                  "n": "Desafios públicos",
+                  "k": [
+                    {
+                      "n": "Arte original · Desafios públicos",
+                      "mockup": "10058:24441",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Desafios públicos",
+                    "A personagem apresenta um objeto enquanto a arara acompanha o gesto."
+                  ]
+                },
+                {
+                  "n": "Modelos abertos",
+                  "k": [
+                    {
+                      "n": "Arte original · Modelos abertos",
+                      "mockup": "10058:24445",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Modelos abertos",
+                    "O símbolo de código no notebook remete ao tema técnico."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Soluções, capacitação e dados",
+              "k": [
+                {
+                  "n": "Soluções de IA",
+                  "k": [
+                    {
+                      "n": "Arte original · Soluções de IA",
+                      "mockup": "10058:24450",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Soluções de IA",
+                    "A postura de apresentação aproxima a mascote e o personagem."
+                  ]
+                },
+                {
+                  "n": "Capacitação",
+                  "k": [
+                    {
+                      "n": "Arte original · Capacitação",
+                      "mockup": "10058:24454",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Capacitação",
+                    "O livro e o capelo remetem à aprendizagem."
+                  ]
+                },
+                {
+                  "n": "Dados para IA",
+                  "k": [
+                    {
+                      "n": "Arte original · Dados para IA",
+                      "mockup": "10058:24458",
+                      "w": 395,
+                      "h": 214
+                    },
+                    "Dados para IA",
+                    "O tablet e o gráfico situam a consulta de dados."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Critérios de uso",
+              "k": [
+                {
+                  "n": "Leitura do banner",
+                  "k": [
+                    "Enquadramento",
+                    "Reserve espaço para o título e a ação. Ao reduzir a largura, confira se o corte preserva o gesto e se a ilustração continua afastada da área de leitura."
+                  ]
+                },
+                {
+                  "n": "Alternativa textual",
+                  "k": [
+                    "O que o leitor de tela precisa ouvir",
+                    "Se a arte acompanha um título que já comunica o assunto, use alternativa vazia na imagem decorativa. Se o gesto for a única indicação de uma ação, escreva essa orientação ao lado do controle."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "A arara no fluxo de Recursos e na confirmação",
+              "k": [
+                "A mascote dentro da interface",
+                "A imagem de Arara aparece no banner de Recursos em ambos os temas (claro e escuro). A Arara aparece na tela de sucesso. No catálogo, o título identifica a coleção. Na confirmação, a mensagem deve dizer o que foi concluído e oferecer a próxima ação.",
+                {
+                  "n": "Duas tarefas e dois temas",
+                  "k": [
+                    {
+                      "n": "Recursos · tema claro",
+                      "k": [
+                        "Recursos · tema claro",
+                        {
+                          "n": "Tela original",
+                          "mockup": "10058:24474",
+                          "w": 407,
+                          "h": 255
+                        }
+                      ]
+                    },
+                    {
+                      "n": "Recursos · tema escuro",
+                      "k": [
+                        "Recursos · tema escuro",
+                        {
+                          "n": "Tela original",
+                          "mockup": "10058:24477",
+                          "w": 407,
+                          "h": 255
+                        }
+                      ]
+                    },
+                    {
+                      "n": "Confirmação de envio",
+                      "k": [
+                        "Confirmação de envio",
+                        {
+                          "n": "Tela original",
+                          "mockup": "10058:24480",
+                          "w": 407,
+                          "h": 255
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Ilustrações em estados de sistema",
+                  "k": [
+                    "Quando a ilustração acompanha uma mensagem de estado",
+                    "O padrão GOV.BR para estados vazios orienta que título e mensagem expliquem o ocorrido. No BBSIA, a arara pode acompanhar a orientação. A ação de recuperação precisa estar escrita e disponível como controle, inclusive quando a imagem não for exibida.",
+                    "Consultar o padrão GOV.BR para estados vazios"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

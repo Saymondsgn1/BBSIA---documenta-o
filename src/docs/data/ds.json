@@ -1,0 +1,4022 @@
+{
+  "n": "04 - Design System",
+  "k": [
+    "REVISÃO 16.11.2026",
+    {
+      "n": "Abertura",
+      "k": [
+        {
+          "n": "Abertura · texto e imagem",
+          "k": [
+            {
+              "n": "Introdução",
+              "k": [
+                {
+                  "n": "Frame 2",
+                  "k": [
+                    {
+                      "n": "Frame 1",
+                      "k": [
+                        "Design system BBSIA"
+                      ]
+                    },
+                    "Fundamentos, tokens e componentes para experiências consistentes nos temas claro e escuro."
+                  ]
+                },
+                {
+                  "n": "Frame 2147241404",
+                  "k": [
+                    {
+                      "n": "Frame 2147241401",
+                      "k": [
+                        "GOV.BR · base compartilhada"
+                      ]
+                    },
+                    {
+                      "n": "Frame 2147241402",
+                      "k": [
+                        "BBSIA · camada de produto"
+                      ]
+                    },
+                    {
+                      "n": "Frame 2147241403",
+                      "k": [
+                        "LIGHT + DARK"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Arara 3",
+              "mockup": "10058:21919",
+              "w": 260,
+              "h": 261
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "Índice visual",
+      "k": [
+        "Conteúdo",
+        {
+          "n": "Atalhos do capítulo",
+          "k": [
+            "01 · Modelo, princípios e propriedade",
+            "02 · Composição do sistema",
+            "03 · Cores e tokens semânticos"
+          ]
+        },
+        {
+          "n": "Atalhos do capítulo",
+          "k": [
+            "04 · Tipografia",
+            "05 · Layout e responsividade",
+            "06 · Componentes BBSIA em Light e Dark"
+          ]
+        },
+        {
+          "n": "Atalhos do capítulo",
+          "k": [
+            "07 · Estados, acessibilidade e conteúdo"
+          ]
+        }
+      ]
+    },
+    {
+      "n": "01 · Modelo, princípios e propriedade",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "DESIGN SYSTEM BBSIA  /  FUNDAMENTOS",
+            "01 · Modelo, princípios e propriedade",
+            "Como a base GOV.BR e as decisões próprias do BBSIA se conectam e como o sistema deve evoluir com clareza, consistência e responsabilidade."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 4",
+          "k": [
+            {
+              "n": "Legenda editorial · OBSERVADO",
+              "k": [
+                "OBSERVADO",
+                "Biblioteca GOV.BR, variáveis e componentes identificados no Figma."
+              ]
+            },
+            {
+              "n": "Legenda editorial · PROPOSTA",
+              "k": [
+                "PROPOSTA",
+                "Princípios, papéis e fluxo de contribuição recomendados para o BBSIA."
+              ]
+            },
+            {
+              "n": "Legenda editorial · A VALIDAR",
+              "k": [
+                "A VALIDAR",
+                "Responsáveis, aprovação, publicação e vínculo com o código."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "01 / MODELO DO SISTEMA",
+            "Uma base compartilhada, uma expressão própria",
+            "Reutilizar padrões públicos e estendê-los com decisões semânticas e componentes do produto."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 8",
+          "k": [
+            {
+              "n": "Camada 1",
+              "k": [
+                "01 · BASE COMPARTILHADA",
+                "Biblioteca GOV.BR",
+                "Fundamentos e componentes públicos reutilizados como referência, com a origem registrada no arquivo."
+              ]
+            },
+            "→",
+            {
+              "n": "Camada 2",
+              "k": [
+                "02 · CAMADA SEMÂNTICA",
+                "Variáveis BBSIA",
+                "Papéis de cor e modos Light/Dark traduzem a base em significados e superfícies da experiência."
+              ]
+            },
+            "→",
+            {
+              "n": "Camada 3",
+              "k": [
+                "03 · EXPRESSÃO DO PRODUTO",
+                "Componentes BBSIA",
+                "Banners, sessões, filtros, menus, botões, chips, ícones e cards resolvem tarefas próprias do banco."
+              ]
+            },
+            "→",
+            {
+              "n": "Camada 4",
+              "k": [
+                "04 · EXPERIÊNCIA",
+                "Padrões e páginas",
+                "Combinações de componentes estruturam catálogo, busca, detalhes, participação e outros percursos."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "02 / FRONTEIRAS DE PROPRIEDADE",
+            "O que é compartilhado e o que pertence ao produto",
+            "Separar origem, adaptação e responsabilidade evita duplicação e divergência de implementação."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 12",
+          "k": [
+            {
+              "n": "Biblioteca de referência",
+              "k": [
+                "BASE GOV.BR",
+                "Reutilizar com rastreabilidade",
+                "Consultar a orientação pública e manter a origem dos componentes reconhecível. Se houver adaptação local, registrar o que mudou, por que mudou e onde a variação é aplicada."
+              ]
+            },
+            {
+              "n": "Camada do produto",
+              "k": [
+                "EXTENSÃO BBSIA",
+                "Evoluir com contexto",
+                "Manter tokens semânticos, temas e componentes específicos do banco. A mudança precisa indicar os acervos, tarefas e estados afetados, além da compatibilidade entre Figma e implementação."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "03 / PRINCÍPIOS DE DECISÃO",
+            "Princípios que orientam cada escolha",
+            "Critérios para avaliar novos componentes, tokens, variantes e exceções."
+          ]
+        },
+        {
+          "n": "Conjunto de cards · intervalo 16",
+          "k": [
+            {
+              "n": "Linha de conteúdo 16",
+              "k": [
+                {
+                  "n": "Princípio 01",
+                  "k": [
+                    {
+                      "n": "Frame 2147241418",
+                      "k": [
+                        {
+                          "n": "Frame 2147241414",
+                          "k": [
+                            {
+                              "n": "Frame 2147241413",
+                              "k": [
+                                "01"
+                              ]
+                            },
+                            "Começar pela tarefa pública"
+                          ]
+                        },
+                        "Organizar navegação e conteúdo pelo que a pessoa precisa resolver; usar termos que façam sentido mesmo sem familiaridade com IA.",
+                        "NA PRÁTICA  ·  A pessoa entende o próximo passo sem conhecer a estrutura interna do banco."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Princípio 02",
+                  "k": [
+                    {
+                      "n": "Frame 2147241412",
+                      "k": [
+                        {
+                          "n": "Frame 2147241411",
+                          "k": [
+                            "02"
+                          ]
+                        },
+                        "Reutilizar antes de criar"
+                      ]
+                    },
+                    "Buscar primeiro uma solução existente na biblioteca GOV.BR e no catálogo BBSIA; criar uma exceção somente quando a necessidade não for coberta.",
+                    "NA PRÁTICA  ·  Toda extensão registra a lacuna que resolve e o custo de manter mais uma variante."
+                  ]
+                },
+                {
+                  "n": "Princípio 03",
+                  "k": [
+                    {
+                      "n": "Frame 2147241406",
+                      "k": [
+                        {
+                          "n": "Frame 2147241405",
+                          "k": [
+                            "03"
+                          ]
+                        },
+                        "Acessibilidade como padrão"
+                      ]
+                    },
+                    "Projetar contraste, foco, teclado, leitura, zoom, conteúdo e estados como requisitos do componente desde o início.",
+                    "NA PRÁTICA  ·  A validação cobre uso por teclado, tecnologias assistivas e diferentes condições de leitura."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 17",
+              "k": [
+                {
+                  "n": "Princípio 04",
+                  "k": [
+                    {
+                      "n": "Frame 2147241417",
+                      "k": [
+                        {
+                          "n": "Frame 2147241416",
+                          "k": [
+                            {
+                              "n": "Frame 2147241415",
+                              "k": [
+                                "04"
+                              ]
+                            },
+                            "Um sistema, dois temas"
+                          ]
+                        },
+                        "Preservar significado e hierarquia no Light e no Dark, usando tokens semânticos em vez de cores improvisadas.",
+                        "NA PRÁTICA  ·  O componente mantém contraste, estado e reconhecimento nos dois modos."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Princípio 05",
+                  "k": [
+                    {
+                      "n": "Frame 2147241410",
+                      "k": [
+                        {
+                          "n": "Frame 2147241409",
+                          "k": [
+                            "05"
+                          ]
+                        },
+                        "Mostrar origem e limites"
+                      ]
+                    },
+                    "Distinguir informação declarada, verificada, indisponível ou ainda pendente; deixar a fonte e o contexto próximos do dado.",
+                    "NA PRÁTICA  ·  A pessoa consegue identificar quem publicou o dado e quando ele foi conferido."
+                  ]
+                },
+                {
+                  "n": "Princípio 06",
+                  "k": [
+                    {
+                      "n": "Frame 2147241408",
+                      "k": [
+                        {
+                          "n": "Frame 2147241407",
+                          "k": [
+                            "06"
+                          ]
+                        },
+                        "Consistência sem rigidez"
+                      ]
+                    },
+                    "Manter padrões compartilhados e permitir variações justificadas por tarefa, conteúdo, dispositivo ou acervo.",
+                    "NA PRÁTICA  ·  A exceção tem justificativa, responsável e plano de revisão."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "04 / CICLO DE EVOLUÇÃO",
+            "Da necessidade à manutenção",
+            "Fluxo recomendado para tornar mudanças rastreáveis, testáveis e sustentáveis."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 21",
+          "k": [
+            {
+              "n": "Etapa 01 · PROPOR",
+              "k": [
+                "01 · PROPOR",
+                "Problema e evidência",
+                "Qual tarefa ou lacuna precisa de suporte? Quem é afetado?"
+              ]
+            },
+            "→",
+            {
+              "n": "Etapa 02 · AVALIAR",
+              "k": [
+                "02 · AVALIAR",
+                "Reuso e impacto",
+                "Há solução GOV.BR/BBSIA? Quais temas, telas e times serão afetados?"
+              ]
+            },
+            "→",
+            {
+              "n": "Etapa 03 · ESPECIFICAR",
+              "k": [
+                "03 · ESPECIFICAR",
+                "Design e conteúdo",
+                "Definir anatomia, tokens, variantes, estados, conteúdo e comportamento responsivo."
+              ]
+            },
+            "→",
+            {
+              "n": "Etapa 04 · VALIDAR",
+              "k": [
+                "04 · VALIDAR",
+                "Uso e implementação",
+                "Revisar acessibilidade, testar o fluxo e conferir paridade com engenharia."
+              ]
+            },
+            "→",
+            {
+              "n": "Etapa 05 · PUBLICAR",
+              "k": [
+                "05 · PUBLICAR",
+                "Versão e manutenção",
+                "Registrar responsável, estado, mudanças, compatibilidade e próxima revisão."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Nota do ciclo",
+          "k": [
+            "Critério de pronto  ·  Um item só deve ser apresentado como estável quando especificação, comportamento, acessibilidade, documentação e implementação estiverem alinhados."
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "05 / CONTRATO DE DOCUMENTAÇÃO",
+            "O que registrar em cada ativo",
+            "Checklist de handoff para design, conteúdo e engenharia."
+          ]
+        },
+        {
+          "n": "Conjunto de cards · intervalo 16",
+          "k": [
+            {
+              "n": "Linha de conteúdo 26",
+              "k": [
+                {
+                  "n": "Contrato · PROPÓSITO",
+                  "k": [
+                    "PROPÓSITO",
+                    "Quando usar, para quem e que tarefa apoia."
+                  ]
+                },
+                {
+                  "n": "Contrato · CONFIGURAÇÃO",
+                  "k": [
+                    "CONFIGURAÇÃO",
+                    "Anatomia, propriedades, variantes e limites."
+                  ]
+                },
+                {
+                  "n": "Contrato · COMPORTAMENTO",
+                  "k": [
+                    "COMPORTAMENTO",
+                    "Ações, foco, hover, selecionado, carregamento, vazio, erro e desabilitado."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 27",
+              "k": [
+                {
+                  "n": "Contrato · RESPONSIVIDADE",
+                  "k": [
+                    "RESPONSIVIDADE",
+                    "Reflow, conteúdo longo, zoom e comportamento em telas estreitas."
+                  ]
+                },
+                {
+                  "n": "Contrato · ACESSIBILIDADE",
+                  "k": [
+                    "ACESSIBILIDADE",
+                    "Contraste, teclado, nome acessível, semântica e anúncio de estados."
+                  ]
+                },
+                {
+                  "n": "Contrato · MANUTENÇÃO",
+                  "k": [
+                    "MANUTENÇÃO",
+                    "Responsável, origem, versão, dependências e histórico de mudança."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "02 · Composição do sistema",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "02 · Composição do sistema",
+            "Como valores, componentes e padrões se combinam para transformar decisões do Design System em experiências completas do BBSIA.",
+            "ESTRUTURA DO SISTEMA  ·  BASE GOV.BR + CAMADA BBSIA"
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 4",
+          "k": [
+            {
+              "n": "Legenda editorial · INVENTÁRIO OBSERVADO",
+              "k": [
+                "INVENTÁRIO OBSERVADO",
+                "Bibliotecas, variáveis e componentes identificados no arquivo."
+              ]
+            },
+            {
+              "n": "Legenda editorial · ORGANIZAÇÃO PROPOSTA",
+              "k": [
+                "ORGANIZAÇÃO PROPOSTA",
+                "Níveis de composição usados para explicar relações e dependências."
+              ]
+            },
+            {
+              "n": "Legenda editorial · A VALIDAR",
+              "k": [
+                "A VALIDAR",
+                "Correspondência entre componentes Figma, código e publicação."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "01 / HIERARQUIA",
+            "Da origem do valor à experiência",
+            "A sequência representa dependências de design. Os nomes são uma estrutura de leitura para o BBSIA; não exigem uma taxonomia rígida por átomos, moléculas ou organismos."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 8",
+          "k": [
+            {
+              "n": "Nível 1",
+              "k": [
+                "01 · ORIGEM",
+                "Primitivos e base",
+                "Escalas de cor, medidas, tipografia e referências reutilizadas."
+              ]
+            },
+            "→",
+            {
+              "n": "Nível 2",
+              "k": [
+                "02 · SIGNIFICADO",
+                "Tokens semânticos",
+                "Papéis de cor e propriedades que mudam por tema Light/Dark."
+              ]
+            },
+            "→",
+            {
+              "n": "Nível 3",
+              "k": [
+                "03 · INTERFACE",
+                "Componentes",
+                "Peças reutilizáveis com variantes, conteúdo, comportamento e estados."
+              ]
+            },
+            "→",
+            {
+              "n": "Nível 4",
+              "k": [
+                "04 · TAREFA",
+                "Padrões e templates",
+                "Combinações que apoiam um objetivo e definem estrutura recorrente."
+              ]
+            },
+            "→",
+            {
+              "n": "Nível 5",
+              "k": [
+                "05 · CONTEXTO",
+                "Páginas e fluxos",
+                "Acervos e jornadas do BBSIA com conteúdo e estados reais."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Regra de composição",
+          "k": [
+            "O nível depende da função do ativo: classifique pelo papel que cumpre, pela relação com outros elementos e pela tarefa que viabiliza."
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "02 / INVENTÁRIO DO ARQUIVO",
+            "Onde cada parte do BBSIA vive",
+            "A organização observada no Figma combina uma biblioteca pública de referência com páginas próprias, variáveis e conjuntos de componentes do produto."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 13",
+          "k": [
+            {
+              "n": "Base GOV.BR",
+              "k": [
+                "BIBLIOTECA DE REFERÊNCIA",
+                "Biblioteca GOV.BR",
+                "Base compartilhada de estilos e componentes públicos. Consultar sua documentação e manter a origem visível quando uma peça é reutilizada."
+              ]
+            },
+            {
+              "n": "Fundamentos BBSIA",
+              "k": [
+                "VARIÁVEIS E FUNDAMENTOS",
+                "Papéis do produto",
+                "As variáveis organizam paletas de origem e papéis semânticos. A coleção de tema mapeia valores para Light e Dark; tipografia e ícones completam a linguagem visual."
+              ]
+            },
+            {
+              "n": "Componentes BBSIA",
+              "k": [
+                "BIBLIOTECA DO PRODUTO",
+                "Peças reutilizáveis",
+                "O arquivo separa Banner, Sessões, Bandeiras, Filtro, Header, Menu, Botões, Chips, Ícones e Cards em bibliotecas/páginas próprias."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "03 / EXEMPLOS DE COMPOSIÇÃO",
+            "Componentes ganham sentido em conjunto",
+            "Os exemplos conectam peças que aparecem no arquivo a decisões de experiência. A combinação final precisa ser conferida com o protótipo vigente."
+          ]
+        },
+        {
+          "n": "Conjunto de cards · intervalo 17",
+          "k": [
+            {
+              "n": "Linha de conteúdo 17",
+              "k": [
+                {
+                  "n": "Exemplo A · AÇÃO",
+                  "k": [
+                    "A · AÇÃO",
+                    "Botão primário",
+                    "Token de CTA + rótulo Rawline + ícone. Definir hierarquia, alvo clicável, estados, foco visível e diferença entre ação principal e secundária."
+                  ]
+                },
+                {
+                  "n": "Exemplo B · DESCOBERTA",
+                  "k": [
+                    "B · DESCOBERTA",
+                    "Busca e filtros",
+                    "Campo de busca + filtros + chips ativos + resultados. Preservar consulta e critérios ao aplicar, remover ou limpar filtros."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 18",
+              "k": [
+                {
+                  "n": "Exemplo C · CATÁLOGO",
+                  "k": [
+                    "C · CATÁLOGO",
+                    "Card de solução",
+                    "Superfície + título + metadados + tags + ação. Priorizar informação que permite reconhecer e comparar o item antes da abertura do detalhe."
+                  ]
+                },
+                {
+                  "n": "Exemplo D · NAVEGAÇÃO",
+                  "k": [
+                    "D · NAVEGAÇÃO",
+                    "Header e menu",
+                    "Marca + navegação + ações + menu responsivo. Manter hierarquia, localização, acesso por teclado e retorno ao foco de origem."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "04 / RELAÇÃO ENTRE CAMADAS",
+            "O que especificar em cada nível",
+            "Uma documentação útil explica de onde vem cada decisão e como ela se propaga até a interface."
+          ]
+        },
+        {
+          "n": "Matriz de composição",
+          "k": [
+            {
+              "n": "Cabeçalho da matriz",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "NÍVEL"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "EXEMPLO NO BBSIA"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "RELAÇÃO"
+                  ]
+                },
+                {
+                  "n": "Célula 4",
+                  "k": [
+                    "REGISTRO NO HANDOFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 1",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Primitivo / base"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "Escala de cor ou componente GOV.BR"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Origem ou referência compartilhada"
+                  ]
+                },
+                {
+                  "n": "Célula 4",
+                  "k": [
+                    "Fonte, licença/referência e limite de alteração."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Fundo linha 2",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Token semântico"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "CTA, fundo, texto, borda por tema"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Associa valor a um papel e ao modo"
+                  ]
+                },
+                {
+                  "n": "Célula 4",
+                  "k": [
+                    "Nome, papel, valor Light/Dark e contraste."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 3",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Componente"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "Botão, chip, filtro, card ou header"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Combina tokens e conteúdo em peça reutilizável"
+                  ]
+                },
+                {
+                  "n": "Célula 4",
+                  "k": [
+                    "Anatomia, propriedades, variantes, estados e acessibilidade."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Fundo linha 4",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Padrão / template"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "Busca com filtros; catálogo e detalhe"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Combina componentes para uma tarefa recorrente"
+                  ]
+                },
+                {
+                  "n": "Célula 4",
+                  "k": [
+                    "Objetivo, regra de composição, comportamento e exceções."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 5",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Página / fluxo"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "Soluções, Recursos, Dados ou Modelos"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Aplica padrões a conteúdo e contexto concretos"
+                  ]
+                },
+                {
+                  "n": "Célula 4",
+                  "k": [
+                    "Jornada, destinos, estados e critérios de aceite."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "05 / REGRAS DE COMPOSIÇÃO",
+            "Uma estrutura flexível, com relações explícitas",
+            "Use a hierarquia para localizar ativos e explicar dependências, sem classificar por abstração."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 26",
+          "k": [
+            {
+              "n": "Regra 1",
+              "k": [
+                "REGRA 01",
+                "Nomeie pela função",
+                "Use nomes reconhecíveis para o time e relacionados à tarefa, à superfície ou ao contexto. A taxonomia deve simplificar a conversa."
+              ]
+            },
+            {
+              "n": "Regra 2",
+              "k": [
+                "REGRA 02",
+                "Componha por necessidade",
+                "Agrupe componentes quando a combinação recorrente resolve uma tarefa real; documente limites e alternativas."
+              ]
+            },
+            {
+              "n": "Regra 3",
+              "k": [
+                "REGRA 03",
+                "Rastreie a mudança",
+                "Registre a origem da peça, tokens usados, telas afetadas, responsável pela revisão e status de maturidade."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Referências de estrutura",
+          "k": [
+            "REFERÊNCIAS  ·  QT / Atomic Design — composição hierárquica sem dependência de rótulos rígidos · Carbon — Foundations, Components e Patterns como níveis distintos de orientação. Usar as categorias que comunicam melhor o sistema BBSIA."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "03 · Cores e tokens semânticos",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "03 · Cores e tokens semânticos",
+            "Referência de valores e papéis de cor em Light e Dark. Use tokens semânticos e confira transparência e contraste no contexto final.",
+            "INVENTÁRIO DO FIGMA  ·  COLEÇÃO LIGHT/DARKMODE + CORES-BASE GOV.BR"
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 4",
+          "k": [
+            {
+              "n": "Legenda · OBSERVADO",
+              "k": [
+                "OBSERVADO",
+                "49 tokens semânticos com valores Light/Dark e paleta de origem."
+              ]
+            },
+            {
+              "n": "Legenda · ORGANIZADO",
+              "k": [
+                "ORGANIZADO",
+                "12 grupos por uso, com códigos e amostras pareadas."
+              ]
+            },
+            {
+              "n": "Legenda · A VALIDAR",
+              "k": [
+                "A VALIDAR",
+                "Contraste, transparências e estado visual na aplicação final."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "01 / PAPÉIS SEMÂNTICOS",
+            "Um papel, dois modos",
+            "Os tokens preservam o significado da interface enquanto os valores de superfície, texto e componentes se adaptam ao tema."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 8",
+          "k": [
+            {
+              "n": "Prévia Light",
+              "k": [
+                "TEMA LIGHT",
+                "Solução pública em destaque",
+                {
+                  "n": "Botão primário",
+                  "k": [
+                    "Acessar a solução"
+                  ]
+                },
+                "Texto principal com contexto para apoiar a leitura e a decisão.",
+                "CTA · #155BCB\nRótulo · #FFFFFF",
+                "Texto · #071D41"
+              ]
+            },
+            {
+              "n": "Prévia Dark",
+              "k": [
+                "TEMA DARK",
+                "Solução pública em destaque",
+                {
+                  "n": "Botão primário",
+                  "k": [
+                    "Acessar a solução"
+                  ]
+                },
+                "Texto principal com contexto para apoiar a leitura e a decisão.",
+                "CTA · #155BCB\nRótulo · #FFFFFF",
+                "Texto · #FFFFFF"
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Nota sobre a prévia",
+          "k": [
+            "Leitura: a cor do CTA permanece #155BCB nos dois modos; o papel do texto e o fundo são resolvidos pelos tokens do tema."
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "02 / CATÁLOGO DE TOKENS",
+            "Valores semânticos Light e Dark"
+          ]
+        },
+        {
+          "n": "Tabela completa de tokens",
+          "k": [
+            {
+              "n": "Cabeçalho da tabela",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "TOKEN / PAPEL"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "LIGHT · VALOR"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "DARK · VALOR"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · CARDS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CARDS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "03 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Card/card (pure-0 | blue-warm-80)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Card/card (pure-0 | blue-warm-80)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#252F3E"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Card/card 2 (Gray-02 | blue-warm-70 )",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Card/card 2 (Gray-02 | blue-warm-70 )"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#F8F8F8"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#252F3E"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Card/card azul claro (blue-warm-vivid-05 | blue-warm-80)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Card/card azul claro (blue-warm-vivid-05 | blue-warm-80)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#EDF5FF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#252F3E"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · TEXTO",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "TEXTO"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "11 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto azul escuro, branco (blue-warm-vivid-90 | pure-0)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto azul escuro, branco (blue-warm-vivid-90 | pure-0)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto (blue-warm-vivid-70 | blue-warm-30)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto (blue-warm-vivid-70 | blue-warm-30)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#1351B4"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#98AFD2"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto branco (pure-0)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto branco (pure-0)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto Azul escuro, branco (blue-warm-vivid-90 | pure-0)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto Azul escuro, branco (blue-warm-vivid-90 | pure-0)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto azul (blue-warm-vivid-50 | blue-40)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto azul (blue-warm-vivid-50 | blue-40)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#2670E8"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#98AFD2"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto verde (green-60)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto verde (green-60)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#4C6424"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#EAF4DD"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto vermelho (red-vivid-60)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto vermelho (red-vivid-60)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#B50909"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#F3E1E4"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto amarelo (yellow-vivid-50)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto amarelo (yellow-vivid-50)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#947100"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FAF3D1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto tag azul (blue-warm-vivid-60 | blue-warm-05)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto tag azul (blue-warm-vivid-60 | blue-warm-05)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#155BCB"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#D4E5FF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto cinza (gray-cool-40 | gray-40)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto cinza (gray-cool-40 | gray-40)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#8D9297 · 75%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#98AFD2 · 65%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Texto/texto cinza escuro (gray-cool-70 | blue-warm-vivid-40)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Texto/texto cinza escuro (gray-cool-70 | blue-warm-vivid-40)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#3D4551"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#ADCDFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · ELEMENTOS DE BAIXO CONTRASTE",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "ELEMENTOS DE BAIXO CONTRASTE"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "02 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Elementos baixo contraste/Elementos baixo contraste 2 (gray cool-20 | gray-60)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Elementos baixo contraste/Elementos baixo contraste 2 (gray cool-20 | gray-60)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#C6CACE"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#2F4668 · 80%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Elementos baixo contraste/Elemento baixo contraste - sidebar (FFFFFF | Blue-warm-80)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Elementos baixo contraste/Elemento baixo contraste - sidebar (FFFFFF | Blue-warm-80)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#C6CACE · 0%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#2F4668"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · GRADIENTES",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "GRADIENTES"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "03 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Gradiente/Gradiente home 100%",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Gradiente/Gradiente home 100%"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Gradiente/Gradiente home 0%",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Gradiente/Gradiente home 0%"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF · 0%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF · 0%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Gradiente/Escurecer mesh gradient home",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Gradiente/Escurecer mesh gradient home"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#000000 · 0%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#000000 · 25%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · CHIPS E TAGS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CHIPS E TAGS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "09 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag azul escuro (blue-warm-vivid-60)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag azul escuro (blue-warm-vivid-60)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#155BCB"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#155BCB"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag azul bebê (blue-warm-vivid-10 | blue-vivid-10)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag azul bebê (blue-warm-vivid-10 | blue-vivid-10)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#D4E5FF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#274863"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag azul claro (blue-warm-vivid-05 | blue-vivid-20)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag azul claro (blue-warm-vivid-05 | blue-vivid-20)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#EDF5FF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#2C608A · 60%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag vermelho (red-cool-05)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag vermelho (red-cool-05)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#F3E1E4"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#E52207 · 40%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag amarelo (yellow-vivid-05)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag amarelo (yellow-vivid-05)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FAF3D1"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#947100 · 50%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag cinza (gray-05)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag cinza (gray-05)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#F0F0F0"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#345D96 · 20%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/chip|tag verde (green-05)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/chip|tag verde (green-05)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#EAF4DD"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#607F35 · 50%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/Chip|tag para home",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/Chip|tag para home"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF · 10%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF · 10%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Chip|Tag/Chip|tag icon banner",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Chip|Tag/Chip|tag icon banner"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#345D96 · 20%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · CTAS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CTAS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "05 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · CTA/CTA para botões (blue-warm-vivid-60)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CTA/CTA para botões (blue-warm-vivid-60)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#155BCB"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#155BCB"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · CTA/CTA para textos (azul claro) (blue-warm-vivid-60)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CTA/CTA para textos (azul claro) (blue-warm-vivid-60)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#155BCB"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#81AEFC"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · CTA/CTA login gov",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CTA/CTA login gov"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#2670E8"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · CTA/CTA submeter solução",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CTA/CTA submeter solução"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#071D41"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · CTA/CTA para textos 2",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CTA/CTA para textos 2"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#155BCB"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · TIPOGRAFIA",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "TIPOGRAFIA"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "03 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Tipografia/tipografia-pure (pure-0 | blue-warm-90)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Tipografia/tipografia-pure (pure-0 | blue-warm-90)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#13171F"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Tipografia/tipografia-pure (pure-0 | pure-0)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Tipografia/tipografia-pure (pure-0 | pure-0)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Tipografia/tipografia (blue-warm-vivid-70 | pure-0)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Tipografia/tipografia (blue-warm-vivid-70 | pure-0)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#1351B4"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · ÍCONES",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "ÍCONES"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "03 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Icon/icon pure (pure-0 | blue-warm-90)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Icon/icon pure (pure-0 | blue-warm-90)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Icon/icon|sidebar|blue-warm-vivid-90",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Icon/icon|sidebar|blue-warm-vivid-90"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Icon/icon (blue-warm-vivid-70 | pure-0)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Icon/icon (blue-warm-vivid-70 | pure-0)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#1351B4"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · FUNDOS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "FUNDOS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "01 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Fundo/fundo (pure-0 | blue-warm-90)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Fundo/fundo (pure-0 | blue-warm-90)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#13171F"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · SOMBRAS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "SOMBRAS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "01 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Sombra/sombra (superficie 1)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Sombra/sombra (superficie 1)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#333333 · 16%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#DCDCDC · 5%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · ELEMENTOS ESPECIAIS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "ELEMENTOS ESPECIAIS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "06 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Especiais/Header (blue-warm-vivid-50 | blue-warm-80)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Especiais/Header (blue-warm-vivid-50 | blue-warm-80)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#1351B4"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#0B1A4B"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Especiais/Sidebar (blue-warm-vivid-50 | blue-warm-90)",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Especiais/Sidebar (blue-warm-vivid-50 | blue-warm-90)"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#F5F6F7"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#13171F"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Especiais/Footer",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Especiais/Footer"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#030915"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Especiais/Banner",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Especiais/Banner"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#EDF5FF"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#13171F"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Especiais/Banner contorno",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Especiais/Banner contorno"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#FFFFFF · 0%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#1351B4"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Header",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Header"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#0B1A4B"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#0B1A4B"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · ESTADOS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "ESTADOS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "02 TOKENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Estados/foco/cor",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Estados/foco/cor"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#C2850C"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFBE2E"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Estados/alternancia/primeiro-plano-hover",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Estados/alternancia/primeiro-plano-hover"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "#FFFFFF"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "03 / CORES DE ORIGEM",
+            "Paleta-base GOV.BR",
+            "Valores de referência que aparecem na biblioteca de cores do arquivo. "
+          ]
+        },
+        {
+          "n": "Conjunto de cards · intervalo 16",
+          "k": [
+            {
+              "n": "Linha de conteúdo 16",
+              "k": [
+                {
+                  "n": "Cor de origem · blue-warm-vivid-50",
+                  "k": [
+                    "blue-warm-vivid-50",
+                    "#2670E8"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · blue-warm-vivid-60",
+                  "k": [
+                    "blue-warm-vivid-60",
+                    "#155BCB"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · blue-warm-vivid-70",
+                  "k": [
+                    "blue-warm-vivid-70",
+                    "#1351B4"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · blue-warm-vivid-80",
+                  "k": [
+                    "blue-warm-vivid-80",
+                    "#0C326F"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · blue-warm-vivid-90",
+                  "k": [
+                    "blue-warm-vivid-90",
+                    "#071D41"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · blue-40",
+                  "k": [
+                    "blue-40",
+                    "#4F97D1"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · blue-60",
+                  "k": [
+                    "blue-60",
+                    "#2C608A"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 17",
+              "k": [
+                {
+                  "n": "Cor de origem · green-50",
+                  "k": [
+                    "green-50",
+                    "#607F35"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · green-60",
+                  "k": [
+                    "green-60",
+                    "#4C6424"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · gray-cool-10",
+                  "k": [
+                    "gray-cool-10",
+                    "#DFE1E2"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · gray-cool-20",
+                  "k": [
+                    "gray-cool-20",
+                    "#C6CACE"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · gray-cool-70",
+                  "k": [
+                    "gray-cool-70",
+                    "#3D4551"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · pure-0",
+                  "k": [
+                    "pure-0",
+                    "#FFFFFF"
+                  ]
+                },
+                {
+                  "n": "Cor de origem · pure-100",
+                  "k": [
+                    "pure-100",
+                    "#000000"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "04 / USO E VALIDAÇÃO",
+            "Cor precisa funcionar em contexto",
+            "A amostra isolada ajuda a identificar o valor; a validação acontece com o par real de texto e fundo, em cada tema e estado."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 21",
+          "k": [
+            {
+              "n": "Contraste para texto",
+              "k": [
+                "WCAG 2.2 · TEXTO",
+                "Verificar o par",
+                "Texto comum requer contraste mínimo de 4,5:1; texto grande, 3:1. Medir a combinação aplicada, sem inferir conformidade pelo nome ou pela cor do token."
+              ]
+            },
+            {
+              "n": "Contraste de interface",
+              "k": [
+                "WCAG 2.2 · CONTROLES",
+                "Testar limites e foco",
+                "Elementos gráficos essenciais e limites de controles precisam se distinguir do entorno. Verificar foco, seleção e estados em fundos reais e nos dois temas."
+              ]
+            },
+            {
+              "n": "Opacidade e significado",
+              "k": [
+                "VALORES COMPOSTOS",
+                "Preservar transparências",
+                "Valores com percentual, 0% ou sombra dependem da composição com a superfície. Manter a opacidade documentada e validar o resultado renderizado."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "04 · Tipografia",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "04 · Tipografia",
+            "Rawline é a família tipográfica dos estilos locais. A escala de tamanhos e entrelinhas se adapta aos modos de responsividade definidos no arquivo.",
+            "RAWLINE",
+            "Regular · Medium · SemiBold · Bold · ExtraBold"
+          ]
+        },
+        {
+          "n": "Tabela tipográfica",
+          "k": [
+            {
+              "n": "Linha de conteúdo 5",
+              "k": [
+                "NÍVEL",
+                "DESKTOP · 1280",
+                "MOBILE · 420",
+                "ENTRELINHA · DESKTOP / MOBILE"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 7",
+              "k": [
+                "H1",
+                "40 px",
+                "36 px",
+                "55 / 50 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 8",
+              "k": [
+                "H2",
+                "36 px",
+                "32 px",
+                "50 / 44 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 10",
+              "k": [
+                "H3",
+                "32 px",
+                "24 px",
+                "44 / 33 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 11",
+              "k": [
+                "H4",
+                "24 px",
+                "20 px",
+                "33 / 28 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 13",
+              "k": [
+                "H5",
+                "20 px",
+                "18 px",
+                "28 / 25 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 14",
+              "k": [
+                "H6",
+                "18 px",
+                "16 px",
+                "25 / 20 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 16",
+              "k": [
+                "P",
+                "16 px",
+                "16 px",
+                "20 / 17 px"
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 17",
+              "k": [
+                "SMALL",
+                "12 px",
+                "12 px",
+                "17 / 17 px"
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Nota de nomenclatura",
+          "k": [
+            "Os estilos locais cobrem H1–H6, parágrafo e small, com pesos variados. A auditoria identificou nomes inconsistentes; normalizar somente após verificar uso e mapeamento para código."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "05 · Layout e responsividade",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "DESIGN SYSTEM BBSIA  /  FUNDAMENTOS",
+            "05 · Layout e responsividade",
+            "Dimensões observadas, interpretação dos modos e critérios para validar a experiência em diferentes larguras de tela.",
+            "REFERÊNCIA Figma  ·  MODOS DESKTOP 1280 PX + MOBILE 420 PX"
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 5",
+          "k": [
+            {
+              "n": "Legenda · OBSERVADO",
+              "k": [
+                "OBSERVADO",
+                "Tamanhos, paddings e larguras recuperados do arquivo."
+              ]
+            },
+            {
+              "n": "Legenda · INTERPRETADO",
+              "k": [
+                "INTERPRETADO",
+                "Composição dos frames e relações dimensionais."
+              ]
+            },
+            {
+              "n": "Legenda · A VALIDAR",
+              "k": [
+                "A VALIDAR",
+                "Breakpoints, constraints e comportamento intermediário."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "01 / MODOS DO ARQUIVO",
+            "Duas referências de composição",
+            "As larguras abaixo são valores dos modos presentes no Figma. O conteúdo interno é dimensionado para ilustrar a área útil e não substitui os frames de produto."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 9",
+          "k": [
+            {
+              "n": "Modo Desktop",
+              "k": [
+                "DESKTOP · FRAME DE REFERÊNCIA",
+                "1280 px de canvas  ·  64 px de padding lateral  ·  área útil calculada: 1152 px"
+              ]
+            },
+            {
+              "n": "Modo Mobile",
+              "k": [
+                "MOBILE · FRAME DE REFERÊNCIA",
+                "420 px de canvas\n24 px de padding lateral\n372 px de área útil calculada",
+                "O esquema reduz as medidas para visualização; a largura útil decorre de 420 − 24 − 24 px."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Nota sobre breakpoints",
+          "k": [
+            "Importante  ·  1280 px e 420 px são referências de composição do arquivo. O Figma não documenta os pontos exatos de troca de layout na implementação."
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "02 / MEDIDAS OBSERVADAS",
+            "Valores documentados no Figma",
+            "Os números permanecem iguais aos modos da coleção. A unidade px foi explicitada para dimensões; propriedades booleanas ficam como true/false."
+          ]
+        },
+        {
+          "n": "Tabela de medidas responsivas",
+          "k": [
+            {
+              "n": "Cabeçalho da tabela",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "TOKEN / PROPRIEDADE"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "DESKTOP · 1280 PX"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "MOBILE · 420 PX"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · SESSÕES · ESTRUTURA E ESPAÇAMENTO",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "SESSÕES · ESTRUTURA E ESPAÇAMENTO"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "08 ITENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "1280 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "420 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Padding lateral",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Padding lateral"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "64 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "24 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Espaçamento entre sessões",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Espaçamento entre sessões"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "24 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "0 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Padding superior",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Padding superior"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "40 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "0 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Padding inferior",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Padding inferior"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "80 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "0 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Espaçamento entre conteúdo e paginação",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Espaçamento entre conteúdo e paginação"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "32 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "0 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Espaçamento entre navbare tags",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Espaçamento entre navbare tags"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "0 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "0 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Sessões)/Espaçamento entre searchbar e tags",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Sessões)/Espaçamento entre searchbar e tags"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "0 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "0 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · CARDS · LARGURAS E ALTURAS",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "CARDS · LARGURAS E ALTURAS"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "07 ITENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/Card orientações/largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/Card orientações/largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "162 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "246 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/Dados e links/Largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/Dados e links/Largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "267 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "164 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/Paginação 2/Largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/Paginação 2/Largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "520 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "404 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/big number 2/largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/big number 2/largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "255 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "371 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/solução compacto e card de desafio/Largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/solução compacto e card de desafio/Largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "250 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "372 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/Valores/Largura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/Valores/Largura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "356 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "372 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Auto-layout (Cards)/Valores/Altura",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Auto-layout (Cards)/Valores/Altura"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "284 px"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "247 px"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Grupo · VARIANTES · FLAGS DE DESKTOP",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "VARIANTES · FLAGS DE DESKTOP"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "02 ITENS"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Desktop true",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Desktop true"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "true"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "false"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Desktop false",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Desktop false"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "false"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "true"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "03 / COMPORTAMENTO RESPONSIVO",
+            "Adapte pela tarefa e pelo espaço disponível",
+            "Orientações propostas para validar com produto e engenharia; não representam regras já comprovadas no código."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 18",
+          "k": [
+            {
+              "n": "Regra · reflow",
+              "k": [
+                "PROPOSTA 01",
+                "Reflow antes de reduzir",
+                "Empilhar colunas e controles quando o conteúdo perder legibilidade. Evitar esconder informação essencial ou exigir rolagem horizontal para leitura."
+              ]
+            },
+            {
+              "n": "Regra · largura fluida",
+              "k": [
+                "PROPOSTA 02",
+                "Usar limites claros",
+                "Confirmar quais larguras são fixed, hug ou fill. Cards devem respeitar a largura útil e crescer ou reduzir sem cortar texto, ações ou metadados."
+              ]
+            },
+            {
+              "n": "Regra · sequência",
+              "k": [
+                "PROPOSTA 03",
+                "Preservar hierarquia",
+                "Manter a sequência de leitura, a prioridade da busca e os nomes dos controles ao reorganizar navegação, filtros, paginação e cards."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "04 / MATRIZ DE VALIDAÇÃO",
+            "Teste em larguras intermediárias",
+            "Os pontos intermediários são checkpoints de teste, não breakpoints oficiais do BBSIA. Ajustar a matriz após confirmar os valores implementados."
+          ]
+        },
+        {
+          "n": "Conjunto de cards · intervalo 16",
+          "k": [
+            {
+              "n": "Linha de conteúdo 22",
+              "k": [
+                {
+                  "n": "Checkpoint 320 px",
+                  "k": [
+                    "REFLOW WCAG",
+                    "320 px",
+                    "Conferir leitura e funcionalidade sem rolagem bidimensional para conteúdo comum."
+                  ]
+                },
+                {
+                  "n": "Checkpoint 420 px",
+                  "k": [
+                    "MODO MOBILE OBSERVADO",
+                    "420 px",
+                    "Validar padding de 24 px, área útil calculada de 372 px e largura dos componentes."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 23",
+              "k": [
+                {
+                  "n": "Checkpoint 768 px",
+                  "k": [
+                    "CHECKPOINT PROPOSTO",
+                    "768 px",
+                    "Observar transição entre composições compactas e médias; registrar quando colunas e filtros mudam."
+                  ]
+                },
+                {
+                  "n": "Checkpoint 1280 px",
+                  "k": [
+                    "MODO DESKTOP OBSERVADO",
+                    "1280 px",
+                    "Validar canvas, padding lateral de 64 px, composição de cards e limites de linha."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "05 / HANDOFF E REFERÊNCIAS",
+            "O que precisa estar definido",
+            "Separar medidas de design, constraints do componente e breakpoints de implementação."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 27",
+          "k": [
+            {
+              "n": "Handoff · BREAKPOINTS",
+              "k": [
+                "BREAKPOINTS",
+                "Confirmar ",
+                "Faixas e condições exatas de mudança do layout; unidade viewport e regra de inclusão."
+              ]
+            },
+            {
+              "n": "Handoff · CONSTRAINTS",
+              "k": [
+                "CONSTRAINTS",
+                "Confirmar ",
+                "Larguras fixed/hug/fill, min/max, wrap e comportamento de conteúdos longos."
+              ]
+            },
+            {
+              "n": "Handoff · MOBILE",
+              "k": [
+                "MOBILE",
+                "Confirmar ",
+                "Estado de filtros, navegação, paginação, foco, ordem de leitura e ausência de overflow."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "06 · Componentes BBSIA em Light e Dark",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "06 · Componentes BBSIA em Light e Dark",
+            "Amostras das bibliotecas BBSIA em Light e Dark, com componentes vinculados aos tokens e às instâncias de origem."
+          ]
+        },
+        {
+          "n": "Amostras de componentes · intervalo 16",
+          "k": [
+            {
+              "n": "Linha de conteúdo 3",
+              "k": [
+                {
+                  "n": "Amostra · botão",
+                  "k": [
+                    "Botão · estado habilitado",
+                    {
+                      "n": "Temas Light e Dark",
+                      "k": [
+                        {
+                          "n": "Specimen light panel Botão · estado habilitado",
+                          "k": [
+                            "LIGHT",
+                            {
+                              "n": "Botão · estado habilitado · Light",
+                              "k": [
+                                "Button"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Specimen dark panel Botão · estado habilitado",
+                          "k": [
+                            "DARK",
+                            {
+                              "n": "Botão · estado habilitado · Dark",
+                              "k": [
+                                "Button"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Amostra · ação de filtro",
+                  "k": [
+                    "Ação de filtro · padrão",
+                    {
+                      "n": "Temas Light e Dark",
+                      "k": [
+                        {
+                          "n": "Specimen light panel Ação de filtro · padrão",
+                          "k": [
+                            "LIGHT",
+                            {
+                              "n": "Ação de filtro · padrão · Light",
+                              "k": [
+                                {
+                                  "n": "Frame 2147241160",
+                                  "k": [
+                                    {
+                                      "n": "Filtros / Limpar filtros",
+                                      "k": [
+                                        "Limpar Filtros"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Specimen dark panel Ação de filtro · padrão",
+                          "k": [
+                            "DARK",
+                            {
+                              "n": "Ação de filtro · padrão · Dark",
+                              "k": [
+                                {
+                                  "n": "Frame 2147241160",
+                                  "k": [
+                                    {
+                                      "n": "Filtros / Limpar filtros",
+                                      "k": [
+                                        "Limpar Filtros"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 4",
+              "k": [
+                {
+                  "n": "Amostra · chip de status",
+                  "k": [
+                    "Chip de status · piloto",
+                    {
+                      "n": "Temas Light e Dark",
+                      "k": [
+                        {
+                          "n": "Specimen light panel Chip de status · piloto",
+                          "k": [
+                            "LIGHT",
+                            {
+                              "n": "Chip de status · piloto · Light",
+                              "k": [
+                                {
+                                  "n": "Frame 635305",
+                                  "k": [
+                                    "circle"
+                                  ]
+                                },
+                                {
+                                  "n": "Frame 122",
+                                  "k": [
+                                    "Piloto"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Specimen dark panel Chip de status · piloto",
+                          "k": [
+                            "DARK",
+                            {
+                              "n": "Chip de status · piloto · Dark",
+                              "k": [
+                                {
+                                  "n": "Frame 635305",
+                                  "k": [
+                                    "circle"
+                                  ]
+                                },
+                                {
+                                  "n": "Frame 122",
+                                  "k": [
+                                    "Piloto"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Amostra · menu",
+                  "k": [
+                    "Menu · soluções",
+                    {
+                      "n": "Temas Light e Dark",
+                      "k": [
+                        {
+                          "n": "Specimen light panel Menu · soluções",
+                          "k": [
+                            "LIGHT",
+                            {
+                              "n": "Menu · soluções · Light",
+                              "k": [
+                                {
+                                  "n": "Menu- título",
+                                  "k": [
+                                    {
+                                      "n": "Frame 3",
+                                      "k": [
+                                        "Soluções",
+                                        "chevron-down"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Specimen dark panel Menu · soluções",
+                          "k": [
+                            "DARK",
+                            {
+                              "n": "Menu · soluções · Dark",
+                              "k": [
+                                {
+                                  "n": "Menu- título",
+                                  "k": [
+                                    {
+                                      "n": "Frame 3",
+                                      "k": [
+                                        "Soluções",
+                                        "chevron-down"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Amostra · card de solução",
+              "k": [
+                "Card · solução",
+                {
+                  "n": "Temas Light e Dark",
+                  "k": [
+                    {
+                      "n": "Tema Light Card · solução",
+                      "k": [
+                        "LIGHT",
+                        {
+                          "n": "Card · solução · Light",
+                          "k": [
+                            {
+                              "n": "Container",
+                              "k": [
+                                {
+                                  "n": "Container",
+                                  "k": [
+                                    {
+                                      "n": "Text",
+                                      "k": [
+                                        "Solução"
+                                      ]
+                                    },
+                                    {
+                                      "n": "Paragraph",
+                                      "k": [
+                                        "Chatbots inteligentes reduzem o tempo de resposta em até 80% e ampliam a disponibilidade 24/7."
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "Tema Dark Card · solução",
+                      "k": [
+                        "DARK",
+                        {
+                          "n": "Card · solução · Dark",
+                          "k": [
+                            {
+                              "n": "Container",
+                              "k": [
+                                {
+                                  "n": "Container",
+                                  "k": [
+                                    {
+                                      "n": "Text",
+                                      "k": [
+                                        "Solução"
+                                      ]
+                                    },
+                                    {
+                                      "n": "Paragraph",
+                                      "k": [
+                                        "Chatbots inteligentes reduzem o tempo de resposta em até 80% e ampliam a disponibilidade 24/7."
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Amostra · banner Light",
+              "k": [
+                "Banner compacto  /  LIGHT",
+                {
+                  "n": "Banner compacto · Light",
+                  "k": [
+                    {
+                      "n": "Banner 3 - compacto",
+                      "k": [
+                        {
+                          "n": "ChatGPT Image 18 de set. de 2026, 14_27_43 1",
+                          "mockup": "I10058:23388;6308:144509",
+                          "w": 477,
+                          "h": 193
+                        },
+                        {
+                          "n": "Frame 2147240968",
+                          "k": [
+                            {
+                              "n": "Frame 2147240966",
+                              "k": [
+                                {
+                                  "n": "Frame 2147241283",
+                                  "k": [
+                                    "Soluções Reutilizáveis",
+                                    "Chatbots & Assistentes"
+                                  ]
+                                },
+                                {
+                                  "n": "Frame 2147240964",
+                                  "k": [
+                                    {
+                                      "n": "Paragraph",
+                                      "k": [
+                                        "Conheça soluções de inteligência artificial em destaque, desenvolvidas para apoiar diferentes áreas, otimizar processos e ampliar o impacto da tecnologia no setor público."
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Amostra · banner Dark",
+              "k": [
+                "Banner compacto  /  DARK",
+                {
+                  "n": "Banner compacto · Dark",
+                  "k": [
+                    {
+                      "n": "Banner 3 - compacto",
+                      "k": [
+                        {
+                          "n": "ChatGPT Image 18 de set. de 2026, 14_27_43 1",
+                          "mockup": "I10058:23392;6308:144509",
+                          "w": 477,
+                          "h": 193
+                        },
+                        {
+                          "n": "Frame 2147240968",
+                          "k": [
+                            {
+                              "n": "Frame 2147240966",
+                              "k": [
+                                {
+                                  "n": "Frame 2147241283",
+                                  "k": [
+                                    "Soluções Reutilizáveis",
+                                    "Chatbots & Assistentes"
+                                  ]
+                                },
+                                {
+                                  "n": "Frame 2147240964",
+                                  "k": [
+                                    {
+                                      "n": "Paragraph",
+                                      "k": [
+                                        "Conheça soluções de inteligência artificial em destaque, desenvolvidas para apoiar diferentes áreas, otimizar processos e ampliar o impacto da tecnologia no setor público."
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Amostra · cabeçalho Light",
+              "k": [
+                "Header /  LIGHT",
+                {
+                  "n": "Cabeçalho principal · Light",
+                  "k": [
+                    {
+                      "n": "Frame 120",
+                      "k": [
+                        {
+                          "n": "Frame 635311",
+                          "k": [
+                            {
+                              "n": "Frame 119",
+                              "k": [
+                                "Banco Brasileiro de Soluções em IA"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Frame 635281",
+                          "k": [
+                            {
+                              "n": "Frame 635313",
+                              "k": [
+                                "Início"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635315",
+                              "k": [
+                                "Soluções"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635314",
+                              "k": [
+                                "Recursos"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635316",
+                              "k": [
+                                "Dados"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635317",
+                              "k": [
+                                "Modelos"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Frame 635280",
+                          "k": [
+                            {
+                              "n": "Frame 77",
+                              "k": [
+                                {
+                                  "n": "funcionalidades",
+                                  "k": [
+                                    {
+                                      "n": "button",
+                                      "k": [
+                                        {
+                                          "n": "icon",
+                                          "k": [
+                                            "Adjust"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "n": "Botão / CTA contextual",
+                              "k": [
+                                {
+                                  "n": "Frame 2147240984",
+                                  "k": [
+                                    "Submeter solução"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "n": "Botão / CTA contextual",
+                              "k": [
+                                {
+                                  "n": "Frame 2147240984",
+                                  "k": [
+                                    "Seja voluntário (a)"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Amostra · cabeçalho Dark",
+              "k": [
+                "Cabeçalho principal  /  DARK",
+                {
+                  "n": "Cabeçalho principal · Dark",
+                  "k": [
+                    {
+                      "n": "Frame 120",
+                      "k": [
+                        {
+                          "n": "Frame 635311",
+                          "k": [
+                            {
+                              "n": "Frame 119",
+                              "k": [
+                                "Banco Brasileiro de Soluções em IA"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Frame 635281",
+                          "k": [
+                            {
+                              "n": "Frame 635313",
+                              "k": [
+                                "Início"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635315",
+                              "k": [
+                                "Soluções"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635314",
+                              "k": [
+                                "Recursos"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635316",
+                              "k": [
+                                "Dados"
+                              ]
+                            },
+                            {
+                              "n": "Frame 635317",
+                              "k": [
+                                "Modelos"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "n": "Frame 635280",
+                          "k": [
+                            {
+                              "n": "Frame 77",
+                              "k": [
+                                {
+                                  "n": "funcionalidades",
+                                  "k": [
+                                    {
+                                      "n": "button",
+                                      "k": [
+                                        {
+                                          "n": "icon",
+                                          "k": [
+                                            "Adjust"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "n": "Botão / CTA contextual",
+                              "k": [
+                                {
+                                  "n": "Frame 2147240984",
+                                  "k": [
+                                    "Submeter solução"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "n": "Botão / CTA contextual",
+                              "k": [
+                                {
+                                  "n": "Frame 2147240984",
+                                  "k": [
+                                    "Seja voluntário (a)"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de conteúdo 10",
+              "k": [
+                {
+                  "n": "Amostra · ícone Light",
+                  "k": [
+                    "ÍCONE LINEAR  /  LIGHT"
+                  ]
+                },
+                {
+                  "n": "Amostra · ícone Dark",
+                  "k": [
+                    "ÍCONE LINEAR  /  DARK"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "07 · Estados, acessibilidade e conteúdo",
+      "k": [
+        {
+          "n": "Bloco editorial",
+          "k": [
+            "07 · Estados, acessibilidade e conteúdo",
+            "A auditoria localiza 49 cores semânticas Light/Dark, 2 tokens de opacidade e 6 strings de conteúdo; também inclui 10 variáveis de scrollbar e 12 chaves na coleção de strings de erro. Contraste e comportamento exigem validação nas superfícies finais."
+          ]
+        },
+        {
+          "n": "Linha estado Foco",
+          "k": [
+            "Foco",
+            "#C2850C Light · #FFBE2E Dark",
+            "Foco visível para teclado; avaliar sobre superfícies e contornos adjacentes."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 4",
+          "k": [
+            "Hover",
+            "16% Light · 30% Dark",
+            "Não depender só da cor; preservar rótulo, affordance e estabilidade."
+          ]
+        },
+        {
+          "n": "Linha estado Pressionado",
+          "k": [
+            "Pressionado",
+            "45% Light · 65% Dark",
+            "Feedback imediato sem deslocar conteúdo nem perder leitura."
+          ]
+        },
+        {
+          "n": "Linha de conteúdo 6",
+          "k": [
+            "Disabled",
+            "Estados disponíveis em botões, filtros e campos",
+            "Mostrar indisponibilidade sem apagar o rótulo e indicar como recuperar."
+          ]
+        },
+        {
+          "n": "Checklist acessibilidade",
+          "k": [
+            "VALIDAR EM AMBOS OS TEMAS",
+            "Contraste de texto, foco e ícones · navegação por teclado · nome acessível para ícones funcionais · área de toque · zoom e reflow · estado não comunicado só por cor · erros com instrução de correção."
+          ]
+        },
+        "Há propriedades genéricas ou inconsistentes em algumas famílias (ex.: “Variante 2”, “Carrousel”). Padronizar nomes semânticos de tema, estado, tamanho, seleção, expansão, orientação e dispositivo após verificar referências e dependências.",
+        {
+          "n": "Linha de conteúdo 9",
+          "k": [
+            {
+              "n": "Scrollbar inventory · card",
+              "k": [
+                "SCROLLBAR · 10 VARIÁVEIS / 4 MODOS",
+                "Interativa e thumb mínimo: 44 px · visual: 6 px\nThumb vertical (Base / Desktop / Tablet / Mobile): 88 / 132 / 196 / 196 px\nThumb horizontal: 88 / 943 / 297 / 55 px\nMínimo vertical: 176 / 220 / 284 / 284 px\nMínimo horizontal: 176 / 1031 / 385 / 143 px\nFoco: 2 px · cores #526680 (default) / #BCC5D1 (disabled)"
+              ]
+            },
+            {
+              "n": "Content variables · card",
+              "k": [
+                "CONTEÚDO · 18 VARIÁVEIS STRING",
+                "Light/Dark: 6 campos de conteúdo do card de solução (número, título, descrição, órgão, desafio e tags); os valores são iguais nos dois modos.\n\nA coleção “Strings da página de erro” contém 12 chaves, incluindo código 404 e textos de erro, mas também campos de card. Revisar organização, nomes e responsabilidade da coleção."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

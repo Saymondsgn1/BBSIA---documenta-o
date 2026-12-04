@@ -1,0 +1,1091 @@
+{
+  "n": "03 · Busca, catálogo e detalhes",
+  "k": [
+    "REVISÃO 16.11.2026",
+    {
+      "n": "Abertura, legenda e índice",
+      "k": [
+        {
+          "n": "Abertura",
+          "k": [
+            {
+              "n": "Introdução",
+              "k": [
+                {
+                  "n": "Frame 2",
+                  "k": [
+                    {
+                      "n": "Frame 1",
+                      "k": [
+                        "Busca, catálogo e detalhes",
+                        "Da pergunta certa ao próximo passo confiável."
+                      ]
+                    },
+                    "Documentação da experiência de descoberta no Banco Brasileiro de Soluções de IA: escopo de busca, filtros, cartões, fichas, estados e retorno aos resultados."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Arara 3",
+              "mockup": "10058:21413",
+              "w": 260,
+              "h": 261
+            }
+          ]
+        },
+        {
+          "n": "Legenda editorial",
+          "k": [
+            {
+              "n": "OBSERVADO",
+              "k": [
+                "OBSERVADO",
+                "Conteúdo e rotas vistos no portal público."
+              ]
+            },
+            {
+              "n": "PROPOSTO",
+              "k": [
+                "PROPOSTO",
+                "Critérios de experiência para avaliar com UX e engenharia."
+              ]
+            },
+            {
+              "n": "A VALIDAR",
+              "k": [
+                "A VALIDAR",
+                "Comportamento dinâmico ainda não exercitado."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Índice visual",
+          "k": [
+            "Conteúdp",
+            {
+              "n": "Atalhos do capítulo",
+              "k": [
+                "01 · O modelo de descoberta",
+                "02 · Superfícies de busca e escopo",
+                "03 · Fluxos"
+              ]
+            },
+            {
+              "n": "Atalhos do capítulo",
+              "k": [
+                "04 · Da lista ao detalhe",
+                "05 · Filtros e combinações",
+                "06 · Jornada UX proposta"
+              ]
+            },
+            {
+              "n": "Atalhos do capítulo",
+              "k": [
+                "07 · Conteúdo do cartão e da ficha",
+                "08 · Estados e recuperação",
+                "09 · Acessibilidade e critérios de aceite"
+              ]
+            },
+            {
+              "n": "Atalhos do capítulo",
+              "k": [
+                "10 · Pesquisa e decisões pendentes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "01 · O modelo de descoberta",
+      "k": [
+        "01 · O modelo de descoberta",
+        "O BBSIA parte da necessidade pública: procurar pelo problema, comparar itens e decidir o próximo passo com contexto suficiente. Busca é uma porta de entrada; cada acervo também oferece exploração e filtros próprios.",
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Pergunta central",
+              "k": [
+                "Pergunta central",
+                "A pessoa conhece o nome de uma tecnologia ou descreve uma tarefa? O site atende às duas intenções em diferentes acervos. Em Soluções, o campo pergunta “Qual problema você deseja resolver?”; em Modelos, exemplos como “resumir documentos” ajudam quem não conhece o nome técnico."
+              ]
+            },
+            {
+              "n": "O que esta página cobre",
+              "k": [
+                "O que essa página cobre",
+                "Busca na home e buscas locais; filtros, contagem, cartões e lista; página de detalhe; saída para fontes oficiais; retorno e recuperação. O catálogo /catalogo é o eixo principal, com Modelos, Dados, Recursos e Prompts como acervos relacionados."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Limites da evidência",
+              "k": [
+                "Limites da evidência",
+                "Análise de páginas públicas, rotas, rótulos e conteúdo consultados em 16/11/2026. Não foram enviados formulários nem executados testes com pessoas. "
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "02 · Superfícies de busca e escopo",
+      "k": [
+        "02 · Superfícies de busca e escopo",
+        "A mesma palavra “busca” representa tarefas diferentes no BBSIA. Deixar o escopo visível ajuda a pessoa a entender onde os resultados podem aparecer.",
+        {
+          "n": "Tabela • 02 · Superfícies de busca e escopo",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Superfície",
+                "Evidência observada",
+                "Orientação de UX"
+              ]
+            },
+            {
+              "n": "Home",
+              "k": [
+                "Home",
+                "Campo “Buscar no banco”, com exemplos de termos. O escopo e a rota de resultados não são comprovados apenas pelo texto da página.",
+                "Explicitar o escopo pesquisado antes do envio. Não apresentar como busca geral até confirmar quais acervos ela indexa."
+              ]
+            },
+            {
+              "n": "Soluções /catalogo",
+              "k": [
+                "Soluções /catalogo",
+                "Busca local orientada por problema; botões de tipo de solução e seletores com ação “Aplicar filtros”.",
+                "Manter o contexto “problema que desejo resolver” e nomear os filtros de forma descritiva."
+              ]
+            },
+            {
+              "n": "Recursos /fundacao",
+              "k": [
+                "Recursos /fundacao",
+                "Campo local por recurso, tarefa, base, API ou tipo de dado. Categorias por esforço e alternância Grade / Lista.",
+                "Diferenciar consulta textual, categoria de esforço e visualização. Preservar critérios ao alternar formato."
+              ]
+            },
+            {
+              "n": "Dados /prontidao",
+              "k": [
+                "Dados /prontidao",
+                "Busca no guia por tarefa, base, órgão ou tema; fichas contextualizam acesso, licença e método de verificação.",
+                "Retornar resultados com atributos que permitam avaliar preparação e restrições da base."
+              ]
+            },
+            {
+              "n": "Modelos /modelos",
+              "k": [
+                "Modelos /modelos",
+                "Busca por tarefa ou modelo, exemplos de uso e filtros.",
+                "Permitir buscar em linguagem de tarefa sem exigir vocabulário de IA."
+              ]
+            },
+            {
+              "n": "Prompts /prompts",
+              "k": [
+                "Prompts /prompts",
+                "Busca pela tarefa e filtro por tema; resultado conduz a um detalhe com instrução e ação Copiar.",
+                "Exibir tema e tarefa no resultado; esclarecer que copiar não executa o prompt."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Não presumir uma busca única",
+              "k": [
+                "Não presumir uma busca única",
+                "O campo da home não basta para afirmar se há pesquisa unificada. Testar termos exclusivos em cada acervo e verificar se a página de resultado informa os grupos consultados, oferece filtro por grupo e mantém a consulta ao trocar de acervo."
+              ]
+            },
+            {
+              "n": "Referência visual aplicada",
+              "k": [
+                "Visual aplicado",
+                "Campo de busca identificável no início do site, rótulo acessível e envio explícito. Busca que leva a uma página de resultados. O padrão do BBSIA deve seguir o escopo e o volume real de cada acervo."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "03 · Fluxos",
+      "k": [
+        "03 · Fluxos",
+        "Percursos de descoberta identificados no site publicado: da entrada pela home à busca local, do refinamento ao detalhe e à fonte de origem. Atualizado em 16/11/2026.",
+        {
+          "n": "Entradas de descoberta na home",
+          "k": [
+            "PONTO DE PARTIDA · INÍCIO",
+            {
+              "n": "Rotas da página inicial",
+              "k": [
+                {
+                  "n": "Buscar no banco",
+                  "k": [
+                    "Buscar no banco",
+                    "Campo presente na home. Escopo, resultados e rota de destino não confirmados."
+                  ]
+                },
+                {
+                  "n": "Atalhos de acervo",
+                  "k": [
+                    "Atalhos de acervo",
+                    "Soluções · Recursos · Dados · Modelos · Prompts → abrem suas listagens."
+                  ]
+                },
+                {
+                  "n": "Explorar conteúdo",
+                  "k": [
+                    "Explorar conteúdo",
+                    "Destaques levam a detalhes; acervo e menu levam a Capacitação, Notícias, Judiciário e Desafios."
+                  ]
+                },
+                {
+                  "n": "Ações de participação",
+                  "k": [
+                    "Ações de participação",
+                    "Compartilhar solução, sugerir, enviar problema/ideia e voluntariado levam a percursos próprios."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Nove percursos de lista verificados. As fichas de Recursos, Dados, Modelos e Prompts também podem sugerir itens relacionados ou ações de contribuição.",
+        {
+          "n": "Fluxos observados",
+          "k": [
+            {
+              "n": "F01 · Soluções",
+              "k": [
+                "F01 · Soluções",
+                "/catalogo · buscar problema → tipo de ativo → seletores + Aplicar filtros → contagem / chips → cartão → detalhe → fonte, critérios ou Voltar aos resultados.\n\nO detalhe também exibe “Tenho interesse”; precisa ser testado."
+              ]
+            },
+            {
+              "n": "F02 · Recursos reutilizáveis",
+              "k": [
+                "F02 · Recursos reutilizáveis",
+                "/fundacao · buscar recurso → escolher esforço (instalar, conectar, desenvolver, estudar) → Grade / Lista → abrir ficha → consultar metadados / soluções relacionadas → fonte oficial.\n\nA listagem oferece também “Sugerir recurso”."
+              ]
+            },
+            {
+              "n": "F03 · Dados para IA",
+              "k": [
+                "F03 · Dados para IA",
+                "/prontidao · buscar por tarefa, base, órgão ou tema → filtros + Aplicar → ficha de prontidão → avaliar acesso, licença, cadência, limites e verificação → apontadores oficiais.\n\nFicha pode sinalizar campos voláteis e relacionar soluções."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Fluxos observados",
+          "k": [
+            {
+              "n": "F04 · Modelos abertos",
+              "k": [
+                "F04 · Modelos abertos",
+                "/modelos · buscar tarefa ou nome → exemplos + filtros → cartão → detalhe com usos, limitações, infraestrutura e variantes → conferir licença / fonte.\n\nPesos disponíveis não significam automaticamente open source."
+              ]
+            },
+            {
+              "n": "F05 · Prompts",
+              "k": [
+                "F05 · Prompts",
+                "/prompts · buscar tarefa → filtrar tema → abrir detalhe → ler cautelas → copiar e adaptar → revisar na ferramenta autorizada.\n\n“Sugerir melhoria” abre uma ação de contribuição; copiar não executa IA."
+              ]
+            },
+            {
+              "n": "F06 · Capacitação",
+              "k": [
+                "F06 · Capacitação",
+                "/capacitacao · buscar curso / tema / instituição → escolher categoria → comparar oferta → “Saiba mais” → instituição externa.\n\nInscrição, carga horária e certificado pertencem à ofertante; link avisa nova aba."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Fluxos observados",
+          "k": [
+            {
+              "n": "F07 · Notícias",
+              "k": [
+                "F07 · Notícias",
+                "/noticias · buscar termo → filtrar categoria → ler resumo, data e órgão → íntegra no site de origem.\n\nListagem sinaliza “Mais recente”; link externo avisa nova aba."
+              ]
+            },
+            {
+              "n": "F08 · Judiciário / CNJ",
+              "k": [
+                "F08 · Judiciário / CNJ",
+                "/judiciario · buscar nome / descrição / tribunal → Tribunal, tarefa e ordenação → Filtrar / Limpar tudo → refinar situação, tipo de IA, foco ou risco → ficha do projeto → fonte CNJ.\n\nDados são atribuídos ao CNJ/Sinapses; a página encaminha correções à origem."
+              ]
+            },
+            {
+              "n": "F09 · Desafios públicos",
+              "k": [
+                "F09 · Desafios públicos",
+                "/desafios · chamada em destaque ou busca por nome / problema / órgão → filtros + Aplicar → páginas de resultados → edital e fonte externa.\n\nProblemas públicos e Ideias são destinos locais relacionados, não filtros desta lista."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leitura de cobertura",
+          "k": [
+            {
+              "n": "Incluído nesta seção",
+              "k": [
+                "Incluído nesta seção",
+                "Home + buscas e refinamentos em 8 acervos, mais a listagem de Desafios; transição para detalhes e origens externas."
+              ]
+            },
+            {
+              "n": "Fluxos em outros capítulos",
+              "k": [
+                "Fluxos em outros capítulos",
+                "Contribuir / voluntariado / formulários, detalhes de desafios e páginas institucionais permanecem no escopo das páginas de participação e conteúdo."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Nota metodológica",
+          "k": [
+            "EVIDÊNCIA DE ROTAS E CONTEÚDO",
+            "A leitura pública confirmou os caminhos e os rótulos descritos. Persistência de filtros, busca geral, ordenação, foco ao voltar, mobile e estados dinâmicos seguem como itens de validação."
+          ]
+        }
+      ]
+    },
+    {
+      "n": "04 · Da lista ao detalhe",
+      "k": [
+        "04 · Da lista ao detalhe",
+        "O cartão ajuda a decidir qual registro abrir; o detalhe sustenta uma avaliação mais cuidadosa e direciona a pessoa à origem do item.",
+        {
+          "n": "Detalhe de solução · ALLiaNCE",
+          "k": [
+            "BREADCRUMB  /  Soluções de IA  ›  ALLiaNCE",
+            "Gestão Pública     ·     Em avaliação     ·     Ficha da solução / Model Card",
+            "ALLiaNCE",
+            "DINUM — Governo da França",
+            "Infraestrutura pública para serviços de inteligência artificial generativa, desenvolvida para que administrações experimentem, criem e operem produtos digitais em estrutura compartilhada.",
+            {
+              "n": "Conteúdo da ficha",
+              "k": [
+                {
+                  "n": "Sobre a solução",
+                  "k": [
+                    "Sobre a solução",
+                    "Síntese, problema atendido e contexto de uso."
+                  ]
+                },
+                {
+                  "n": "Ficha técnica",
+                  "k": [
+                    "Ficha técnica",
+                    "Origem, crédito do registro, tipo API e órgão responsável."
+                  ]
+                },
+                {
+                  "n": "Mais informações",
+                  "k": [
+                    "Mais informações",
+                    "Critérios de avaliação e links de origem."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Ações e retorno",
+              "k": [
+                {
+                  "n": "Acessar solução ↗",
+                  "k": [
+                    "Acessar solução",
+                    "Saída para a fonte de origem; deixar o destino externo evidente."
+                  ]
+                },
+                {
+                  "n": "Voltar aos resultados",
+                  "k": [
+                    "Voltar aos resultados",
+                    "Link existente na ficha de solução. Restauração integral da busca precisa ser testada."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Hierarquia sugerida pela ficha pública. Campos como segurança, licença e metadados faltantes devem ter estados explícitos quando forem aplicáveis e estiverem disponíveis.",
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Cartão • leitura rápida",
+              "k": [
+                "Cartão • leitura rápida",
+                "Hierarquia recomendada: problema / contexto em linguagem simples; nome do item; organização responsável; área; estado de avaliação; tipo; sinal de reuso ou risco quando houver evidência. Mostrar apenas metadados existentes e distingui-los de marcadores editoriais."
+              ]
+            },
+            {
+              "n": "Detalhe de solução",
+              "k": [
+                "Detalhe de solução",
+                "Exemplo publicado: breadcrumb Soluções de IA › ALLiaNCE; área e estado; nome e organização; visão geral; sobre a solução; ficha técnica; atualização; botão para acessar a solução; critérios; Voltar aos resultados. O site explicita que não hospeda nem homologa o item."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Detalhe de modelo",
+              "k": [
+                "Detalhe de modelo",
+                "Exemplo publicado: Modelos abertos › BERTimbau; origem, descrição, casos de uso, condições para colocar em uso, limitações, infraestrutura e variantes. O conteúdo responde para que serve e onde não serve."
+              ]
+            },
+            {
+              "n": "Detalhe de prompt",
+              "k": [
+                "Detalhe de prompt",
+                "Exemplo publicado: Banco de Prompts › Planejamento Estratégico (SWOT); tema, objetivo, cautelas antes de usar, corpo do prompt, Copiar e Sugerir melhoria. A ferramenta de IA é externa ao BBSIA."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Conteúdo de recursos e dados",
+              "k": [
+                "Conteúdo de recursos e dados",
+                "As listagens e filtros foram observados. A estrutura detalhada de todos os tipos de ficha varia; confirmar página por página antes de definir um template único. Dados precisam mostrar origem, método e data de verificação quando disponíveis."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "Recursos · da consulta à ficha",
+      "k": [
+        "Da consulta à ficha de um recurso",
+        "A barra oferece consulta e refinamento. O cartão oferece informações para escolher um resultado. A ficha reserva espaço para examinar o recurso antes de seguir para a origem.",
+        {
+          "n": "Consultar e refinar",
+          "k": [
+            "Consultar e refinar",
+            {
+              "n": "Exemplo do protótipo",
+              "mockup": "10058:21613",
+              "w": 1308,
+              "h": 140
+            }
+          ]
+        },
+        {
+          "n": "Comparar e consultar",
+          "k": [
+            {
+              "n": "Comparar um resultado",
+              "k": [
+                "Comparar um resultado",
+                {
+                  "n": "Exemplo do protótipo",
+                  "mockup": "10058:21617",
+                  "w": 626,
+                  "h": 230
+                }
+              ]
+            },
+            {
+              "n": "Examinar a ficha",
+              "k": [
+                "Examinar a ficha",
+                {
+                  "n": "Exemplo do protótipo",
+                  "mockup": "10058:21620",
+                  "w": 626,
+                  "h": 360
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "05 · Filtros e combinações",
+      "k": [
+        "05 · Filtros e combinações",
+        "Filtros só ajudam quando correspondem a decisões reais do público. A arquitetura deve permitir entender o conjunto, combinar critérios e desfazer escolhas sem perder o termo.",
+        {
+          "n": "Tabela • 05 · Filtros e combinações",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Padrão",
+                "Observado",
+                "Regra proposta para especificar"
+              ]
+            },
+            {
+              "n": "Tipo do ativo",
+              "k": [
+                "Tipo do ativo",
+                "Atalhos de tipo com contagem na página Soluções.",
+                "Permitir combinação coerente com outros filtros e distinguir seleção única de múltipla."
+              ]
+            },
+            {
+              "n": "Seletores avançados",
+              "k": [
+                "Seletores avançados",
+                "Seletores e ação Aplicar filtros no catálogo; valores não estão explicitados no texto capturado.",
+                "Registrar nome, valores, cardinalidade, dependência entre campos e efeito no total."
+              ]
+            },
+            {
+              "n": "Filtro ativo",
+              "k": [
+                "Filtro ativo",
+                "Um estado de catálogo filtrado mostra rótulo removível e ação Limpar filtros.",
+                "Mostrar cada critério aplicado em chip removível; Limpar filtros remove filtros e informa se preserva a busca."
+              ]
+            },
+            {
+              "n": "Contagem",
+              "k": [
+                "Contagem",
+                "Total de soluções aparece acima da lista e muda no estado filtrado.",
+                "Atualizar o total com a mesma consulta e comunicar atualização. Evitar resultados antigos enquanto novo conjunto carrega."
+              ]
+            },
+            {
+              "n": "Paginação",
+              "k": [
+                "Paginação",
+                "A listagem de desafios tem páginas; paginação do catálogo deve ser confirmada no estado atual e nos diferentes acervos.",
+                "Alterar filtros volta à página 1. Ao voltar do detalhe, restaurar página e posição quando possível."
+              ]
+            },
+            {
+              "n": "Ordenação",
+              "k": [
+                "Ordenação",
+                "Não confirmada para Soluções nas páginas consultadas.",
+                "Não expor seletor de ordenação sem critério definido. Se existir, nomear opções e explicar ordem padrão."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "A escolha entre “Aplicar” e atualização imediata",
+              "k": [
+                "A escolha entre “Aplicar” e atualização imediata",
+                "O catálogo apresenta uma ação explícita Aplicar filtros: respeitar esse padrão reduz surpresas quando vários critérios são definidos. Se uma categoria for imediata, sinalizar claramente o momento de atualização. Recomendações de NN/g associam atualização à intenção de exploração e alerta para mudanças que deslocam a página durante o refinamento."
+              ]
+            },
+            {
+              "n": "Pesquisa necessária",
+              "k": [
+                "Pesquisa necessária",
+                "Verificar com consultas reais quais atributos ajudam a decidir: área, tipo, maturidade, licença, abertura, dependência, risco, infraestrutura ou órgão. O Figma lista filtros mais extensos, porém eles não devem ser tratados como publicados até a validação com a aplicação."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "06 · Jornada UX proposta",
+      "k": [
+        "06 · Jornada UX proposta",
+        "Jornada sintetizada como proposta de UX a partir das entradas observadas. Recuperação, continuidade de busca e restauração do contexto devem ser confirmadas no produto.",
+        {
+          "n": "Fluxo de descoberta",
+          "k": [
+            "J01 · PROCURAR → COMPARAR → DECIDIR",
+            {
+              "n": "Etapas de busca",
+              "k": [
+                {
+                  "n": "01 · Descrever",
+                  "k": [
+                    "01 · Descrever",
+                    "Problema, tarefa ou nome de item. Campo e acervo devem explicitar o escopo."
+                  ]
+                },
+                {
+                  "n": "02 · Refinar",
+                  "k": [
+                    "02 · Refinar",
+                    "Aplicar tipo e seletores disponíveis; visualizar o que já está ativo."
+                  ]
+                },
+                {
+                  "n": "03 · Avaliar",
+                  "k": [
+                    "03 · Avaliar",
+                    "Comparar cartões e abrir a ficha com informações de uso."
+                  ]
+                },
+                {
+                  "n": "04 · Agir",
+                  "k": [
+                    "04 · Agir",
+                    "Acessar fonte oficial ou voltar à lista com a consulta preservada."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Saídas de navegação",
+              "k": [
+                {
+                  "n": "Há resultado relevante",
+                  "k": [
+                    "Há resultado relevante",
+                    "Lista → card → detalhe → fonte externa\nVoltar aos resultados"
+                  ]
+                },
+                {
+                  "n": "Não há correspondência",
+                  "k": [
+                    "Não há correspondência",
+                    "Manter a consulta → rever o termo / filtros → aplicar de novo\nPersistiu a necessidade? Abrir caminho para explorar outro acervo."
+                  ]
+                }
+              ]
+            },
+            "J02 · Para um modelo: tarefa → Modelos abertos → comparar finalidade / infraestrutura / limites → detalhe → validar condições e fonte. Para um prompt: tarefa → tema → detalhe → revisar cautelas → copiar → adaptar."
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "F01 · Busca por problema",
+              "k": [
+                "J01 · Busca por problema",
+                "Início → busca com problema em linguagem natural → destino e escopo informados → catálogo de Soluções → refinamento → cartão → detalhe → avaliar a ficha → acessar fonte externa ou voltar à lista."
+              ]
+            },
+            {
+              "n": "F02 · Busca por tipo ou tarefa",
+              "k": [
+                "J02 · Busca por tipo ou tarefa",
+                "Acervo relevante → termo por tarefa ou tipo → filtro disponível nesse acervo → comparar resumos → detalhe → verificar condições de uso e licença → abrir fonte / instituição."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "F03 · Retomar pesquisa",
+              "k": [
+                "J03 · Retomar pesquisa",
+                "Lista filtrada → abrir detalhe → Voltar aos resultados → termo, chips, página e foco restaurados. Rótulo de retorno foi observado; restauração integral não foi comprovada e é critério proposto."
+              ]
+            },
+            {
+              "n": "F04 · Zero correspondências",
+              "k": [
+                "J04 · Zero correspondências",
+                "Consulta sem itens → estado informa termo e filtros → editar termo, retirar um filtro ou limpar todos → reaplicar → total e lista atualizados. Se a necessidade persistir, oferecer alternativa relevante sem confundi-la com resultado da busca."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "07 · Conteúdo do cartão e da ficha",
+      "k": [
+        "07 · Conteúdo do cartão e da ficha",
+        "Uma mesma lógica de avaliação pode reunir informações com diferentes níveis de evidência. A interface precisa marcar a origem, o responsável e a atualidade dos dados.",
+        {
+          "n": "Tabela • 07 · Conteúdo do cartão e da ficha",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Bloco de informação",
+                "Pergunta respondida",
+                "UX"
+              ]
+            },
+            {
+              "n": "Identificação",
+              "k": [
+                "Identificação",
+                "O que é e quem responde por isso?",
+                "Nome claro, organização, origem e tipo; abrir a ficha com link acessível."
+              ]
+            },
+            {
+              "n": "Problema e uso",
+              "k": [
+                "Problema e uso",
+                "Que necessidade atende e em qual cenário?",
+                "Resumo legível antes de siglas; separar problema, propósito e descrição técnica."
+              ]
+            },
+            {
+              "n": "Maturidade e avaliação",
+              "k": [
+                "Maturidade e avaliação",
+                "Qual estágio e o que o selo significa?",
+                "Explicar status junto à primeira ocorrência; não confundir revisão, maturidade e homologação."
+              ]
+            },
+            {
+              "n": "Reuso e dependência",
+              "k": [
+                "Reuso e dependência",
+                "Posso adaptar? De que depende?",
+                "Exibir licença, requisitos, abertura e infraestrutura com estados “não informado” e “não aplicável” distintos."
+              ]
+            },
+            {
+              "n": "Evidência e atualização",
+              "k": [
+                "Evidência e atualização",
+                "Quando e de onde veio a informação?",
+                "Fonte clicável, responsável pelo dado, data de atualização / verificação e ressalvas."
+              ]
+            },
+            {
+              "n": "Ação seguinte",
+              "k": [
+                "Ação seguinte",
+                "Onde acesso, instalo, leio ou copio?",
+                "CTA coerente com o destino, indicação de domínio externo e aviso de nova aba quando aplicável."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Integridade editorial",
+              "k": [
+                "Integridade editorial",
+                "O BBSIA fornece informação e links de acesso; a condição de uso permanece sob responsabilidade da origem. A redação de cartões e detalhes não deve sugerir certificação oficial, disponibilidade permanente ou garantia de segurança."
+              ]
+            },
+            {
+              "n": "Conteúdo ausente",
+              "k": [
+                "Conteúdo ausente",
+                "Não esconder silenciosamente um campo obrigatório à decisão. Diferenciar dado não declarado, informação pendente de verificação, licença ausente e item que não se aplica. Validar como a curadoria representa esses estados no cadastro e na publicação."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "08 · Estados e recuperação",
+      "k": [
+        "08 · Estados e recuperação",
+        "A busca tem estados diferentes que precisam permanecer visualmente distintos. A documentação não atribui um estado ao site quando ele não foi observado.",
+        {
+          "n": "Tabela • 08 · Estados e recuperação",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Estado",
+                "Comportamento documentado no site",
+                "Critério / proposta"
+              ]
+            },
+            {
+              "n": "Inicial",
+              "k": [
+                "Inicial",
+                "Home e acervos mostram campos de busca; o texto do campo varia conforme o conteúdo.",
+                "Rótulo persistente, dica orientada à tarefa e escopo explícito."
+              ]
+            },
+            {
+              "n": "Resultados",
+              "k": [
+                "Resultados",
+                "Catálogo mostra contagem, cartões e explicação dos status; categoria e filtros podem estar ativos.",
+                "Informar termo, filtros ativos, quantidade, intervalo atual e critério de ordenação quando existir."
+              ]
+            },
+            {
+              "n": "Filtro ativo",
+              "k": [
+                "Filtro ativo",
+                "Chips de tipo / filtros ativos e Limpar filtros aparecem na URL filtrada examinada.",
+                "Chip removível com foco e nome acessível; ação limpar preserva o termo por padrão ou declara a consequência."
+              ]
+            },
+            {
+              "n": "Zero itens no acervo",
+              "k": [
+                "Zero itens no acervo",
+                "Ideias públicas exibiu zero ideias, com chamada para contribuir. Isso é estado de coleção vazia.",
+                "Separar coleção vazia de busca sem correspondência; CTA deve refletir a necessidade da pessoa."
+              ]
+            },
+            {
+              "n": "Busca sem resultados",
+              "k": [
+                "Busca sem resultados",
+                "Não validada funcionalmente nesta análise.",
+                "Mostrar termo e critérios; sugerir ampliar a consulta e retirar filtros; manter edição no campo."
+              ]
+            },
+            {
+              "n": "Carregando / falha",
+              "k": [
+                "Carregando / falha",
+                "Sem evidência de comportamento dinâmico nos documentos pesquisados.",
+                "Distinguir progresso, erro técnico e ausência de resultados; preservar critérios em nova tentativa."
+              ]
+            },
+            {
+              "n": "Detalhe / retorno",
+              "k": [
+                "Detalhe / retorno",
+                "Ficha observada oferece Voltar aos resultados.",
+                "Preservar contexto e devolver foco ao cartão de origem; entrada direta deve ter fallback ao acervo."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Sem atalhos enganosos",
+              "k": [
+                "Sem atalhos enganosos",
+                "Não usar resultado em destaque, recomendação ou conteúdo popular com a mesma aparência da lista filtrada. Se sugestões forem úteis, rotular como alternativas."
+              ]
+            },
+            {
+              "n": "Retorno pela URL",
+              "k": [
+                "Retorno pela URL",
+                "A ficha de solução examinada usa parâmetro retorno. Tratar isso como evidência de contexto de retorno no exemplo, não como prova de que todas as consultas, páginas e rolagem ficam persistidas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "09 · Acessibilidade e critérios de aceite",
+      "k": [
+        "09 · Acessibilidade e critérios de aceite",
+        "Critérios propostos para design e engenharia. Uma interface alinhada ao Design System ainda precisa ser testada no próprio produto e com tecnologias assistivas.",
+        {
+          "n": "Tabela • 09 · Acessibilidade e critérios de aceite",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Teste",
+                "Aceite esperado",
+                "Evidência"
+              ]
+            },
+            {
+              "n": "Rótulo e envio",
+              "k": [
+                "Rótulo e envio",
+                "Campo possui rótulo acessível; enviar é possível por botão e Enter; foco visível.",
+                "Teclado e leitor de tela."
+              ]
+            },
+            {
+              "n": "Escopo",
+              "k": [
+                "Escopo",
+                "Pessoa entende qual acervo ou conjunto foi pesquisado antes de examinar resultados.",
+                "Teste de compreensão / primeiro clique."
+              ]
+            },
+            {
+              "n": "Filtro",
+              "k": [
+                "Filtro",
+                "Nome, valor, seleção, remoção e ação de aplicar são anunciados e operáveis por teclado.",
+                "Foco, estado acessível, ordem e atualização."
+              ]
+            },
+            {
+              "n": "Lista atualizada",
+              "k": [
+                "Lista atualizada",
+                "Quantidade e resultados correspondem; foco e leitura não saltam de forma inesperada.",
+                "Antes/depois do refinamento."
+              ]
+            },
+            {
+              "n": "Paginação",
+              "k": [
+                "Paginação",
+                "Página atual é identificável; rótulos de anterior/próxima indicam destino; mudança é anunciada.",
+                "Teclado, leitor de tela e tela estreita."
+              ]
+            },
+            {
+              "n": "Cartão",
+              "k": [
+                "Card",
+                "Link tem nome compreensível e toda área clicável não conflita com outras ações.",
+                "Navegação por links e clique."
+              ]
+            },
+            {
+              "n": "Detalhe",
+              "k": [
+                "Detalhe",
+                "Hierarquia de títulos, metadados, fontes e ações funciona linearmente sem imagens.",
+                "Leitor de tela e zoom."
+              ]
+            },
+            {
+              "n": "Link externo",
+              "k": [
+                "Link externo",
+                "Destinos externos e abertura em nova aba são informados quando aplicável.",
+                "Foco, rótulo do link e retorno."
+              ]
+            },
+            {
+              "n": "Longos / idioma",
+              "k": [
+                "Longos / idioma",
+                "Título, órgão e descrição extensos quebram sem truncar conteúdo essencial.",
+                "Zoom 200–400% e viewport estreita."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10 · Pesquisa e decisões pendentes",
+      "k": [
+        "10 · Pesquisa e decisões pendentes",
+        "A próxima validação deve resolver lacunas entre o protótipo e o site publicado, usando tarefas de descoberta e critérios de decisão.",
+        {
+          "n": "Tabela • 10 · Pesquisa e decisões pendentes",
+          "k": [
+            {
+              "n": "Cabeçalho",
+              "k": [
+                "Lacuna",
+                "Como verificar",
+                "Decisão informada"
+              ]
+            },
+            {
+              "n": "Busca da home",
+              "k": [
+                "Busca da home",
+                "Executar tarefas com termos de problema, recurso e modelo; registrar rota, acervos consultados e possibilidade de refinar.",
+                "Busca unificada, escopo da página e preservação do termo."
+              ]
+            },
+            {
+              "n": "Filtros do catálogo",
+              "k": [
+                "Filtros do catálogo",
+                "Inspecionar cada seletor e URL; combinar valores; aplicar, remover e usar limpar.",
+                "Taxonomia, seleção única/múltipla e estado reproduzível."
+              ]
+            },
+            {
+              "n": "Ordenação / paginação",
+              "k": [
+                "Ordenação / paginação",
+                "Examinar catálogo longo, filtros e navegação para outra página.",
+                "Ordem padrão, quantidade por página e mudança do conjunto."
+              ]
+            },
+            {
+              "n": "Cartão → detalhe",
+              "k": [
+                "Cartão → detalhe",
+                "Abrir por clique e URL direta; testar voltar no browser e link Voltar aos resultados.",
+                "Fallback, foco e restauração de contexto."
+              ]
+            },
+            {
+              "n": "Dados faltantes",
+              "k": [
+                "Dados faltantes",
+                "Comparar fichas com e sem licença, atualização e origem.",
+                "Linguagem e hierarquia dos estados de metadados."
+              ]
+            },
+            {
+              "n": "Mobile e teclado",
+              "k": [
+                "Mobile e teclado",
+                "Refinar e ler uma lista longa em tela estreita; verificar menu de filtros.",
+                "Padrão adaptável, foco e divulgação de resultados."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "Leituras complementares",
+          "k": [
+            {
+              "n": "Plano enxuto de pesquisa",
+              "k": [
+                "Plano de pesquisa",
+                "Tree test para decidir acervo; primeiro clique para testar busca geral e filtros; teste moderado para refinar, abrir detalhe e retornar. Incluir servidores técnicos e não técnicos com diferentes experiências em IA. Amostra, recrutamento e execução ainda não ocorreram."
+              ]
+            },
+            {
+              "n": "Critério de decisão",
+              "k": [
+                "Critério de decisão",
+                "Não avaliar busca só pelo clique no primeiro item. Combinar sucesso de tarefa, correspondência percebida, tempo, confiança na origem, capacidade de recuperar-se e entendimento de limitações / licença."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
