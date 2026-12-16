@@ -1,9 +1,8 @@
 import React from 'react';
-import { ArrowRight, BookOpen, Layers, AlertTriangle, ExternalLink } from 'lucide-react';
-import ch2Raw from '../data/ch2.json';
+import { ArrowRight, BookOpen, Layers, ExternalLink } from 'lucide-react';
 import { DOC_CHAPTERS } from '../data/navigation.ts';
-import { SeloBadge, SeloRow } from '../components/SeloBadge.tsx';
-import { DocNode, findChild, collectLeafStrings, isNodeObj, stripNavNumber } from '../data/treeHelpers.ts';
+import { SeloRow } from '../components/SeloBadge.tsx';
+import { stripNavNumber } from '../data/treeHelpers.ts';
 
 interface DocsHomePageProps {
   onNavigate: (chapterId: string, sectionId?: string) => void;
@@ -37,44 +36,7 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
   },
 };
 
-const P1_HIGHLIGHTS = [
-  {
-    chapterId: 'cap-01',
-    sectionId: '04-acervo-limites-e-governanca',
-    tag: 'Produto, públicos e escopo',
-    title: 'Acervo atualizado (14/12/2026), limites de responsabilidade e governança',
-  },
-  {
-    chapterId: 'cap-02',
-    sectionId: '04-acessibilidade-e-criterios-propostos',
-    tag: 'Arquitetura e navegação',
-    title: 'Critérios de acessibilidade, retorno contextual e validação dos fluxos',
-  },
-  {
-    chapterId: 'cap-03',
-    sectionId: '10-pesquisa-e-decisoes-pendentes',
-    tag: 'Busca, catálogo e detalhes',
-    title: 'Escopo da busca na Home, filtros do catálogo, detalhe e dados faltantes',
-  },
-  {
-    chapterId: 'cap-04',
-    sectionId: '12-matriz-de-variacoes-e-decisoes-abertas',
-    tag: 'Telas e decisões de design',
-    title: 'Vocabulário herdado, saneamento das fichas e alinhamento de privacidade',
-  },
-];
-
 export const DocsHomePage: React.FC<DocsHomePageProps> = ({ onNavigate, onOpenPrototype: _onOpenPrototype }) => {
-  // Pull verbatim "Como ler" legend items from ch2.json ("Preparação do PDF - versão final")
-  const aberturaWrap = findChild(ch2Raw as DocNode, 'Abertura, legenda e índice');
-  const comoLerNode = findChild(aberturaWrap, 'Como ler');
-  const legendItems = (comoLerNode?.k ?? [])
-    .filter((x) => isNodeObj(x))
-    .map((x) => {
-      const strs = collectLeafStrings(x);
-      return { label: strs[0] ?? x.n, desc: strs[1] ?? '' };
-    });
-
   return (
     <div className="space-y-10">
       {/* Hero Banner (aligned to Figma Síntese / Banner 3 pattern) */}
@@ -127,28 +89,6 @@ export const DocsHomePage: React.FC<DocsHomePageProps> = ({ onNavigate, onOpenPr
         </div>
       </section>
 
-      {/* Editorial Classification Legend (verbatim from Como ler in ch2.json) */}
-      {legendItems.length > 0 && (
-        <section
-          aria-label="Como ler esta documentação"
-          className="rounded-[12px] bg-[#EDF5FF] p-6 space-y-4"
-        >
-          <h2 className="font-rawline font-bold text-[20px] leading-[28px] text-[#071D41]">
-            Como ler esta documentação
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {legendItems.map((item) => (
-              <div key={item.label} className="space-y-2">
-                <SeloBadge label={item.label} />
-                <p className="font-rawline font-medium text-[14px] leading-[21px] text-[#071D41]">
-                  {item.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
       {/* Chapters Grid */}
       <section className="space-y-4">
         <div className="flex items-center justify-between gap-4">
@@ -194,34 +134,6 @@ export const DocsHomePage: React.FC<DocsHomePageProps> = ({ onNavigate, onOpenPr
               </button>
             );
           })}
-        </div>
-      </section>
-
-      {/* P1 Open Decisions Shortcuts */}
-      <section className="rounded-[12px] border border-[#DFE1E2] bg-[#FCFCFC] p-5 sm:p-6 space-y-4">
-        <div className="flex items-center gap-2.5">
-          <AlertTriangle className="w-5 h-5 text-[#B50909]" />
-          <h2 className="font-rawline font-bold text-[20px] text-[#071D41]">
-            Atalhos para decisões P1 em aberto
-          </h2>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {P1_HIGHLIGHTS.map((item) => (
-            <button
-              key={item.chapterId}
-              type="button"
-              onClick={() => onNavigate(item.chapterId, item.sectionId)}
-              className="text-left rounded-[10px] border border-[#DFE1E2] bg-white hover:border-[#1351B4] hover:bg-[#1351B4]/[0.04] active:bg-[#1351B4]/[0.10] p-4 space-y-1.5 transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
-            >
-              <div className="flex items-center gap-1.5 font-rawline font-bold text-[12px] uppercase">
-                <span className="text-[#B50909]">P1 ·</span>
-                <span className="text-[#155BCB]">{item.tag}</span>
-              </div>
-              <div className="font-rawline font-semibold text-[14px] text-[#071D41]">
-                {item.title}
-              </div>
-            </button>
-          ))}
         </div>
       </section>
     </div>
