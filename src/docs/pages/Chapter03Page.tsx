@@ -14,7 +14,6 @@ import {
   SubsectionHeader,
   ChapterNavFooter,
 } from '../components/DocsBlocks.tsx';
-import { ScreenMockupFigure } from '../components/DocsSpecialBlocks.tsx';
 import { ChapterSectionBody } from '../components/ChapterSectionBody.tsx';
 
 interface ChapterPageProps {
@@ -109,22 +108,56 @@ export const Chapter03Page: React.FC<ChapterPageProps> = ({
                   lead={recursosLead}
                 />
                 {recursosTopCard && (
-                  <ScreenMockupFigure
-                    title={collectLeafStrings(recursosTopCard)[0] ?? recursosTopCard.n}
-                    caption="Recorte do protótipo BBSIA · Recursos"
-                    src={RECURSOS_IMG_BY_NAME[recursosTopCard.n] ?? '/docs-assets/cap03-recursos-barra.png'}
-                  />
+                  <div className="rounded-[12px] bg-[#EDF5FF] p-[18px] space-y-3">
+                    <h3 className="font-rawline font-bold text-[18px] leading-[28px] text-[#071D41]">
+                      {collectLeafStrings(recursosTopCard)[0] ?? recursosTopCard.n}
+                    </h3>
+                    <div className="flex items-center justify-center">
+                      <img
+                        src={
+                          RECURSOS_IMG_BY_NAME[recursosTopCard.n] ??
+                          '/docs-assets/cap03-recursos-barra.png'
+                        }
+                        alt={collectLeafStrings(recursosTopCard)[0] ?? recursosTopCard.n}
+                        className="block max-w-full max-h-[140px] w-auto h-auto"
+                      />
+                    </div>
+                  </div>
                 )}
                 {recursosBottomCards.length > 0 && (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                    {recursosBottomCards.map((card, idx) => (
-                      <ScreenMockupFigure
-                        key={idx}
-                        title={collectLeafStrings(card)[0] ?? card.n}
-                        caption="Recorte do protótipo BBSIA · Recursos"
-                        src={RECURSOS_IMG_BY_NAME[card.n] ?? '/docs-assets/cap03-recursos-cartao.png'}
-                      />
-                    ))}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-start">
+                    {recursosBottomCards.map((card, idx) => {
+                      const cardTitle = collectLeafStrings(card)[0] ?? card.n;
+                      const isFicha = card.n === 'Examinar a ficha';
+                      const src =
+                        RECURSOS_IMG_BY_NAME[card.n] ??
+                        (isFicha
+                          ? '/docs-assets/cap03-recursos-ficha.png'
+                          : '/docs-assets/cap03-recursos-cartao.png');
+                      return (
+                        <div
+                          key={idx}
+                          className="rounded-[12px] bg-[#EDF5FF] p-[18px] space-y-3"
+                        >
+                          <h3 className="font-rawline font-bold text-[18px] leading-[28px] text-[#071D41]">
+                            {cardTitle}
+                          </h3>
+                          <div
+                            className={`flex items-center justify-center ${
+                              isFicha ? 'min-h-[360px]' : 'min-h-[230px]'
+                            }`}
+                          >
+                            <img
+                              src={src}
+                              alt={cardTitle}
+                              className={`block max-w-full w-auto h-auto ${
+                                isFicha ? 'max-h-[360px]' : 'max-h-[230px]'
+                              }`}
+                            />
+                          </div>
+                        </div>
+                      );
+                    })}
                   </div>
                 )}
               </section>
