@@ -22,6 +22,9 @@ import {
   SolutionDetailAnatomy,
   ScreenMockupFigure,
 } from './DocsSpecialBlocks.tsx';
+import { ExampleShowcaseCard } from './ExampleShowcaseCard.tsx';
+import { CardSolucaoLargoExample } from './LiveComponentExamples.tsx';
+import { LIVE_EXAMPLE_BY_MOCKUP_ID } from './LiveScreenExamples.tsx';
 
 const MOCKUP_ASSETS: Record<string, string> = {
   '10058:23617': '/docs-assets/mockup-home.png',
@@ -67,6 +70,20 @@ function findMockupRef(node: DocNode): string | null {
   if (Array.isArray(node.k)) {
     for (const c of node.k) {
       const hit = findMockupRef(c);
+      if (hit) return hit;
+    }
+  }
+  return null;
+}
+
+function findMockupId(node: DocNode): string | null {
+  if (!isNodeObj(node)) return null;
+  if (node.mockup && (LIVE_EXAMPLE_BY_MOCKUP_ID[node.mockup] || MOCKUP_ASSETS[node.mockup])) {
+    return node.mockup;
+  }
+  if (Array.isArray(node.k)) {
+    for (const c of node.k) {
+      const hit = findMockupId(c);
       if (hit) return hit;
     }
   }
@@ -430,41 +447,45 @@ export const ChapterSectionBody: React.FC<{
           return <StepFlow key={idx} title="Ciclo de curadoria" steps={steps} />;
         }
 
-        // 3b. Exemplos visuais de cartão/lista em Cap 03.02
+        // 3b. Exemplos visuais de componentes e telas (em cards azul-claros #EDF5FF)
         if (name === 'Frame 2147241550' && Array.isArray(node.k)) {
           return (
-            <div key={idx} className="flex justify-center">
-              <img
-                src="/docs-assets/cap03-card-solucao-exemplo.png"
-                alt="Card-solução compacto"
-                className="block max-w-full h-auto"
-              />
-            </div>
+            <ExampleShowcaseCard key={idx} centered>
+              <CardSolucaoLargoExample />
+            </ExampleShowcaseCard>
           );
         }
 
-        if (node.mockup && MOCKUP_ASSETS[node.mockup]) {
+        if (node.mockup && (LIVE_EXAMPLE_BY_MOCKUP_ID[node.mockup] || MOCKUP_ASSETS[node.mockup])) {
+          const LiveComp = LIVE_EXAMPLE_BY_MOCKUP_ID[node.mockup];
           const isCenteredScreen =
             node.mockup === '10391:42540' || node.mockup === '10391:42663';
-          const altText =
+          const exampleTitle =
             node.mockup === '10391:42540'
-              ? 'Tela · Inscrever um problema'
+              ? 'Exemplo · Inscrever um problema'
               : node.mockup === '10391:42663'
-              ? 'Tela · Seja voluntário(a) no BBSIA'
+              ? 'Exemplo · Seja voluntário(a) no BBSIA'
               : name === 'Lista'
-              ? 'Lista · Dados Abertos (IBAMA)'
-              : 'Card - item solução (compacto)';
+              ? 'Exemplo · Lista de dados abertos (IBAMA)'
+              : name === 'Card - item solução (compacto)'
+              ? 'Exemplo · Cartão compacto de recurso (LibreSign)'
+              : undefined;
           return (
-            <div
+            <ExampleShowcaseCard
               key={idx}
-              className={`flex ${isCenteredScreen ? 'justify-center' : 'justify-start'}`}
+              title={exampleTitle}
+              centered={isCenteredScreen}
             >
-              <img
-                src={MOCKUP_ASSETS[node.mockup]}
-                alt={altText}
-                className="block max-w-full h-auto"
-              />
-            </div>
+              {LiveComp ? (
+                <LiveComp />
+              ) : (
+                <img
+                  src={MOCKUP_ASSETS[node.mockup]}
+                  alt={exampleTitle ?? name}
+                  className="block max-w-full h-auto"
+                />
+              )}
+            </ExampleShowcaseCard>
           );
         }
 
@@ -636,7 +657,7 @@ export const ChapterSectionBody: React.FC<{
           );
         }
 
-        // 11. Exemplos das telas (Cap 04 mockups em tamanho nativo do Figma, sem card externo)
+        // 11. Exemplos das telas (reproduções ao vivo em cards azul-claros #EDF5FF)
         if (name === 'Exemplos das telas' && Array.isArray(node.k)) {
           const cards = node.k.filter((c) => isNodeObj(c));
           return (
@@ -648,8 +669,10 @@ export const ChapterSectionBody: React.FC<{
                 const strs = collectLeafStrings(c);
                 const exTitle = strs[0] ?? (isNodeObj(c) ? c.n : '');
                 const exCaption = strs.slice(1).join(' ');
+                const mockupId = findMockupId(c);
+                const LiveComp = mockupId ? LIVE_EXAMPLE_BY_MOCKUP_ID[mockupId] : undefined;
                 const src = findMockupRef(c);
-                if (!src) {
+                if (!LiveComp && !src) {
                   return (
                     <CalloutCard
                       key={cIdx}
@@ -659,23 +682,21 @@ export const ChapterSectionBody: React.FC<{
                   );
                 }
                 return (
-                  <figure key={cIdx} className="space-y-2.5">
-                    {exTitle && (
-                      <h4 className="font-rawline font-bold text-[18px] leading-[24px] text-[#1351B4]">
-                        {exTitle}
-                      </h4>
+                  <ExampleShowcaseCard
+                    key={cIdx}
+                    title={exTitle}
+                    caption={exCaption || undefined}
+                  >
+                    {LiveComp ? (
+                      <LiveComp />
+                    ) : (
+                      <img
+                        src={src!}
+                        alt={exTitle}
+                        className="block max-w-full h-auto"
+                      />
                     )}
-                    <img
-                      src={src}
-                      alt={exTitle}
-                      className="block max-w-full h-auto"
-                    />
-                    {exCaption && (
-                      <figcaption className="font-rawline text-[13px] leading-[19px] text-[#3D4551]">
-                        {exCaption}
-                      </figcaption>
-                    )}
-                  </figure>
+                  </ExampleShowcaseCard>
                 );
               })}
             </div>
@@ -692,7 +713,7 @@ export const ChapterSectionBody: React.FC<{
           const flatCards = node.k.flatMap((c) =>
             isNodeObj(c) && /^Linha de escopo/i.test(c.n) && Array.isArray(c.k) ? c.k : [c]
           );
-          const hasEmbeddedMockups = flatCards.some((c) => !!findMockupRef(c));
+          const hasEmbeddedMockups = flatCards.some((c) => !!findMockupId(c));
           if (hasEmbeddedMockups) {
             return (
               <div
@@ -701,6 +722,8 @@ export const ChapterSectionBody: React.FC<{
               >
                 {flatCards.map((card, cIdx) => {
                   const parsed = parseCardNode(card);
+                  const mockupId = findMockupId(card);
+                  const LiveComp = mockupId ? LIVE_EXAMPLE_BY_MOCKUP_ID[mockupId] : undefined;
                   const src = findMockupRef(card);
                   if (!parsed) return null;
                   return (
@@ -711,14 +734,18 @@ export const ChapterSectionBody: React.FC<{
                       <p className="font-rawline text-[15px] leading-[23px] text-[#071D41] whitespace-pre-line">
                         {parsed.body}
                       </p>
-                      {src && (
-                        <div className="pt-1">
-                          <img
-                            src={src}
-                            alt={parsed.title}
-                            className="block max-w-full h-auto"
-                          />
-                        </div>
+                      {(LiveComp || src) && (
+                        <ExampleShowcaseCard centered>
+                          {LiveComp ? (
+                            <LiveComp />
+                          ) : (
+                            <img
+                              src={src!}
+                              alt={parsed.title}
+                              className="block max-w-full h-auto"
+                            />
+                          )}
+                        </ExampleShowcaseCard>
                       )}
                     </div>
                   );
