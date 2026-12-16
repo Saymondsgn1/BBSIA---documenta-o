@@ -59,30 +59,74 @@ export const StepFlow: React.FC<{
   </div>
 );
 
-/* ---------- 3. Sitemap Grid (Cap 02.01) ---------- */
+/* ---------- 3. Sitemap Organogram Grid (Cap 02.01) ---------- */
 export const SitemapGrid: React.FC<{
   rootTitle: string;
   rootSubtitle: string;
   groups: { title: string; items: { label: string; route: string }[] }[];
 }> = ({ rootTitle, rootSubtitle, groups }) => (
-  <div className="rounded-[12px] border border-[#C5D4EB] bg-[#EDF5FF]/40 p-5 space-y-5">
-    <div className="rounded-[10px] bg-[#1351B4] text-white px-5 py-3.5 inline-flex flex-col">
-      <span className="font-rawline font-bold text-[16px]">{rootTitle}</span>
-      <span className="font-rawline text-[13px] text-[#D4E5FF]">{rootSubtitle}</span>
+  <div className="py-2">
+    {/* Root card */}
+    <div className="max-w-[440px] w-full mx-auto rounded-[10px] border-[1.5px] border-[#155BCB] bg-[#EDF5FF] px-6 py-4 text-center">
+      <div className="font-rawline font-bold text-[16px] leading-[22px] text-[#155BCB]">
+        {rootTitle}
+      </div>
+      {rootSubtitle && (
+        <div className="font-rawline font-medium text-[13px] leading-[19px] text-[#071D41] mt-1">
+          {rootSubtitle}
+        </div>
+      )}
     </div>
-    <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+
+    {/* Organogram vertical stem + horizontal distribution (lg+) */}
+    <div className="hidden lg:block" aria-hidden="true">
+      <div className="w-[1.5px] h-6 bg-[#155BCB] mx-auto" />
+      <div className="grid grid-cols-4 gap-4">
+        {groups.map((_, i) => {
+          const isFirst = i === 0;
+          const isLast = i === groups.length - 1;
+          return (
+            <div key={i} className="relative h-6">
+              {groups.length > 1 && (
+                <div
+                  className={`absolute top-0 h-[1.5px] bg-[#155BCB] ${
+                    isFirst
+                      ? 'left-1/2 -right-2'
+                      : isLast
+                      ? '-left-2 right-1/2'
+                      : '-left-2 -right-2'
+                  }`}
+                />
+              )}
+              <div className="w-[1.5px] h-full bg-[#155BCB] mx-auto" />
+            </div>
+          );
+        })}
+      </div>
+    </div>
+
+    {/* Mobile / tablet vertical spacer */}
+    <div className="h-4 lg:hidden" aria-hidden="true" />
+
+    {/* Four destination group columns */}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
       {groups.map((g, i) => (
-        <div key={i} className="rounded-[10px] border border-[#C5D4EB] bg-white p-4 space-y-3">
-          <div className="font-rawline font-bold text-[12px] tracking-[0.07em] uppercase text-[#155BCB] pb-2 border-b border-[#EDF5FF]">
+        <div
+          key={i}
+          className="rounded-[10px] border-[1.5px] border-[#155BCB] bg-[#EDF5FF] p-5 space-y-4 flex flex-col"
+        >
+          <div className="font-rawline font-bold text-[12px] tracking-[0.06em] uppercase text-[#155BCB]">
             {g.title}
           </div>
-          <ul className="space-y-2.5">
+          <ul className="space-y-3">
             {g.items.map((item, j) => (
               <li key={j} className="space-y-0.5">
-                <div className="font-rawline font-semibold text-[14px] text-[#071D41]">
+                <div className="font-rawline font-bold text-[14px] leading-[19px] text-[#071D41]">
                   {item.label}
                 </div>
-                <div className="font-mono text-[12px] text-[#565C65]">{item.route}</div>
+                <div className="font-rawline font-medium text-[13px] leading-[18px] text-[#155BCB]">
+                  {item.route}
+                </div>
               </li>
             ))}
           </ul>

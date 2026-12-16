@@ -321,7 +321,7 @@
         {
           "n": "Fluxo F01 • descoberta e recuperação",
           "k": [
-            "F01  /  DA INTENÇÃO AO PRÓXIMO PASSO",
+            "FLUXO 01  /  DA INTENÇÃO AO PRÓXIMO PASSO",
             {
               "n": "Entrada e exploração",
               "k": [
@@ -374,16 +374,16 @@
           "n": "Notas de documentação",
           "k": [
             {
-              "n": "F01 • Encontrar e avaliar uma solução",
+              "n": "Fluxo 01 • Encontrar e avaliar uma solução",
               "k": [
-                "F01 • Encontrar e avaliar uma solução",
+                "Fluxo 01 • Encontrar e avaliar uma solução",
                 "Entrada pelo catálogo ou pela busca → explicitar o escopo consultado → ler os resultados → abrir um detalhe → avaliar contexto, responsável e acesso → seguir para a fonte. Se não houver correspondência, manter a consulta editável e oferecer revisão dos filtros. A recuperação é uma proposta, não um resultado de teste."
               ]
             },
             {
-              "n": "F02 • Encontrar um recurso para uma tarefa",
+              "n": "Fluxo 02 • Encontrar um recurso para uma tarefa",
               "k": [
-                "F02 • Encontrar um recurso para uma tarefa",
+                "Fluxo 02 • Encontrar um recurso para uma tarefa",
                 "Em recursos reutilizáveis /fundacao, escolher o esforço compatível com a equipe: instalar, conectar, desenvolver ou estudar. Grade / Lista modifica a apresentação; categoria restringe o conjunto. Proposta: manter termo e categoria ao alternar apresentação, inclusive após recarregar a página."
               ]
             }
@@ -393,22 +393,21 @@
           "n": "Notas de documentação",
           "k": [
             {
-              "n": "F03 • Usar um prompt",
+              "n": "Fluxo 03 • Usar um prompt",
               "k": [
-                "F03 • Usar um prompt",
+                "Fluxo 03 • Usar um prompt",
                 "Buscar a tarefa em /prompts → abrir o prompt → ler instruções → copiar → adaptar os campos → revisar o resultado na ferramenta autorizada. A cópia exige feedback perceptível; falha de cópia deve permitir seleção manual. Não afirmar integração ou execução de IA dentro do banco."
               ]
             },
             {
-              "n": "F04 • Aprender ou acompanhar notícias",
+              "n": "Fluxo 04 • Aprender ou acompanhar notícias",
               "k": [
-                "F04 • Aprender ou acompanhar notícias",
+                "Fluxo 04 • Aprender ou acompanhar notícias",
                 "Escolher tema → comparar o resumo e a origem → acessar a instituição ou órgão. O ponto de conclusão no BBSIA é o encaminhamento informado. Matrícula, certificado e leitura integral pertencem ao destino externo; não devem parecer funcionalidades internas."
               ]
             }
           ]
-        },
-        "Ver também o capítulo 03 · Busca, catálogo e detalhes."
+        }
       ]
     },
     {
