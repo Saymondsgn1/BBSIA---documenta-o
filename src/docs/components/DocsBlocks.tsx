@@ -250,120 +250,141 @@ export const LegendMasterCard: React.FC<LegendMasterCardProps> = ({
 
 /* ---------- Chapter Hero + Arara + Index ---------- */
 interface ChapterHeroProps {
+  icon?: React.ReactNode;
+  eyebrow?: string;
   revision: string;
   title: string;
-  titleColor?: 'blue' | 'dark';
   highlightLine?: string;
   subtitle: string;
-  subtitleStyle?: 'bold' | 'medium' | 'muted';
   metaLine?: string;
-  metaStyle?: 'muted' | 'kicker';
   tags?: string[];
+  ctaLabel?: string;
+  ctaHref?: string;
   araraSrc?: string;
   araraAlt?: string;
-  araraWidthClass?: string;
   em30Node?: React.ReactNode;
   tocTitle?: string;
-  tocTitleColor?: 'dark' | 'blue';
   tocItems?: { id: string; label: string }[];
   onJumpToSection?: (id: string) => void;
 }
 
-const TAG_SEMANTIC_COLORS = ['text-[#1351B4]', 'text-[#256446]', 'text-[#947100]'];
-
 export const ChapterHero: React.FC<ChapterHeroProps> = ({
+  icon,
+  eyebrow,
   revision,
   title,
-  titleColor = 'blue',
   highlightLine,
   subtitle,
-  subtitleStyle = 'medium',
   metaLine,
-  metaStyle = 'muted',
   tags,
+  ctaLabel,
+  ctaHref,
   araraSrc,
   araraAlt,
-  araraWidthClass,
   em30Node,
   tocTitle = 'Conteúdo',
-  tocTitleColor = 'dark',
   tocItems = [],
   onJumpToSection,
 }) => {
-  const subtitleCls =
-    subtitleStyle === 'bold'
-      ? 'font-rawline font-bold text-[18px] sm:text-[20px] leading-[1.5] text-[#071D41]'
-      : subtitleStyle === 'muted'
-      ? 'font-rawline font-medium text-[16px] leading-[1.45] text-[#6B7280]'
-      : 'font-rawline font-medium text-[16px] leading-[1.45] text-[#071D41]';
-
-  const metaCls =
-    metaStyle === 'kicker'
-      ? 'font-rawline font-bold text-[12px] leading-[14px] tracking-[0.04em] uppercase text-[#155BCB]'
-      : 'font-rawline font-medium text-[15px] sm:text-[16px] leading-[1.5] text-[#8D9297]';
-
   return (
-    <div className="space-y-6 pb-8 border-b border-[#C6CACE]">
-      <div className="w-full text-right font-rawline font-bold text-[14px] sm:text-[16px] text-[#155BCB]">
-        {revision}
-      </div>
+    <div className="space-y-6 pb-6 border-b border-[#DFE1E2]">
+      {/* Unified Light-Blue Banner Card aligned to https://bancobrasileiro.ia.br */}
+      <section className="relative w-full overflow-hidden rounded-[20px] bg-gradient-to-r from-[#EFF5FD] via-[#E9F2FC] to-[#E2EDFA] border border-[#DCE7F6] shadow-[0_2px_12px_rgba(0,0,0,0.03)] min-h-[188px] flex items-stretch">
+        <div className="flex flex-1 min-w-0 items-start self-center gap-4 sm:gap-5 px-6 sm:px-8 lg:px-9 py-6">
+          {icon && (
+            <div
+              className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white shadow-[0_4px_14px_rgba(19,81,180,0.08)] border border-blue-50/80 flex items-center justify-center text-[#1351B4] shrink-0 mt-0.5"
+              aria-hidden="true"
+            >
+              {icon}
+            </div>
+          )}
 
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 lg:gap-10">
-        <div className="space-y-3 flex-1 min-w-0">
-          <h1
-            className={`font-rawline font-bold text-[30px] sm:text-[36px] leading-[1.35] ${
-              titleColor === 'dark' ? 'text-[#071D41]' : 'text-[#1351B4]'
-            }`}
-          >
-            {title}
-          </h1>
-          {highlightLine && (
-            <p className="font-rawline font-bold text-[18px] sm:text-[20px] leading-[1.45] text-[#155BCB]">
-              {highlightLine}
-            </p>
-          )}
-          <p className={subtitleCls}>{subtitle}</p>
-          {metaLine && <p className={metaCls}>{metaLine}</p>}
-          {tags && tags.length > 0 && (
-            <p className="font-rawline font-semibold text-[13px] pt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
-              {tags.map((tag, i) => (
-                <React.Fragment key={i}>
-                  {i > 0 && <span className="text-[#8D9297]">·</span>}
-                  <span className={TAG_SEMANTIC_COLORS[i % TAG_SEMANTIC_COLORS.length]}>{tag}</span>
-                </React.Fragment>
-              ))}
-            </p>
-          )}
+          <div className="space-y-2 flex-1 min-w-0 max-w-[780px]">
+            {(eyebrow || revision) && (
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-rawline font-bold text-[11px] sm:text-[12px] leading-tight uppercase tracking-[0.06em] text-[#555E6D]">
+                {eyebrow && <span>{eyebrow}</span>}
+                {eyebrow && revision && <span aria-hidden="true">·</span>}
+                {revision && <span className="text-[#1351B4]">{revision}</span>}
+              </div>
+            )}
+
+            <h1 className="font-rawline font-bold text-[24px] sm:text-[28px] lg:text-[30px] leading-[1.2] text-[#1351B4]">
+              {title}
+            </h1>
+
+            {highlightLine && (
+              <p className="font-rawline font-semibold text-[15px] leading-[1.45] text-[#071D41]">
+                {highlightLine}
+              </p>
+            )}
+
+            {subtitle && (
+              <p className="font-rawline font-medium text-[13px] sm:text-[14px] leading-[1.6] text-[#555E6D]">
+                {subtitle}
+              </p>
+            )}
+
+            {metaLine && (
+              <p className="font-rawline font-medium text-[12px] leading-[1.4] text-[#636363]">
+                {metaLine}
+              </p>
+            )}
+
+            {tags && tags.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                {tags.map((tag, i) => (
+                  <span
+                    key={i}
+                    className="inline-flex items-center rounded-full bg-white/85 border border-[#C5D4EB] px-3 py-0.5 font-rawline font-semibold text-[11px] text-[#1351B4]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
+
+            {ctaLabel && ctaHref && (
+              <div className="pt-1.5">
+                <a
+                  href={ctaHref}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white border border-[#1351B4] px-4 py-1.5 font-rawline font-semibold text-[13px] text-[#1351B4] hover:bg-[#1351B4] hover:text-white transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
+                >
+                  <span>{ctaLabel}</span>
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+                </a>
+              </div>
+            )}
+          </div>
         </div>
+
         {araraSrc && (
-          <div className="shrink-0 flex justify-center md:justify-end">
+          <div className="hidden md:flex shrink-0 w-[210px] lg:w-[260px] justify-end items-end pr-4 lg:pr-6 pointer-events-none select-none">
             <img
               src={araraSrc}
               alt={araraAlt ?? ''}
-              className={`${araraWidthClass ?? 'w-[200px] sm:w-[260px]'} h-auto object-contain rounded-[12px]`}
+              className="max-h-[195px] lg:max-h-[210px] w-auto object-contain object-right-bottom"
             />
           </div>
         )}
-      </div>
+      </section>
 
       {em30Node}
 
       {tocItems.length > 0 && (
-        <div className="space-y-[16px] pt-2">
-          <h2
-            className={`font-rawline font-bold text-[16px] ${
-              tocTitleColor === 'blue' ? 'text-[#1351B4]' : 'text-[#071D41]'
-            }`}
-          >
+        <div className="space-y-3 pt-1">
+          <h2 className="font-rawline font-bold text-[13px] uppercase tracking-[0.06em] text-[#555E6D]">
             {tocTitle}
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2">
             {tocItems.map((item) => (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => onJumpToSection?.(item.id)}
-                className="text-left font-rawline font-medium text-[14px] text-[#155BCB] hover:underline py-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
+                className="text-left font-rawline font-medium text-[14px] text-[#1351B4] hover:underline py-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
               >
                 {item.label}
               </button>

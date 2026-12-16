@@ -1,4 +1,5 @@
 import React from 'react';
+import { Blocks } from 'lucide-react';
 import ch6Raw from '../data/ch6.json';
 import {
   DocNode,
@@ -9,7 +10,6 @@ import {
 } from '../data/treeHelpers.ts';
 import {
   ChapterHero,
-  Em30SegundosCard,
   ChapterNavFooter,
 } from '../components/DocsBlocks.tsx';
 import { ScreenMockupFigure } from '../components/DocsSpecialBlocks.tsx';
@@ -71,25 +71,18 @@ export const Chapter06Page: React.FC<ChapterPageProps> = ({
   return (
     <article className="space-y-8">
       <ChapterHero
+        icon={<Blocks className="w-6 h-6" />}
+        eyebrow="COMPONENTES BBSIA E GOV.BR"
         revision={revision}
         title={idStrings[0] ?? root.n}
-        titleColor="blue"
-        subtitle={idStrings[1] ?? ''}
-        subtitleStyle="medium"
+        highlightLine={sinStrings[0]}
+        subtitle={[idStrings[1], sinStrings[1]].filter(Boolean).join(' ')}
         metaLine={idStrings[2]}
-        metaStyle="kicker"
+        araraSrc="/docs-assets/arara-cap01.png"
+        araraAlt="Arara 1 - Ideias"
         tocTitle="Conteúdo"
         tocItems={tocItems}
         onJumpToSection={onJumpToSection}
-        em30Node={
-          <Em30SegundosCard
-            title={sinStrings[0] ?? 'O que preservamos e o que evoluímos'}
-            selos={[]}
-            bulletsText={sinStrings[1] ?? ''}
-            illustrationSrc="/docs-assets/arara-cap01.png"
-            illustrationAlt="Arara 1 - Ideias"
-          />
-        }
       />
 
       {pranchasNode && (

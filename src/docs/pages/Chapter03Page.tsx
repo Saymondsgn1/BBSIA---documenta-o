@@ -1,4 +1,5 @@
 import React from 'react';
+import { Search } from 'lucide-react';
 import ch3Raw from '../data/ch3.json';
 import {
   DocNode,
@@ -63,12 +64,12 @@ export const Chapter03Page: React.FC<ChapterPageProps> = ({
   return (
     <article className="space-y-8">
       <ChapterHero
+        icon={<Search className="w-6 h-6" />}
+        eyebrow="BUSCA, CATÁLOGO E DETALHES"
         revision={revision}
         title={abStrings[0] ?? root.n}
-        titleColor="dark"
         highlightLine={abStrings[1] ?? ''}
         subtitle={abStrings[2] ?? ''}
-        subtitleStyle="medium"
         araraSrc="/docs-assets/arara-cap03.png"
         araraAlt="Arara 3"
         tocTitle="Conteúdo"

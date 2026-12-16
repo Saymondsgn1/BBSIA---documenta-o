@@ -39,53 +39,60 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
 export const DocsHomePage: React.FC<DocsHomePageProps> = ({ onNavigate, onOpenPrototype: _onOpenPrototype }) => {
   return (
     <div className="space-y-10">
-      {/* Hero Banner (aligned to Figma Síntese / Banner 3 pattern) */}
-      <section className="rounded-[8px] bg-[#EDF5FF] p-6 sm:p-[32px] flex flex-col lg:flex-row items-center gap-6 lg:gap-8">
-        <div className="shrink-0 flex justify-center">
+      {/* Hero Banner aligned to https://bancobrasileiro.ia.br */}
+      <section className="relative w-full overflow-hidden rounded-[20px] bg-gradient-to-r from-[#EFF5FD] via-[#E9F2FC] to-[#E2EDFA] border border-[#DCE7F6] shadow-[0_2px_12px_rgba(0,0,0,0.03)] min-h-[188px] flex items-stretch">
+        <div className="flex flex-1 min-w-0 items-start self-center gap-4 sm:gap-5 px-6 sm:px-8 lg:px-9 py-6">
+          <div
+            className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white shadow-[0_4px_14px_rgba(19,81,180,0.08)] border border-blue-50/80 flex items-center justify-center text-[#1351B4] shrink-0 mt-0.5"
+            aria-hidden="true"
+          >
+            <BookOpen className="w-6 h-6" />
+          </div>
+          <div className="space-y-3 flex-1 min-w-0 max-w-[760px]">
+            <div className="font-rawline font-bold text-[11px] sm:text-[12px] leading-tight uppercase tracking-[0.06em] text-[#555E6D]">
+              Documentação oficial · Revisão editorial
+            </div>
+            <h1 className="font-rawline font-bold text-[24px] sm:text-[28px] lg:text-[30px] leading-[1.2] text-[#1351B4]">
+              Documentação do Banco Brasileiro de Soluções de IA
+            </h1>
+            <p className="font-rawline font-medium text-[13px] sm:text-[14px] leading-[1.6] text-[#555E6D]">
+              Base de alinhamento entre produto, UX, conteúdo e engenharia. Reúne a leitura do portal publicado, arquitetura de navegação, fluxos de descoberta, Design System e decisões de handoff das telas.
+            </p>
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                onClick={() => onNavigate('cap-01')}
+                className="bg-[#1351B4] hover:bg-[#0C326F] active:bg-[#071D41] text-white font-rawline font-semibold text-[13px] sm:text-[14px] px-5 py-2 rounded-full inline-flex items-center gap-2 shadow-sm transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
+              >
+                <span>Começar a leitura</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => onNavigate('design-system')}
+                className="bg-white hover:bg-[#1351B4] text-[#1351B4] hover:text-white border border-[#1351B4] font-rawline font-semibold text-[13px] sm:text-[14px] px-4 py-2 rounded-full inline-flex items-center gap-2 transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
+              >
+                <Layers className="w-4 h-4" />
+                <span>Explorar Design System</span>
+              </button>
+              <a
+                href="https://bancobrasileiro.ia.br/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#1351B4] hover:underline font-rawline font-semibold text-[13px] sm:text-[14px] px-2 py-2 inline-flex items-center gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C] rounded-[4px]"
+              >
+                <span>Site do BBSIA</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div className="hidden md:flex shrink-0 w-[210px] lg:w-[260px] justify-end items-end pr-4 lg:pr-6 pointer-events-none select-none">
           <img
             src="/docs-assets/arara-cap01.png"
             alt="Ilustração da Arara do BBSIA"
-            className="w-full max-w-[300px] lg:w-[340px] h-auto object-contain"
+            className="max-h-[195px] lg:max-h-[210px] w-auto object-contain object-right-bottom"
           />
-        </div>
-        <div className="space-y-4 flex-1 min-w-0">
-          <div className="inline-flex items-center gap-2 text-[#155BCB] font-rawline font-bold text-[12px] tracking-[0.08em] uppercase">
-            <BookOpen className="w-4 h-4 shrink-0" />
-            <span>Documentação oficial · Revisão editorial</span>
-          </div>
-          <h1 className="font-rawline font-bold text-[30px] sm:text-[36px] leading-[1.2] text-[#1351B4]">
-            Documentação do Banco Brasileiro de Soluções de IA
-          </h1>
-          <p className="font-rawline font-medium text-[16px] sm:text-[17px] leading-[26px] text-[#071D41]">
-            Base de alinhamento entre produto, UX, conteúdo e engenharia. Reúne a leitura do portal publicado, arquitetura de navegação, fluxos de descoberta, Design System e decisões de handoff das telas.
-          </p>
-          <div className="flex flex-wrap items-center gap-3 pt-1">
-            <button
-              type="button"
-              onClick={() => onNavigate('cap-01')}
-              className="bg-[#1351B4] hover:bg-[#0C326F] active:bg-[#071D41] text-white font-rawline font-semibold text-[15px] px-5 h-[42px] rounded-[21px] inline-flex items-center gap-2 shadow-sm transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
-            >
-              <span>Começar a leitura</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('design-system')}
-              className="bg-white hover:bg-[#1351B4]/[0.08] active:bg-[#1351B4]/[0.16] text-[#1351B4] border border-[#1351B4] font-rawline font-semibold text-[15px] px-5 h-[42px] rounded-[21px] inline-flex items-center gap-2 transition-colors duration-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
-            >
-              <Layers className="w-4 h-4" />
-              <span>Explorar Design System</span>
-            </button>
-            <a
-              href="https://bbsia.ibict.br/"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[#1351B4] hover:underline font-rawline font-semibold text-[14px] px-2 h-[42px] inline-flex items-center gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C] rounded-[4px]"
-            >
-              <span>Ver protótipo</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-          </div>
         </div>
       </section>
 

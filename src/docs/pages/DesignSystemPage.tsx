@@ -1,4 +1,5 @@
 import React from 'react';
+import { Palette } from 'lucide-react';
 import dsRaw from '../data/ds.json';
 import {
   DocNode,
@@ -291,11 +292,11 @@ export const DesignSystemPage: React.FC<DesignSystemPageProps> = ({
   return (
     <article className="space-y-10">
       <ChapterHero
+        icon={<Palette className="w-6 h-6" />}
+        eyebrow="DESIGN SYSTEM BBSIA"
         revision={revision}
         title={abStrings[0] ?? root.n}
-        titleColor="dark"
         subtitle={abStrings[1] ?? ''}
-        subtitleStyle="medium"
         tags={abStrings.slice(2)}
         araraSrc="/docs-assets/arara-ds.png"
         araraAlt="Arara 3"

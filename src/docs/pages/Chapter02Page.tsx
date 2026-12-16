@@ -1,4 +1,5 @@
 import React from 'react';
+import { Network } from 'lucide-react';
 import ch2Raw from '../data/ch2.json';
 import {
   DocNode,
@@ -61,14 +62,13 @@ export const Chapter02Page: React.FC<ChapterPageProps> = ({
   return (
     <article className="space-y-8">
       <ChapterHero
+        icon={<Network className="w-6 h-6" />}
+        eyebrow="ARQUITETURA E NAVEGAÇÃO"
         revision={revision}
         title={abStrings[0] ?? root.n}
-        titleColor="blue"
         subtitle={abStrings[1] ?? ''}
-        subtitleStyle="muted"
         araraSrc="/docs-assets/arara-cap02.png"
         araraAlt="Arara 3 - Soluções de IA"
-        araraWidthClass="w-[240px] sm:w-[320px]"
         tocTitle="Conteúdo"
         tocItems={tocItems}
         onJumpToSection={onJumpToSection}

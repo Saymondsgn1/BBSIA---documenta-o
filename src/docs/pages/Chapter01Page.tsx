@@ -1,4 +1,5 @@
 import React from 'react';
+import { Compass } from 'lucide-react';
 import ch1Raw from '../data/ch1.json';
 import {
   DocNode,
@@ -9,7 +10,6 @@ import {
 } from '../data/treeHelpers.ts';
 import {
   ChapterHero,
-  Em30SegundosCard,
   LegendMasterCard,
   LegendGroup,
   ChapterNavFooter,
@@ -72,28 +72,20 @@ export const Chapter01Page: React.FC<ChapterPageProps> = ({
   return (
     <article className="space-y-8">
       <ChapterHero
+        icon={<Compass className="w-6 h-6" />}
+        eyebrow="PRODUTO, PÚBLICOS E ESCOPO"
         revision={revision}
         title={ctxStrings[0] ?? root.n}
-        titleColor="blue"
-        subtitle={ctxStrings[1] ?? ''}
-        subtitleStyle="bold"
+        highlightLine={sinteseStrings[0]}
+        subtitle={[ctxStrings[1], sinteseStrings[1]].filter(Boolean).join(' ')}
         metaLine={ctxStrings[2]}
-        metaStyle="muted"
+        ctaLabel={ctaText}
+        ctaHref="https://bancobrasileiro.ia.br/"
+        araraSrc="/docs-assets/arara-cap01.png"
+        araraAlt="Arara 1 - Ideias"
         tocTitle="Conteúdo"
         tocItems={tocItems}
         onJumpToSection={onJumpToSection}
-        em30Node={
-          <Em30SegundosCard
-            title={sinteseStrings[0] ?? 'Do problema público ao próximo passo'}
-            selos={[]}
-            bulletsText={sinteseStrings[1] ?? ''}
-            ctaLabel={ctaText}
-            ctaHref="https://bbsia.ibict.br/"
-            ctaUppercase
-            illustrationSrc="/docs-assets/arara-cap01.png"
-            illustrationAlt="Arara 1 - Ideias"
-          />
-        }
       />
 
       {legendNode && (

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, LayoutGrid } from 'lucide-react';
 import ch4Raw from '../data/ch4.json';
 import {
   DocNode,
@@ -52,17 +52,15 @@ export const Chapter04Page: React.FC<ChapterPageProps> = ({
   return (
     <article className="space-y-8">
       <ChapterHero
+        icon={<LayoutGrid className="w-6 h-6" />}
+        eyebrow="TELAS E DECISÕES DE DESIGN"
         revision={revision}
         title={abStrings[0] ?? root.n}
-        titleColor="blue"
         subtitle={abStrings[1] ?? ''}
-        subtitleStyle="medium"
         metaLine={abStrings[2]}
-        metaStyle="kicker"
         araraSrc="/docs-assets/arara-cap04.png"
         araraAlt="Arara · abertura da documentação"
-        tocTitle="Neste capítulo"
-        tocTitleColor="blue"
+        tocTitle="Conteúdo"
         tocItems={tocItems}
         onJumpToSection={onJumpToSection}
         em30Node={

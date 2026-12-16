@@ -212,33 +212,35 @@ export const DocsApp: React.FC<DocsAppProps> = ({ onOpenPrototype }) => {
         <main
           id="docs-main-content"
           tabIndex={-1}
-          className="flex-1 min-w-0 px-[24px] sm:px-[32px] lg:px-[64px] pt-[24px] lg:pt-[40px] pb-[48px] lg:pb-[80px] focus:outline-none"
+          className="flex-1 min-w-0 px-[24px] lg:px-[40px] pt-[24px] lg:pt-[32px] pb-[48px] lg:pb-[80px] focus:outline-none"
         >
-          {/* Breadcrumb aligned with bank Breadcrumb.tsx */}
-          {activeChapter && (
-            <nav aria-label="Breadcrumb" className="py-4 mb-2 flex flex-wrap items-center gap-2 text-[13px] font-rawline text-[#71767A]">
-              <button
-                type="button"
-                onClick={() => handleNavigate('home')}
-                aria-label="Início"
-                className="text-[#1351B4] hover:text-[#071D41] transition-colors flex items-center cursor-pointer rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
-              >
-                <Home className="w-4 h-4" />
-              </button>
-              <ChevronRight className="w-3.5 h-3.5 text-[#8D9297] shrink-0" />
-              <button
-                type="button"
-                onClick={() => handleNavigate('home')}
-                className="text-[#1351B4] hover:underline transition-colors cursor-pointer rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
-              >
-                Documentação
-              </button>
-              <ChevronRight className="w-3.5 h-3.5 text-[#8D9297] shrink-0" />
-              <span className="text-[#71767A] font-medium truncate max-w-[320px]">{stripNavNumber(activeChapter.title)}</span>
-            </nav>
-          )}
+          <div className="max-w-[1280px] mx-auto w-full">
+            {/* Breadcrumb aligned with https://bancobrasileiro.ia.br */}
+            {activeChapter && (
+              <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-[13px] font-rawline font-medium text-[#555E6D]">
+                <button
+                  type="button"
+                  onClick={() => handleNavigate('home')}
+                  aria-label="Início"
+                  className="text-[#1351B4] hover:text-[#0C326F] transition-colors flex items-center cursor-pointer rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
+                >
+                  <Home className="w-4 h-4" />
+                </button>
+                <ChevronRight className="w-3.5 h-3.5 text-[#CCCCCC] shrink-0" />
+                <button
+                  type="button"
+                  onClick={() => handleNavigate('home')}
+                  className="text-[#1351B4] hover:underline transition-colors cursor-pointer rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C2850C]"
+                >
+                  Documentação
+                </button>
+                <ChevronRight className="w-3.5 h-3.5 text-[#CCCCCC] shrink-0" />
+                <span className="text-[#1351B4] font-semibold truncate max-w-[360px]">{stripNavNumber(activeChapter.title)}</span>
+              </nav>
+            )}
 
-          <div className="w-full">{renderPage()}</div>
+            <div className="w-full">{renderPage()}</div>
+          </div>
         </main>
       </div>
 
