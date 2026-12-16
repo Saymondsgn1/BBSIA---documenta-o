@@ -101,63 +101,33 @@ export const DOC_CHAPTERS: NavChapter[] = [
     "arara": "/docs-assets/arara-cap03.png",
     "subsections": [
       {
-        "id": "01-o-modelo-de-descoberta",
-        "rawName": "01 · O modelo de descoberta",
-        "title": "01 · O modelo de descoberta",
+        "id": "01-superficies-de-busca-e-escopo",
+        "rawName": "01 · Superfícies de busca e escopo",
+        "title": "01 · Superfícies de busca e escopo",
         "selos": []
       },
       {
-        "id": "02-superficies-de-busca-e-escopo",
-        "rawName": "02 · Superfícies de busca e escopo",
-        "title": "02 · Superfícies de busca e escopo",
+        "id": "02-da-lista-ao-detalhe",
+        "rawName": "02 · Da lista ao detalhe",
+        "title": "02 · Da lista ao detalhe",
         "selos": []
       },
       {
-        "id": "03-fluxos",
-        "rawName": "03 · Fluxos",
-        "title": "03 · Fluxos",
+        "id": "03-da-consulta-a-ficha-de-um-recurso",
+        "rawName": "03 · Da consulta à ficha de um recurso",
+        "title": "03 · Da consulta à ficha de um recurso",
         "selos": []
       },
       {
-        "id": "04-da-lista-ao-detalhe",
-        "rawName": "04 · Da lista ao detalhe",
-        "title": "04 · Da lista ao detalhe",
+        "id": "04-filtros-e-combinacoes",
+        "rawName": "04 · Filtros e combinações",
+        "title": "04 · Filtros e combinações",
         "selos": []
       },
       {
-        "id": "05-filtros-e-combinacoes",
-        "rawName": "05 · Filtros e combinações",
-        "title": "05 · Filtros e combinações",
-        "selos": []
-      },
-      {
-        "id": "06-jornada-ux-proposta",
-        "rawName": "06 · Jornada UX proposta",
-        "title": "06 · Jornada UX proposta",
-        "selos": []
-      },
-      {
-        "id": "07-conteudo-do-cartao-e-da-ficha",
-        "rawName": "07 · Conteúdo do cartão e da ficha",
-        "title": "07 · Conteúdo do cartão e da ficha",
-        "selos": []
-      },
-      {
-        "id": "08-estados-e-recuperacao",
-        "rawName": "08 · Estados e recuperação",
-        "title": "08 · Estados e recuperação",
-        "selos": []
-      },
-      {
-        "id": "09-acessibilidade-e-criterios-de-aceite",
-        "rawName": "09 · Acessibilidade e critérios de aceite",
-        "title": "09 · Acessibilidade e critérios de aceite",
-        "selos": []
-      },
-      {
-        "id": "10-pesquisa-e-decisoes-pendentes",
-        "rawName": "10 · Pesquisa e decisões pendentes",
-        "title": "10 · Pesquisa e decisões pendentes",
+        "id": "05-jornada-do-usuario",
+        "rawName": "05 · Jornada do usuário",
+        "title": "05 · Jornada do usuário",
         "selos": []
       }
     ]
@@ -457,95 +427,47 @@ export const DOC_SEARCH_INDEX: SearchEntry[] = [
     "sectionId": "topo",
     "sectionTitle": "03 · Busca, catálogo e detalhes — Visão inicial",
     "selos": [],
-    "text": "Busca, catálogo e detalhes · Da pergunta certa ao próximo passo confiável. · Documentação da experiência de descoberta no Banco Brasileiro de Soluções de IA: escopo de busca, filtros, cartões, fichas, estados e retorno aos resultados. · OBSERVADO · Conteúdo e rotas vistos no portal público. · PROPOSTO · Critérios de experiência para avaliar com UX e engenharia. · A VALIDAR · Comportamento dinâmico ainda não exercitado. · Conteúdp · 01 · O modelo de descoberta · 02 · Superfícies de busca e escopo · 03 · Fluxos · 04 · Da lista ao detalhe · 05 · Filtros e combinações · 06 · Jornada UX proposta · 07 · Conteúdo do cartão e da ficha · 08 · Estados e recuperação · 09 · Acessibilidade e critérios de aceite · 10 · Pesquisa e decisões pendentes"
+    "text": "Busca, catálogo e detalhes · Da pergunta certa ao próximo passo confiável. · Documentação da experiência de descoberta no Banco Brasileiro de Soluções de IA: escopo da busca, filtros, cartões, fichas e continuidade da consulta. · Conteúdo · 01 · Superfícies de busca e escopo · 02 · Da lista ao detalhe · 03 · Da consulta à ficha de um recurso · 04 · Filtros e combinações · 05 · Jornada do usuário"
   },
   {
     "chapterId": "cap-03",
     "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "01-o-modelo-de-descoberta",
-    "sectionTitle": "01 · O modelo de descoberta",
+    "sectionId": "01-superficies-de-busca-e-escopo",
+    "sectionTitle": "01 · Superfícies de busca e escopo",
     "selos": [],
-    "text": "01 · O modelo de descoberta · O BBSIA parte da necessidade pública: procurar pelo problema, comparar itens e decidir o próximo passo com contexto suficiente. Busca é uma porta de entrada; cada acervo também oferece exploração e filtros próprios. · Pergunta central · A pessoa conhece o nome de uma tecnologia ou descreve uma tarefa? O site atende às duas intenções em diferentes acervos. Em Soluções, o campo pergunta “Qual problema você deseja resolver?”; em Modelos, exemplos como “resumir documentos” ajudam quem não conhece o nome técnico. · O que essa página cobre · Busca na home e buscas locais; filtros, contagem, cartões e lista; página de detalhe; saída para fontes oficiais; retorno e recuperação. O catálogo /catalogo é o eixo principal, com Modelos, Dados, Recursos e Prompts como acervos relacionados. · Limites da evidência · Análise de páginas públicas, rotas, rótulos e conteúdo consultados em 16/11/2026. Não foram enviados formulários nem executados testes com pessoas. "
+    "text": "01 · Superfícies de busca e escopo · A mesma palavra “busca” representa tarefas diferentes no BBSIA. Deixar o escopo visível ajuda a pessoa a entender onde os resultados podem aparecer. · Superfície · Evidência observada · Orientação de UX · Home · Campo “Buscar no banco”, com exemplos de termos. O escopo e a rota de resultados não são comprovados apenas pelo texto da página. · Explicitar o escopo pesquisado antes do envio. Não apresentar como busca geral até confirmar quais acervos ela indexa. · Soluções /catalogo · Busca local orientada por problema; botões de tipo de solução e seletores com ação “Aplicar filtros”. · Manter o contexto “problema que desejo resolver” e nomear os filtros de forma descritiva. · Recursos /fundacao · Campo local por recurso, tarefa, base, API ou tipo de dado. Categorias por esforço e alternância Grade / Lista. · Diferenciar consulta textual, categoria de esforço e visualização. Preservar critérios ao alternar formato. · Dados /prontidao · Busca no guia por tarefa, base, órgão ou tema; fichas contextualizam acesso, licença e método de verificação. · Retornar resultados com atributos que permitam avaliar preparação e restrições da base. · Modelos /modelos · Busca por tarefa ou modelo, exemplos de uso e filtros. · Permitir buscar em linguagem de tarefa sem exigir vocabulário de IA. · Prompts /prompts · Busca pela tarefa e filtro por tema; resultado conduz a um detalhe com instrução e ação Copiar. · Exibir tema e tarefa no resultado; esclarecer que copiar não executa o prompt. · Não presumir uma busca única · O campo da home não basta para afirmar se há pesquisa unificada. Testar termos exclusivos em cada acervo e verificar se a página de resultado informa os grupos consultados, oferece filtro por grupo e mantém a consulta ao trocar de acervo. · Visual aplicado · Campo de busca identificável no início do site, rótulo acessível e envio explícito. Busca que leva a uma página de resultados. O padrão do BBSIA deve seguir o escopo e o volume real de cada acervo."
   },
   {
     "chapterId": "cap-03",
     "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "02-superficies-de-busca-e-escopo",
-    "sectionTitle": "02 · Superfícies de busca e escopo",
+    "sectionId": "02-da-lista-ao-detalhe",
+    "sectionTitle": "02 · Da lista ao detalhe",
     "selos": [],
-    "text": "02 · Superfícies de busca e escopo · A mesma palavra “busca” representa tarefas diferentes no BBSIA. Deixar o escopo visível ajuda a pessoa a entender onde os resultados podem aparecer. · Superfície · Evidência observada · Orientação de UX · Home · Campo “Buscar no banco”, com exemplos de termos. O escopo e a rota de resultados não são comprovados apenas pelo texto da página. · Explicitar o escopo pesquisado antes do envio. Não apresentar como busca geral até confirmar quais acervos ela indexa. · Soluções /catalogo · Busca local orientada por problema; botões de tipo de solução e seletores com ação “Aplicar filtros”. · Manter o contexto “problema que desejo resolver” e nomear os filtros de forma descritiva. · Recursos /fundacao · Campo local por recurso, tarefa, base, API ou tipo de dado. Categorias por esforço e alternância Grade / Lista. · Diferenciar consulta textual, categoria de esforço e visualização. Preservar critérios ao alternar formato. · Dados /prontidao · Busca no guia por tarefa, base, órgão ou tema; fichas contextualizam acesso, licença e método de verificação. · Retornar resultados com atributos que permitam avaliar preparação e restrições da base. · Modelos /modelos · Busca por tarefa ou modelo, exemplos de uso e filtros. · Permitir buscar em linguagem de tarefa sem exigir vocabulário de IA. · Prompts /prompts · Busca pela tarefa e filtro por tema; resultado conduz a um detalhe com instrução e ação Copiar. · Exibir tema e tarefa no resultado; esclarecer que copiar não executa o prompt. · Não presumir uma busca única · O campo da home não basta para afirmar se há pesquisa unificada. Testar termos exclusivos em cada acervo e verificar se a página de resultado informa os grupos consultados, oferece filtro por grupo e mantém a consulta ao trocar de acervo. · Visual aplicado · Campo de busca identificável no início do site, rótulo acessível e envio explícito. Busca que leva a uma página de resultados. O padrão do BBSIA deve seguir o escopo e o volume real de cada acervo."
+    "text": "02 · Da lista ao detalhe · O cartão ajuda a decidir qual registro abrir; o detalhe sustenta uma avaliação mais cuidadosa e direciona a pessoa à origem do item. · Exemplo ilustrativo com o componente de solução do catálogo. A ficha de detalhe é uma etapa distinta e reúne os metadados aplicáveis a cada item. · Cartão • leitura rápida · Hierarquia recomendada: problema / contexto em linguagem simples; nome do item; organização responsável; área; estado de avaliação; tipo; sinal de reuso ou risco quando houver evidência. Mostrar apenas metadados existentes e distingui-los de marcadores editoriais. · Detalhe de prompt · Exemplo publicado: Banco de Prompts › Planejamento Estratégico (SWOT); tema, objetivo, cautelas antes de usar, corpo do prompt, Copiar e Sugerir melhoria. A ferramenta de IA é externa ao BBSIA. · Detalhe de solução · Na ficha pública observada: caminho de navegação, área e estado, nome e organização, visão geral, sobre a solução, ficha técnica, atualização, botão para acessar a solução, critérios e Voltar aos resultados. O site explicita que não hospeda nem homologa o item. · Detalhe de modelo · Exemplo publicado: Modelos abertos › BERTimbau; origem, descrição, casos de uso, condições para colocar em uso, limitações, infraestrutura e variantes. O conteúdo responde para que serve e onde não serve. · Conteúdo de recursos e dados · As listagens e filtros foram observados. A estrutura detalhada de todos os tipos de ficha varia; confirmar página por página antes de definir um template único. Dados precisam mostrar origem, método e data de verificação quando disponíveis."
   },
   {
     "chapterId": "cap-03",
     "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "03-fluxos",
-    "sectionTitle": "03 · Fluxos",
+    "sectionId": "03-da-consulta-a-ficha-de-um-recurso",
+    "sectionTitle": "03 · Da consulta à ficha de um recurso",
     "selos": [],
-    "text": "03 · Fluxos · Percursos de descoberta identificados no site publicado: da entrada pela home à busca local, do refinamento ao detalhe e à fonte de origem. Atualizado em 16/11/2026. · PONTO DE PARTIDA · INÍCIO · Buscar no banco · Campo presente na home. Escopo, resultados e rota de destino não confirmados. · Atalhos de acervo · Soluções · Recursos · Dados · Modelos · Prompts → abrem suas listagens. · Explorar conteúdo · Destaques levam a detalhes; acervo e menu levam a Capacitação, Notícias, Judiciário e Desafios. · Ações de participação · Compartilhar solução, sugerir, enviar problema/ideia e voluntariado levam a percursos próprios. · Nove percursos de lista verificados. As fichas de Recursos, Dados, Modelos e Prompts também podem sugerir itens relacionados ou ações de contribuição. · F01 · Soluções · /catalogo · buscar problema → tipo de ativo → seletores + Aplicar filtros → contagem / chips → cartão → detalhe → fonte, critérios ou Voltar aos resultados.\n\nO detalhe também exibe “Tenho interesse”; precisa ser testado. · F02 · Recursos reutilizáveis · /fundacao · buscar recurso → escolher esforço (instalar, conectar, desenvolver, estudar) → Grade / Lista → abrir ficha → consultar metadados / soluções relacionadas → fonte oficial.\n\nA listagem oferece também “Sugerir recurso”. · F03 · Dados para IA · /prontidao · buscar por tarefa, base, órgão ou tema → filtros + Aplicar → ficha de prontidão → avaliar acesso, licença, cadência, limites e verificação → apontadores oficiais.\n\nFicha pode sinalizar campos voláteis e relacionar soluções. · F04 · Modelos abertos · /modelos · buscar tarefa ou nome → exemplos + filtros → cartão → detalhe com usos, limitações, infraestrutura e variantes → conferir licença / fonte.\n\nPesos disponíveis não significam automaticamente open source. · F05 · Prompts · /prompts · buscar tarefa → filtrar tema → abrir detalhe → ler cautelas → copiar e adaptar → revisar na ferramenta autorizada.\n\n“Sugerir melhoria” abre uma ação de contribuição; copiar não executa IA. · F06 · Capacitação · /capacitacao · buscar curso / tema / instituição → escolher categoria → comparar oferta → “Saiba mais” → instituição externa.\n\nInscrição, carga horária e certificado pertencem à ofertante; link avisa nova aba. · F07 · Notícias · /noticias · buscar termo → filtrar categoria → ler resumo, data e órgão → íntegra no site de origem.\n\nListagem sinaliza “Mais recente”; link externo avisa nova aba. · F08 · Judiciário / CNJ · /judiciario · buscar nome / descrição / tribunal → Tribunal, tarefa e ordenação → Filtrar / Limpar tudo → refinar situação, tipo de IA, foco ou risco → ficha do projeto → fonte CNJ.\n\nDados são atribuídos ao CNJ/Sinapses; a página encaminha correções à origem. · F09 · Desafios públicos · /desafios · chamada em destaque ou busca por nome / problema / órgão → filtros + Aplicar → páginas de resultados → edital e fonte externa.\n\nProblemas públicos e Ideias são destinos locais relacionados, não filtros desta lista. · Incluído nesta seção · Home + buscas e refinamentos em 8 acervos, mais a listagem de Desafios; transição para detalhes e origens externas. · Fluxos em outros capítulos · Contribuir / voluntariado / formulários, detalhes de desafios e páginas institucionais permanecem no escopo das páginas de participação e conteúdo. · EVIDÊNCIA DE ROTAS E CONTEÚDO · A leitura pública confirmou os caminhos e os rótulos descritos. Persistência de filtros, busca geral, ordenação, foco ao voltar, mobile e estados dinâmicos seguem como itens de validação."
+    "text": "03 · Da consulta à ficha de um recurso · A barra oferece consulta e refinamento. O cartão oferece informações para escolher um resultado. A ficha reserva espaço para examinar o recurso antes de seguir para a origem. · Consultar e refinar · Comparar um resultado · Examinar a ficha"
   },
   {
     "chapterId": "cap-03",
     "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "04-da-lista-ao-detalhe",
-    "sectionTitle": "04 · Da lista ao detalhe",
+    "sectionId": "04-filtros-e-combinacoes",
+    "sectionTitle": "04 · Filtros e combinações",
     "selos": [],
-    "text": "04 · Da lista ao detalhe · O cartão ajuda a decidir qual registro abrir; o detalhe sustenta uma avaliação mais cuidadosa e direciona a pessoa à origem do item. · BREADCRUMB  /  Soluções de IA  ›  ALLiaNCE · Gestão Pública     ·     Em avaliação     ·     Ficha da solução / Model Card · ALLiaNCE · DINUM — Governo da França · Infraestrutura pública para serviços de inteligência artificial generativa, desenvolvida para que administrações experimentem, criem e operem produtos digitais em estrutura compartilhada. · Sobre a solução · Síntese, problema atendido e contexto de uso. · Ficha técnica · Origem, crédito do registro, tipo API e órgão responsável. · Mais informações · Critérios de avaliação e links de origem. · Acessar solução · Saída para a fonte de origem; deixar o destino externo evidente. · Voltar aos resultados · Link existente na ficha de solução. Restauração integral da busca precisa ser testada. · Hierarquia sugerida pela ficha pública. Campos como segurança, licença e metadados faltantes devem ter estados explícitos quando forem aplicáveis e estiverem disponíveis. · Cartão • leitura rápida · Hierarquia recomendada: problema / contexto em linguagem simples; nome do item; organização responsável; área; estado de avaliação; tipo; sinal de reuso ou risco quando houver evidência. Mostrar apenas metadados existentes e distingui-los de marcadores editoriais. · Detalhe de solução · Exemplo publicado: breadcrumb Soluções de IA › ALLiaNCE; área e estado; nome e organização; visão geral; sobre a solução; ficha técnica; atualização; botão para acessar a solução; critérios; Voltar aos resultados. O site explicita que não hospeda nem homologa o item. · Detalhe de modelo · Exemplo publicado: Modelos abertos › BERTimbau; origem, descrição, casos de uso, condições para colocar em uso, limitações, infraestrutura e variantes. O conteúdo responde para que serve e onde não serve. · Detalhe de prompt · Exemplo publicado: Banco de Prompts › Planejamento Estratégico (SWOT); tema, objetivo, cautelas antes de usar, corpo do prompt, Copiar e Sugerir melhoria. A ferramenta de IA é externa ao BBSIA. · Conteúdo de recursos e dados · As listagens e filtros foram observados. A estrutura detalhada de todos os tipos de ficha varia; confirmar página por página antes de definir um template único. Dados precisam mostrar origem, método e data de verificação quando disponíveis."
+    "text": "04 · Filtros e combinações · Os filtros delimitam o conjunto consultado. Esta seção separa os controles observados das regras propostas para combinar ou desfazer escolhas. · Padrão · Regra proposta para especificar · Tipo do ativo · Permitir combinação coerente com outros filtros e distinguir seleção única de múltipla. · Seletores avançados · Registrar nome, valores, cardinalidade, dependência entre campos e efeito no total. · Filtro ativo · Mostrar cada critério aplicado em chip removível; Limpar filtros remove filtros e informa se preserva a busca. · Contagem · Atualizar o total com a mesma consulta e comunicar atualização. Evitar resultados antigos enquanto novo conjunto carrega. · Paginação · Alterar filtros volta à página 1. Ao voltar do detalhe, restaurar página e posição quando possível. · Ordenação · Não expor seletor de ordenação sem critério definido. Se existir, nomear opções e explicar ordem padrão."
   },
   {
     "chapterId": "cap-03",
     "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "recursos-da-consulta-a-ficha",
-    "sectionTitle": "Recursos · da consulta à ficha",
+    "sectionId": "05-jornada-do-usuario",
+    "sectionTitle": "05 · Jornada do usuário",
     "selos": [],
-    "text": "Da consulta à ficha de um recurso · A barra oferece consulta e refinamento. O cartão oferece informações para escolher um resultado. A ficha reserva espaço para examinar o recurso antes de seguir para a origem. · Consultar e refinar · Comparar um resultado · Examinar a ficha"
-  },
-  {
-    "chapterId": "cap-03",
-    "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "05-filtros-e-combinacoes",
-    "sectionTitle": "05 · Filtros e combinações",
-    "selos": [],
-    "text": "05 · Filtros e combinações · Filtros só ajudam quando correspondem a decisões reais do público. A arquitetura deve permitir entender o conjunto, combinar critérios e desfazer escolhas sem perder o termo. · Padrão · Observado · Regra proposta para especificar · Tipo do ativo · Atalhos de tipo com contagem na página Soluções. · Permitir combinação coerente com outros filtros e distinguir seleção única de múltipla. · Seletores avançados · Seletores e ação Aplicar filtros no catálogo; valores não estão explicitados no texto capturado. · Registrar nome, valores, cardinalidade, dependência entre campos e efeito no total. · Filtro ativo · Um estado de catálogo filtrado mostra rótulo removível e ação Limpar filtros. · Mostrar cada critério aplicado em chip removível; Limpar filtros remove filtros e informa se preserva a busca. · Contagem · Total de soluções aparece acima da lista e muda no estado filtrado. · Atualizar o total com a mesma consulta e comunicar atualização. Evitar resultados antigos enquanto novo conjunto carrega. · Paginação · A listagem de desafios tem páginas; paginação do catálogo deve ser confirmada no estado atual e nos diferentes acervos. · Alterar filtros volta à página 1. Ao voltar do detalhe, restaurar página e posição quando possível. · Ordenação · Não confirmada para Soluções nas páginas consultadas. · Não expor seletor de ordenação sem critério definido. Se existir, nomear opções e explicar ordem padrão. · A escolha entre “Aplicar” e atualização imediata · O catálogo apresenta uma ação explícita Aplicar filtros: respeitar esse padrão reduz surpresas quando vários critérios são definidos. Se uma categoria for imediata, sinalizar claramente o momento de atualização. Recomendações de NN/g associam atualização à intenção de exploração e alerta para mudanças que deslocam a página durante o refinamento. · Pesquisa necessária · Verificar com consultas reais quais atributos ajudam a decidir: área, tipo, maturidade, licença, abertura, dependência, risco, infraestrutura ou órgão. O Figma lista filtros mais extensos, porém eles não devem ser tratados como publicados até a validação com a aplicação."
-  },
-  {
-    "chapterId": "cap-03",
-    "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "06-jornada-ux-proposta",
-    "sectionTitle": "06 · Jornada UX proposta",
-    "selos": [],
-    "text": "06 · Jornada UX proposta · Jornada sintetizada como proposta de UX a partir das entradas observadas. Recuperação, continuidade de busca e restauração do contexto devem ser confirmadas no produto. · J01 · PROCURAR → COMPARAR → DECIDIR · 01 · Descrever · Problema, tarefa ou nome de item. Campo e acervo devem explicitar o escopo. · 02 · Refinar · Aplicar tipo e seletores disponíveis; visualizar o que já está ativo. · 03 · Avaliar · Comparar cartões e abrir a ficha com informações de uso. · 04 · Agir · Acessar fonte oficial ou voltar à lista com a consulta preservada. · Há resultado relevante · Lista → card → detalhe → fonte externa\nVoltar aos resultados · Não há correspondência · Manter a consulta → rever o termo / filtros → aplicar de novo\nPersistiu a necessidade? Abrir caminho para explorar outro acervo. · J02 · Para um modelo: tarefa → Modelos abertos → comparar finalidade / infraestrutura / limites → detalhe → validar condições e fonte. Para um prompt: tarefa → tema → detalhe → revisar cautelas → copiar → adaptar. · J01 · Busca por problema · Início → busca com problema em linguagem natural → destino e escopo informados → catálogo de Soluções → refinamento → cartão → detalhe → avaliar a ficha → acessar fonte externa ou voltar à lista. · J02 · Busca por tipo ou tarefa · Acervo relevante → termo por tarefa ou tipo → filtro disponível nesse acervo → comparar resumos → detalhe → verificar condições de uso e licença → abrir fonte / instituição. · J03 · Retomar pesquisa · Lista filtrada → abrir detalhe → Voltar aos resultados → termo, chips, página e foco restaurados. Rótulo de retorno foi observado; restauração integral não foi comprovada e é critério proposto. · J04 · Zero correspondências · Consulta sem itens → estado informa termo e filtros → editar termo, retirar um filtro ou limpar todos → reaplicar → total e lista atualizados. Se a necessidade persistir, oferecer alternativa relevante sem confundi-la com resultado da busca."
-  },
-  {
-    "chapterId": "cap-03",
-    "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "07-conteudo-do-cartao-e-da-ficha",
-    "sectionTitle": "07 · Conteúdo do cartão e da ficha",
-    "selos": [],
-    "text": "07 · Conteúdo do cartão e da ficha · Uma mesma lógica de avaliação pode reunir informações com diferentes níveis de evidência. A interface precisa marcar a origem, o responsável e a atualidade dos dados. · Bloco de informação · Pergunta respondida · UX · Identificação · O que é e quem responde por isso? · Nome claro, organização, origem e tipo; abrir a ficha com link acessível. · Problema e uso · Que necessidade atende e em qual cenário? · Resumo legível antes de siglas; separar problema, propósito e descrição técnica. · Maturidade e avaliação · Qual estágio e o que o selo significa? · Explicar status junto à primeira ocorrência; não confundir revisão, maturidade e homologação. · Reuso e dependência · Posso adaptar? De que depende? · Exibir licença, requisitos, abertura e infraestrutura com estados “não informado” e “não aplicável” distintos. · Evidência e atualização · Quando e de onde veio a informação? · Fonte clicável, responsável pelo dado, data de atualização / verificação e ressalvas. · Ação seguinte · Onde acesso, instalo, leio ou copio? · CTA coerente com o destino, indicação de domínio externo e aviso de nova aba quando aplicável. · Integridade editorial · O BBSIA fornece informação e links de acesso; a condição de uso permanece sob responsabilidade da origem. A redação de cartões e detalhes não deve sugerir certificação oficial, disponibilidade permanente ou garantia de segurança. · Conteúdo ausente · Não esconder silenciosamente um campo obrigatório à decisão. Diferenciar dado não declarado, informação pendente de verificação, licença ausente e item que não se aplica. Validar como a curadoria representa esses estados no cadastro e na publicação."
-  },
-  {
-    "chapterId": "cap-03",
-    "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "08-estados-e-recuperacao",
-    "sectionTitle": "08 · Estados e recuperação",
-    "selos": [],
-    "text": "08 · Estados e recuperação · A busca tem estados diferentes que precisam permanecer visualmente distintos. A documentação não atribui um estado ao site quando ele não foi observado. · Estado · Comportamento documentado no site · Critério / proposta · Inicial · Home e acervos mostram campos de busca; o texto do campo varia conforme o conteúdo. · Rótulo persistente, dica orientada à tarefa e escopo explícito. · Resultados · Catálogo mostra contagem, cartões e explicação dos status; categoria e filtros podem estar ativos. · Informar termo, filtros ativos, quantidade, intervalo atual e critério de ordenação quando existir. · Filtro ativo · Chips de tipo / filtros ativos e Limpar filtros aparecem na URL filtrada examinada. · Chip removível com foco e nome acessível; ação limpar preserva o termo por padrão ou declara a consequência. · Zero itens no acervo · Ideias públicas exibiu zero ideias, com chamada para contribuir. Isso é estado de coleção vazia. · Separar coleção vazia de busca sem correspondência; CTA deve refletir a necessidade da pessoa. · Busca sem resultados · Não validada funcionalmente nesta análise. · Mostrar termo e critérios; sugerir ampliar a consulta e retirar filtros; manter edição no campo. · Carregando / falha · Sem evidência de comportamento dinâmico nos documentos pesquisados. · Distinguir progresso, erro técnico e ausência de resultados; preservar critérios em nova tentativa. · Detalhe / retorno · Ficha observada oferece Voltar aos resultados. · Preservar contexto e devolver foco ao cartão de origem; entrada direta deve ter fallback ao acervo. · Sem atalhos enganosos · Não usar resultado em destaque, recomendação ou conteúdo popular com a mesma aparência da lista filtrada. Se sugestões forem úteis, rotular como alternativas. · Retorno pela URL · A ficha de solução examinada usa parâmetro retorno. Tratar isso como evidência de contexto de retorno no exemplo, não como prova de que todas as consultas, páginas e rolagem ficam persistidas."
-  },
-  {
-    "chapterId": "cap-03",
-    "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "09-acessibilidade-e-criterios-de-aceite",
-    "sectionTitle": "09 · Acessibilidade e critérios de aceite",
-    "selos": [],
-    "text": "09 · Acessibilidade e critérios de aceite · Critérios propostos para design e engenharia. Uma interface alinhada ao Design System ainda precisa ser testada no próprio produto e com tecnologias assistivas. · Teste · Aceite esperado · Evidência · Rótulo e envio · Campo possui rótulo acessível; enviar é possível por botão e Enter; foco visível. · Teclado e leitor de tela. · Escopo · Pessoa entende qual acervo ou conjunto foi pesquisado antes de examinar resultados. · Teste de compreensão / primeiro clique. · Filtro · Nome, valor, seleção, remoção e ação de aplicar são anunciados e operáveis por teclado. · Foco, estado acessível, ordem e atualização. · Lista atualizada · Quantidade e resultados correspondem; foco e leitura não saltam de forma inesperada. · Antes/depois do refinamento. · Paginação · Página atual é identificável; rótulos de anterior/próxima indicam destino; mudança é anunciada. · Teclado, leitor de tela e tela estreita. · Card · Link tem nome compreensível e toda área clicável não conflita com outras ações. · Navegação por links e clique. · Detalhe · Hierarquia de títulos, metadados, fontes e ações funciona linearmente sem imagens. · Leitor de tela e zoom. · Link externo · Destinos externos e abertura em nova aba são informados quando aplicável. · Foco, rótulo do link e retorno. · Longos / idioma · Título, órgão e descrição extensos quebram sem truncar conteúdo essencial. · Zoom 200–400% e viewport estreita."
-  },
-  {
-    "chapterId": "cap-03",
-    "chapterTitle": "03 · Busca, catálogo e detalhes",
-    "sectionId": "10-pesquisa-e-decisoes-pendentes",
-    "sectionTitle": "10 · Pesquisa e decisões pendentes",
-    "selos": [],
-    "text": "10 · Pesquisa e decisões pendentes · A próxima validação deve resolver lacunas entre o protótipo e o site publicado, usando tarefas de descoberta e critérios de decisão. · Lacuna · Como verificar · Decisão informada · Busca da home · Executar tarefas com termos de problema, recurso e modelo; registrar rota, acervos consultados e possibilidade de refinar. · Busca unificada, escopo da página e preservação do termo. · Filtros do catálogo · Inspecionar cada seletor e URL; combinar valores; aplicar, remover e usar limpar. · Taxonomia, seleção única/múltipla e estado reproduzível. · Ordenação / paginação · Examinar catálogo longo, filtros e navegação para outra página. · Ordem padrão, quantidade por página e mudança do conjunto. · Cartão → detalhe · Abrir por clique e URL direta; testar voltar no browser e link Voltar aos resultados. · Fallback, foco e restauração de contexto. · Dados faltantes · Comparar fichas com e sem licença, atualização e origem. · Linguagem e hierarquia dos estados de metadados. · Mobile e teclado · Refinar e ler uma lista longa em tela estreita; verificar menu de filtros. · Padrão adaptável, foco e divulgação de resultados. · Plano de pesquisa · Tree test para decidir acervo; primeiro clique para testar busca geral e filtros; teste moderado para refinar, abrir detalhe e retornar. Incluir servidores técnicos e não técnicos com diferentes experiências em IA. Amostra, recrutamento e execução ainda não ocorreram. · Critério de decisão · Não avaliar busca só pelo clique no primeiro item. Combinar sucesso de tarefa, correspondência percebida, tempo, confiança na origem, capacidade de recuperar-se e entendimento de limitações / licença."
+    "text": "05 · Jornada do usuário · A jornada sintetiza as entradas observadas e a continuidade proposta. Recuperação e restauração do contexto não estão confirmadas no produto. · JORNADA 01 · PROCURAR → COMPARAR → DECIDIR · 01 · Descrever · Problema, tarefa ou nome de item. Campo e acervo devem explicitar o escopo. · 02 · Refinar · Aplicar tipo e seletores disponíveis; visualizar o que já está ativo. · 03 · Avaliar · Comparar cartões e abrir a ficha com informações de uso. · 04 · Agir · Acessar fonte oficial ou voltar à lista com a consulta preservada."
   },
   {
     "chapterId": "design-system",

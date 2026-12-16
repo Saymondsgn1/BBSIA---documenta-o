@@ -11,6 +11,7 @@ import {
   ChapterHero,
   Em30SegundosCard,
   EditorialLegendBar,
+  SubsectionHeader,
   ChapterNavFooter,
 } from '../components/DocsBlocks.tsx';
 import { ScreenMockupFigure } from '../components/DocsSpecialBlocks.tsx';
@@ -33,7 +34,7 @@ export const Chapter03Page: React.FC<ChapterPageProps> = ({
 }) => {
   const root = ch3Raw as { n: string; k: DocNode[] };
   const revision = root.k[0] as string;
-  const aberturaWrap = findChild(root, 'Abertura, legenda e índice');
+  const aberturaWrap = findChild(root, 'Abertura e índice') ?? findChild(root, 'Abertura, legenda e índice');
   const abertura = findChild(aberturaWrap, 'Abertura');
   const abStrings = collectLeafStrings(abertura);
 
@@ -54,13 +55,6 @@ export const Chapter03Page: React.FC<ChapterPageProps> = ({
   const subsections = root.k.filter(
     (c): c is { n: string; k?: DocNode[] } => isNodeObj(c) && /^\d{2}\s*·/.test(c.n)
   );
-
-  const recursosNode = findChild(root, 'Recursos · da consulta à ficha');
-  const recursosTitle = typeof recursosNode?.k?.[0] === 'string' ? recursosNode.k[0] : '';
-  const recursosLead = typeof recursosNode?.k?.[1] === 'string' ? recursosNode.k[1] : '';
-  const recursosTopCard = findChild(recursosNode, 'Consultar e refinar');
-  const recursosBottomWrap = findChild(recursosNode, 'Comparar e consultar');
-  const recursosBottomCards = (recursosBottomWrap?.k ?? []).filter((c) => isNodeObj(c));
 
   const tocItems = tocLabels.map((lbl, idx) => ({
     id: subsections[idx] ? slugify(subsections[idx].n) : slugify(lbl),
@@ -90,34 +84,30 @@ export const Chapter03Page: React.FC<ChapterPageProps> = ({
               footerText={em30Strings[3]}
               onOpenLegend={() => onNavigate('cap-01', 'como-ler-esta-documentacao')}
             />
-          ) : (
+          ) : legendItems.length > 0 ? (
             <EditorialLegendBar items={legendItems} />
-          )
+          ) : undefined
         }
       />
 
       <div>
-        {subsections.map((sub) => (
-          <React.Fragment key={sub.n}>
-            <ChapterSectionBody
-              sectionNode={sub}
-              sectionId={slugify(sub.n)}
-            />
-            {sub.n.startsWith('04') && recursosNode && (
+        {subsections.map((sub) => {
+          if (sub.n === '03 · Da consulta à ficha de um recurso') {
+            const recursosTitle = sub.n;
+            const recursosLead = typeof sub.k?.[1] === 'string' ? sub.k[1] : '';
+            const recursosTopCard = findChild(sub, 'Consultar e refinar');
+            const recursosBottomWrap = findChild(sub, 'Comparar e consultar');
+            const recursosBottomCards = (recursosBottomWrap?.k ?? []).filter((c) => isNodeObj(c));
+            return (
               <section
-                id="recursos-da-consulta-a-ficha"
-                className="scroll-mt-[96px] py-8 border-b border-[#DFE1E2] space-y-6"
+                key={sub.n}
+                className="py-8 border-b border-[#DFE1E2] space-y-6"
               >
-                <div className="space-y-2">
-                  <h3 className="font-rawline font-bold text-[22px] sm:text-[24px] leading-[1.3] text-[#071D41]">
-                    {recursosTitle}
-                  </h3>
-                  {recursosLead && (
-                    <p className="font-rawline font-medium text-[15px] sm:text-[16px] leading-[24px] text-[#3D4551]">
-                      {recursosLead}
-                    </p>
-                  )}
-                </div>
+                <SubsectionHeader
+                  id={slugify(sub.n)}
+                  title={recursosTitle}
+                  lead={recursosLead}
+                />
                 {recursosTopCard && (
                   <ScreenMockupFigure
                     title={collectLeafStrings(recursosTopCard)[0] ?? recursosTopCard.n}
@@ -138,9 +128,17 @@ export const Chapter03Page: React.FC<ChapterPageProps> = ({
                   </div>
                 )}
               </section>
-            )}
-          </React.Fragment>
-        ))}
+            );
+          }
+
+          return (
+            <ChapterSectionBody
+              key={sub.n}
+              sectionNode={sub}
+              sectionId={slugify(sub.n)}
+            />
+          );
+        })}
       </div>
 
       <ChapterNavFooter currentChapterId="cap-03" onNavigate={onNavigate} />

@@ -19,7 +19,7 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
     badges: ['ESSENCIAL', 'OBSERVADO', 'PROPOSTO'],
   },
   'cap-03': {
-    desc: 'Superfícies de busca, fluxos F01–F09, filtros, anatomia de cartões/fichas e estados.',
+    desc: 'Superfícies de busca, lista ao detalhe, consulta a recursos, filtros e jornada do usuário.',
     badges: ['ESSENCIAL', 'OBSERVADO', 'A VALIDAR'],
   },
   'design-system': {

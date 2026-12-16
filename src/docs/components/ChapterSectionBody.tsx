@@ -31,6 +31,11 @@ const MOCKUP_ASSETS: Record<string, string> = {
   '10058:23856': '/docs-assets/mockup-dados-ibama.png',
   '10058:23995': '/docs-assets/mockup-revisao-resumo.png',
   '10058:24000': '/docs-assets/mockup-revisao-aberta.png',
+  '10372:2511': '/docs-assets/cap03-card-solucao-exemplo.png',
+  '10391:48055': '/docs-assets/cap03-card-detalhe-solucao.png',
+  '10391:48054': '/docs-assets/cap03-card-detalhe-modelo.png',
+  '10391:48056': '/docs-assets/cap03-lista-dados.png',
+  '10391:48053': '/docs-assets/cap03-card-recurso-compacto.png',
   '10058:24422': '/docs-assets/sec14-mascote-1.png',
   '10058:24426': '/docs-assets/sec14-mascote-2.png',
   '10058:24430': '/docs-assets/sec14-mascote-3.png',
@@ -414,6 +419,33 @@ export const ChapterSectionBody: React.FC<{
           return <StepFlow key={idx} title="Ciclo de curadoria" steps={steps} />;
         }
 
+        // 3b. Exemplos visuais de cartão/lista em Cap 03.02
+        if (name === 'Frame 2147241550' && Array.isArray(node.k)) {
+          return (
+            <ScreenMockupFigure
+              key={idx}
+              title="Card-solução compacto · exemplo do catálogo"
+              caption="Componente de cartão compacto usado no catálogo de soluções."
+              src="/docs-assets/cap03-card-solucao-exemplo.png"
+            />
+          );
+        }
+
+        if (node.mockup && MOCKUP_ASSETS[node.mockup]) {
+          return (
+            <ScreenMockupFigure
+              key={idx}
+              title={
+                name === 'Lista'
+                  ? 'Exemplo de listagem · Dados Abertos (IBAMA)'
+                  : 'Exemplo de cartão compacto · solução'
+              }
+              caption="Recorte do componente no catálogo do BBSIA."
+              src={MOCKUP_ASSETS[node.mockup]}
+            />
+          );
+        }
+
         // 4. Sitemap visual (Cap 02.01)
         if (name === 'Frame 3' && Array.isArray(node.k)) {
           const inner = isNodeObj(node.k[0]) ? node.k[0] : node;
@@ -625,6 +657,43 @@ export const ChapterSectionBody: React.FC<{
           const flatCards = node.k.flatMap((c) =>
             isNodeObj(c) && /^Linha de escopo/i.test(c.n) && Array.isArray(c.k) ? c.k : [c]
           );
+          const hasEmbeddedMockups = flatCards.some((c) => !!findMockupRef(c));
+          if (hasEmbeddedMockups) {
+            return (
+              <div
+                key={idx}
+                className={`grid grid-cols-1 ${flatCards.length > 1 ? 'md:grid-cols-2' : ''} gap-4`}
+              >
+                {flatCards.map((card, cIdx) => {
+                  const parsed = parseCardNode(card);
+                  const src = findMockupRef(card);
+                  if (!parsed) return null;
+                  return (
+                    <div
+                      key={cIdx}
+                      className="rounded-[12px] border border-[#DFE1E2] bg-white p-5 flex flex-col gap-3"
+                    >
+                      <h4 className="font-rawline font-bold text-[17px] text-[#071D41]">
+                        {parsed.title}
+                      </h4>
+                      <p className="font-rawline text-[14px] leading-[21px] text-[#3D4551] whitespace-pre-line">
+                        {parsed.body}
+                      </p>
+                      {src && (
+                        <div className="pt-1">
+                          <img
+                            src={src}
+                            alt={parsed.title}
+                            className="w-full max-w-[460px] h-auto rounded-[8px] border border-[#DFE1E2] bg-white"
+                          />
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            );
+          }
           const items = flatCards.map(parseCardNode).filter((x): x is CardItem => !!x);
           if (items.length > 0) {
             return <PerspectiveGrid key={idx} items={items} cols={items.length === 3 ? 3 : 2} />;
