@@ -25,12 +25,23 @@ import {
 
 const MOCKUP_ASSETS: Record<string, string> = {
   '10058:23617': '/docs-assets/mockup-home.png',
+  '10372:2897': '/docs-assets/mockup-home.png',
+  '10389:41860': '/docs-assets/cap04-busca-v1.png',
+  '10389:41987': '/docs-assets/cap04-busca-v2.png',
   '10058:23791': '/docs-assets/mockup-catalogo-grade.png',
+  '10372:3071': '/docs-assets/mockup-catalogo-grade.png',
   '10058:23796': '/docs-assets/mockup-catalogo-lista.png',
+  '10372:3076': '/docs-assets/mockup-catalogo-lista.png',
   '10058:23851': '/docs-assets/mockup-modelo-bertimbau.png',
+  '10372:3131': '/docs-assets/mockup-modelo-bertimbau.png',
   '10058:23856': '/docs-assets/mockup-dados-ibama.png',
+  '10372:3136': '/docs-assets/mockup-dados-ibama.png',
   '10058:23995': '/docs-assets/mockup-revisao-resumo.png',
+  '10372:3275': '/docs-assets/mockup-revisao-resumo.png',
   '10058:24000': '/docs-assets/mockup-revisao-aberta.png',
+  '10372:3280': '/docs-assets/mockup-revisao-aberta.png',
+  '10391:42540': '/docs-assets/cap04-inscrever-problema.png',
+  '10391:42663': '/docs-assets/cap04-voluntariado.png',
   '10372:2511': '/docs-assets/cap03-card-solucao-exemplo.png',
   '10391:48055': '/docs-assets/cap03-card-detalhe-solucao.png',
   '10391:48054': '/docs-assets/cap03-card-detalhe-modelo.png',
@@ -433,15 +444,24 @@ export const ChapterSectionBody: React.FC<{
         }
 
         if (node.mockup && MOCKUP_ASSETS[node.mockup]) {
+          const isCenteredScreen =
+            node.mockup === '10391:42540' || node.mockup === '10391:42663';
+          const altText =
+            node.mockup === '10391:42540'
+              ? 'Tela · Inscrever um problema'
+              : node.mockup === '10391:42663'
+              ? 'Tela · Seja voluntário(a) no BBSIA'
+              : name === 'Lista'
+              ? 'Lista · Dados Abertos (IBAMA)'
+              : 'Card - item solução (compacto)';
           return (
-            <div key={idx} className="flex justify-start">
+            <div
+              key={idx}
+              className={`flex ${isCenteredScreen ? 'justify-center' : 'justify-start'}`}
+            >
               <img
                 src={MOCKUP_ASSETS[node.mockup]}
-                alt={
-                  name === 'Lista'
-                    ? 'Lista · Dados Abertos (IBAMA)'
-                    : 'Card - item solução (compacto)'
-                }
+                alt={altText}
                 className="block max-w-full h-auto"
               />
             </div>
@@ -616,33 +636,46 @@ export const ChapterSectionBody: React.FC<{
           );
         }
 
-        // 11. Exemplos das telas (Cap 04 mockups)
+        // 11. Exemplos das telas (Cap 04 mockups em tamanho nativo do Figma, sem card externo)
         if (name === 'Exemplos das telas' && Array.isArray(node.k)) {
           const cards = node.k.filter((c) => isNodeObj(c));
           return (
             <div
               key={idx}
-              className={`grid grid-cols-1 ${cards.length > 1 ? 'md:grid-cols-2' : ''} gap-5`}
+              className={`grid grid-cols-1 ${cards.length > 1 ? 'md:grid-cols-2' : ''} gap-6 items-start`}
             >
               {cards.map((c, cIdx) => {
                 const strs = collectLeafStrings(c);
+                const exTitle = strs[0] ?? (isNodeObj(c) ? c.n : '');
+                const exCaption = strs.slice(1).join(' ');
                 const src = findMockupRef(c);
                 if (!src) {
                   return (
                     <CalloutCard
                       key={cIdx}
-                      title={strs[0] ?? (isNodeObj(c) ? c.n : '')}
-                      body={strs.slice(1).join(' ')}
+                      title={exTitle}
+                      body={exCaption}
                     />
                   );
                 }
                 return (
-                  <ScreenMockupFigure
-                    key={cIdx}
-                    title={strs[0] ?? (isNodeObj(c) ? c.n : '')}
-                    caption={strs.slice(1).join(' ')}
-                    src={src}
-                  />
+                  <figure key={cIdx} className="space-y-2.5">
+                    {exTitle && (
+                      <h4 className="font-rawline font-bold text-[18px] leading-[24px] text-[#1351B4]">
+                        {exTitle}
+                      </h4>
+                    )}
+                    <img
+                      src={src}
+                      alt={exTitle}
+                      className="block max-w-full h-auto"
+                    />
+                    {exCaption && (
+                      <figcaption className="font-rawline text-[13px] leading-[19px] text-[#3D4551]">
+                        {exCaption}
+                      </figcaption>
+                    )}
+                  </figure>
                 );
               })}
             </div>
@@ -695,7 +728,7 @@ export const ChapterSectionBody: React.FC<{
           }
           const items = flatCards.map(parseCardNode).filter((x): x is CardItem => !!x);
           if (items.length > 0) {
-            return <PerspectiveGrid key={idx} items={items} cols={items.length === 3 ? 3 : 2} />;
+            return <PerspectiveGrid key={idx} items={items} cols={items.length === 1 ? 1 : items.length === 3 ? 3 : 2} />;
           }
         }
 
