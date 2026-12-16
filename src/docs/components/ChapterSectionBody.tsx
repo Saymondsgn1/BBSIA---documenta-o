@@ -89,7 +89,7 @@ export const ChapterSectionBody: React.FC<{
       if (
         !kicker &&
         child === child.toUpperCase() &&
-        !/^\d{2}\s*·/.test(child) &&
+        !/^\d+(?:\.\d+)?\s*·/.test(child) &&
         child.length < 60
       ) {
         kicker = child;

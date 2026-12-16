@@ -22,7 +22,7 @@ interface ChapterPageProps {
 
 function getVisibleTitle(sub: { n: string; k?: DocNode[] }): string {
   const strs = collectLeafStrings(sub);
-  return strs.find((s) => /^\d{2}\s*·/.test(s.trim())) ?? sub.n;
+  return strs.find((s) => /^\d+(?:\.\d+)?\s*·/.test(s.trim())) ?? sub.n;
 }
 
 export const Chapter02Page: React.FC<ChapterPageProps> = ({
@@ -31,7 +31,7 @@ export const Chapter02Page: React.FC<ChapterPageProps> = ({
 }) => {
   const root = ch2Raw as { n: string; k: DocNode[] };
   const revision = root.k[0] as string;
-  const aberturaWrap = findChild(root, 'Abertura, legenda e índice');
+  const aberturaWrap = findChild(root, 'Abertura e índice') ?? findChild(root, 'Abertura, legenda e índice');
   const abertura = findChild(aberturaWrap, 'Abertura');
   const abStrings = collectLeafStrings(abertura);
 
@@ -50,7 +50,7 @@ export const Chapter02Page: React.FC<ChapterPageProps> = ({
   const tocLabels = collectLeafStrings(nesteCap).slice(1);
 
   const subsections = root.k.filter(
-    (c): c is { n: string; k?: DocNode[] } => isNodeObj(c) && /^\d{2}\s*·/.test(c.n)
+    (c): c is { n: string; k?: DocNode[] } => isNodeObj(c) && /^\d+(?:\.\d+)?\s*·/.test(c.n)
   );
 
   const tocItems = tocLabels.map((lbl, idx) => ({
@@ -81,9 +81,9 @@ export const Chapter02Page: React.FC<ChapterPageProps> = ({
               footerText={em30Strings[3]}
               onOpenLegend={() => onNavigate('cap-01', 'como-ler-esta-documentacao')}
             />
-          ) : (
+          ) : legendItems.length > 0 ? (
             <EditorialLegendBar items={legendItems} />
-          )
+          ) : undefined
         }
       />
 

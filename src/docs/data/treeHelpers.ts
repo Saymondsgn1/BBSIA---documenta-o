@@ -51,5 +51,5 @@ export function slugify(str: string): string {
 }
 
 export function stripNavNumber(str: string): string {
-  return str.replace(/^\d{2}\s*·\s*/, '');
+  return str.replace(/^\d+(?:\.\d+)?\s*·\s*/, '');
 }

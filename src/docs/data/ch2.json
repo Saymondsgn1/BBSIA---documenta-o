@@ -3,7 +3,7 @@
   "k": [
     "REVISÃO 16.11.2026",
     {
-      "n": "Abertura, legenda e índice",
+      "n": "Abertura e índice",
       "k": [
         {
           "n": "Abertura",
@@ -27,35 +27,9 @@
             },
             {
               "n": "Arara 3 - Soluções de IA",
-              "img": "10058:21034",
+              "img": "10372:2131",
               "w": 364,
               "h": 214
-            }
-          ]
-        },
-        {
-          "n": "Como ler",
-          "k": [
-            {
-              "n": "OBSERVADO",
-              "k": [
-                "OBSERVADO",
-                "Páginas, rótulos e links presentes nas fontes públicas consultadas."
-              ]
-            },
-            {
-              "n": "PROPOSTO",
-              "k": [
-                "PROPOSTO",
-                "Regras de experiência e critérios de aceite para evolução do produto."
-              ]
-            },
-            {
-              "n": "A VALIDAR",
-              "k": [
-                "A VALIDAR",
-                "Comportamentos dinâmicos e hipóteses que exigem teste funcional ou pesquisa."
-              ]
             }
           ]
         },
@@ -74,15 +48,8 @@
             {
               "n": "Índice",
               "k": [
-                "04 · Participação sem ambiguidade",
-                "05 · Vocabulário, busca e estados",
-                "06· Acessibilidade e critérios de aceite"
-              ]
-            },
-            {
-              "n": "Índice",
-              "k": [
-                "07 · Decisões e próximos ajustes"
+                "3.1 · Fluxo de participação",
+                "04 · Acessibilidade e critérios propostos"
               ]
             }
           ]
@@ -269,25 +236,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "n": "Notas de documentação",
-              "k": [
-                {
-                  "n": "Leitura do produto",
-                  "k": [
-                    "Leitura do produto",
-                    "O contexto institucional enfatiza o problema público e o reaproveitamento de iniciativas. Para a navegação, isso implica oferecer entradas por tarefa e tema, além de nomes técnicos. Fonte: Ibict, anúncio do BBSIA [R1]."
-                  ]
-                },
-                {
-                  "n": "Limites desta análise",
-                  "k": [
-                    "Limites desta análise",
-                    "Levantamento documental das páginas e links públicos em 16/11/2026. Não houve teste com participantes, envio de formulários ou validação de leitor de tela. Estados dinâmicos, retorno, mobile e persistência estão sinalizados como critérios a verificar."
-                  ]
-                }
-              ]
             }
           ]
         }
@@ -329,7 +277,7 @@
               "n": "Por tarefa",
               "k": [
                 "Por tarefa",
-                "Recursos apresenta categorias de esforço e alternância Grade / Lista.",
+                "Recursos, Soluções e, Modelos apresentam categorias de esforço e alternância Grade / Lista.",
                 "Separar categoria, apresentação e busca. Cada controle deve comunicar o que altera."
               ]
             },
@@ -360,23 +308,16 @@
                 "Hierarquia e histórico são relações diferentes",
                 "Breadcrumb orienta a posição no acervo. “Voltar aos resultados” recupera o percurso anterior. Proposta: oferecer ambos no detalhe quando forem úteis, sem transformar o breadcrumb em histórico de cliques. "
               ]
-            },
-            {
-              "n": "Exemplo de especificação • proposta",
-              "k": [
-                "Exemplo de especificação • proposta",
-                "Posição: Início › Soluções de IA › Nome da solução.\nRetorno contextual: ← Voltar aos resultados.\nEntrada por link direto: retorno seguro para Soluções de IA, mesmo sem busca anterior."
-              ]
             }
           ]
         }
       ]
     },
     {
-      "n": "04 · Percursos de descoberta",
+      "n": "03 · Fluxos",
       "k": [
         "03 · Fluxos",
-        "Os fluxos combinam entradas e destinos observados com regras propostas de recuperação. As decisões de interface indicadas como proposta devem ser validadas antes do handoff.",
+        "Os fluxos distinguem entradas e destinos observados de propostas de recuperação. As propostas não descrevem comportamento confirmado do produto.",
         {
           "n": "Fluxo F01 • descoberta e recuperação",
           "k": [
@@ -467,14 +408,14 @@
             }
           ]
         },
-        "Fluxo completo na seção 03 · Busca, catálogo e detalhes *"
+        "Ver também o capítulo 03 · Busca, catálogo e detalhes."
       ]
     },
     {
-      "n": "05 · Participação sem ambiguidade",
+      "n": "3.1 · Fluxo de participação",
       "k": [
-        "04 · Participação sem ambiguidade",
-        "A decisão inicial depende do que a pessoa já tem. A documentação precisa preservar a diferença entre publicar uma demanda, propor um caminho e compartilhar uma solução existente.",
+        "3.1 · Fluxo de participação",
+        "O ponto de partida depende do que a pessoa tem: uma demanda pública, uma ideia inicial ou uma solução existente. Cada caso segue um percurso próprio.",
         {
           "n": "Árvore de escolha de contribuição",
           "k": [
@@ -541,7 +482,7 @@
               "n": "Sugestão e voluntariado",
               "k": [
                 "Sugestão e voluntariado",
-                "/sugerir recebe indicações; /voluntarios apresenta os papéis de revisor e embaixador. Proposta: carregar o contexto da chamada de origem e permitir alterá-lo conscientemente, sem obrigar a pessoa a repetir a escolha."
+                "A rota /sugerir recebe indicações. A rota /voluntarios apresenta os papéis de revisor e embaixador. A transferência da escolha entre as duas rotas está documentada como proposta."
               ]
             }
           ]
@@ -561,103 +502,12 @@
       ]
     },
     {
-      "n": "06 · Vocabulário, busca e estados",
+      "n": "04 · Acessibilidade e critérios propostos",
       "k": [
-        "05 · Vocabulário, busca e estados",
-        "Uma arquitetura compreensível depende de nomes consistentes e de respostas claras quando a navegação não segue o caminho ideal.",
+        "04 · Acessibilidade e critérios propostos",
+        "Critérios de aceite propostos para os fluxos documentados. A tabela indica o que verificar e que evidência registrar; não apresenta testes realizados nem certifica conformidade.",
         {
-          "n": "Tabela • 06 · Vocabulário, busca e estados",
-          "k": [
-            {
-              "n": "Cabeçalho",
-              "k": [
-                "Distinção",
-                "Proposta",
-                "Como verificar"
-              ]
-            },
-            {
-              "n": "Solução × recurso × modelo",
-              "k": [
-                "Solução × recurso × modelo",
-                "Explicar o uso esperado com exemplos de tarefa. Modelo também aparece como tipo de ativo no catálogo; evitar a impressão de duplicação sem contexto.",
-                "Tree test com tarefas reais; registrar primeira escolha e desvios."
-              ]
-            },
-            {
-              "n": "Recursos × Dados para IA",
-              "k": [
-                "Recursos × Dados para IA",
-                "Recursos apoia o reaproveitamento; Dados detalha condições de uso de bases. Explicar a relação onde houver sobreposição.",
-                "Pedir que a pessoa encontre uma API e depois avalie uma base para IA."
-              ]
-            },
-            {
-              "n": "Desafios × problemas × ideias",
-              "k": [
-                "Desafios × problemas × ideias",
-                "Desafio: oportunidade publicada. Problema: necessidade registrada. Ideia: caminho proposto. Usar esses termos de modo consistente.",
-                "Testar escolha de destino para consultar, inscrever e responder."
-              ]
-            },
-            {
-              "n": "Busca geral × busca local",
-              "k": [
-                "Busca geral × busca local",
-                "Nomear o conjunto pesquisado. Ao mudar de acervo, informar se a consulta foi mantida ou reiniciada.",
-                "Comparar a mesma tarefa na home e em cada acervo."
-              ]
-            },
-            {
-              "n": "Filtro × ordenação × visualização",
-              "k": [
-                "Filtro × ordenação × visualização",
-                "Filtro altera o conjunto; ordenação altera a sequência; visualização altera o formato. Não assumir ordenação onde não foi observada.",
-                "Combinar termo e categoria; alternar Grade / Lista e retornar."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Notas de documentação",
-          "k": [
-            {
-              "n": "Sem resultados • proposta",
-              "k": [
-                "Sem resultados • proposta",
-                "Mostrar a consulta, explicar que os critérios não encontraram itens e manter edição disponível. Oferecer remover filtros individualmente, limpar filtros ou ampliar termos. Diferenciar “sem resultados” de falha de carregamento."
-              ]
-            },
-            {
-              "n": "Carregamento e falha • proposta",
-              "k": [
-                "Carregamento e falha • proposta",
-                "Informar atualização sem apagar o contexto. Em falha, manter a consulta e oferecer Tentar novamente. Uma rota inexistente precisa oferecer saída para o acervo ou Início; um item removido não deve gerar um ciclo de retorno."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Notas de documentação",
-          "k": [
-            {
-              "n": "Retorno e URL • proposta",
-              "k": [
-                "Retorno e URL • proposta",
-                "Persistir termo, filtros, página e apresentação quando aplicáveis. Alterar filtro deve voltar à primeira página. Voltar do detalhe deve restaurar a seleção e, quando possível, o ponto da lista. O parâmetro retorno observado é indício de contexto, não comprovação de persistência completa."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "n": "07 · Acessibilidade e critérios de aceite",
-      "k": [
-        "06 · Acessibilidade e critérios de aceite",
-        "Checklist de validação para os fluxos documentados. Estes itens são requisitos propostos; esta análise não certifica conformidade nem apresenta resultados de testes de acessibilidade.",
-        {
-          "n": "Tabela • 07 · Acessibilidade e critérios de aceite",
+          "n": "Tabela · Critérios de aceite propostos",
           "k": [
             {
               "n": "Cabeçalho",
@@ -673,22 +523,6 @@
                 "Entrar por uma URL interna",
                 "Título identifica o conteúdo; posição e saída são claras sem passagem pela home.",
                 "URL, título, breadcrumb e destino de retorno."
-              ]
-            },
-            {
-              "n": "Navegar só pelo teclado",
-              "k": [
-                "Navegar só pelo teclado",
-                "Acesso ao conteúdo, menu, busca e filtros; foco visível; ordem coerente; ausência de bloqueio.",
-                "Vídeo curto e sequência de foco."
-              ]
-            },
-            {
-              "n": "Abrir menu ou filtros em mobile",
-              "k": [
-                "Abrir menu ou filtros em mobile",
-                "Controle informa aberto/fechado; fechamento devolve o foco; conteúdo e ações continuam acessíveis.",
-                "Teste em tela estreita, zoom e teclado."
               ]
             },
             {
@@ -729,112 +563,6 @@
                 "Copiar um prompt",
                 "Sucesso/falha é comunicado de forma perceptível; existe alternativa quando a cópia não funciona.",
                 "Feedback visual e anúncio assistivo."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Notas de documentação",
-          "k": [
-            {
-              "n": "Pesquisa recomendada",
-              "k": [
-                "Pesquisa recomendada",
-                "Aplicar tree testing para categorias e rótulos; teste de primeiro clique para entradas; teste moderado para busca, retorno e contribuição. Incluir servidores com diferentes níveis de familiaridade com IA e pessoas que usem tecnologias assistivas. Amostra e recrutamento ainda devem ser definidos."
-              ]
-            },
-            {
-              "n": "Métricas sem números inventados",
-              "k": [
-                "Métricas sem números inventados",
-                "Medir sucesso por tarefa, primeiro clique correto, desvios, necessidade de ajuda e entendimento do destino externo. Registrar contexto e gravidade de cada dificuldade. Metas e resultados só devem entrar na documentação após alinhamento e coleta."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "n": "08 · Decisões e próximos ajustes",
-      "k": [
-        "07 · Decisões e próximos ajustes",
-        "Prioridades sugeridas pela leitura da estrutura, sem atribuir gravidade de usabilidade a problemas que ainda não foram testados.",
-        {
-          "n": "Tabela • 08 · Decisões e próximos ajustes",
-          "k": [
-            {
-              "n": "Cabeçalho",
-              "k": [
-                "Prioridade proposta",
-                "Questão",
-                "Ação / responsável sugerido"
-              ]
-            },
-            {
-              "n": "P1 · Clareza dos destinos",
-              "k": [
-                "P1 · Clareza dos destinos",
-                "Consulta pública e envio compartilham vocabulário próximo.",
-                "UX + conteúdo: diferenciar verbo, rótulo e contexto nas chamadas."
-              ]
-            },
-            {
-              "n": "P1 · Continuidade",
-              "k": [
-                "P1 · Continuidade",
-                "O catálogo expõe retorno; persistência completa ainda não foi testada.",
-                "Verificar busca, filtros, paginação, rolagem e entrada direta."
-              ]
-            },
-            {
-              "n": "P1 · Limites do serviço",
-              "k": [
-                "P1 · Limites do serviço",
-                "Curso, notícia e desafio podem terminar fora do banco.",
-                "UX + conteúdo: manter origem e saída explícitas; auditar nomes acessíveis."
-              ]
-            },
-            {
-              "n": "P2 · Organização dos acervos",
-              "k": [
-                "P2 · Organização dos acervos",
-                "Há proximidade semântica entre recursos, dados e tipos de solução.",
-                "Research + curadoria: validar rótulos e relacionamentos com tarefas reais."
-              ]
-            },
-            {
-              "n": "P2 · Consistência documental",
-              "k": [
-                "P2 · Consistência documental",
-                "Menu vigente inclui Prompts, Capacitação e Notícias.",
-                "Design: manter sitemap, inventário e protótipo alinhados ao que está publicado."
-              ]
-            },
-            {
-              "n": "P2 · Cobertura funcional",
-              "k": [
-                "P2 · Cobertura funcional",
-                "Busca geral, estados de erro e mobile não foram exercitados.",
-                "QA + UX: executar cenários antes de marcar comportamentos como validados."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Notas de documentação",
-          "k": [
-            {
-              "n": "Governança da arquitetura",
-              "k": [
-                "Governança da arquitetura",
-                "Para cada nova área, registrar: necessidade atendida, nome de navegação, rota, posição no mapa, origem das entradas, destino de saída, regras de retorno e responsável pelo conteúdo. Revisar links e rótulos quando houver alteração de estrutura. Responsáveis nominais e periodicidade ficam a definir."
-              ]
-            },
-            {
-              "n": "Escopo deste capítulo",
-              "k": [
-                "Escopo deste capítulo",
-                "Inclui estrutura, caminhos, rótulos, transições e critérios de navegação. Pesquisas completas, personas, especificação visual de todos os componentes e resultados de testes pertencem aos respectivos capítulos e não são apresentados aqui como trabalho já realizado."
               ]
             }
           ]

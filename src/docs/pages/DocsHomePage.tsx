@@ -16,7 +16,7 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
     badges: ['ESSENCIAL', 'OBSERVADO', 'PROPOSTO'],
   },
   'cap-02': {
-    desc: 'Mapa do portal, rotas, camadas de orientação, escolha de participação e acessibilidade.',
+    desc: 'Mapa do portal, camadas de orientação, fluxos de descoberta e participação e critérios de acessibilidade.',
     badges: ['ESSENCIAL', 'OBSERVADO', 'PROPOSTO'],
   },
   'cap-03': {
@@ -46,9 +46,9 @@ const P1_HIGHLIGHTS = [
   },
   {
     chapterId: 'cap-02',
-    sectionId: '07-decisoes-e-proximos-ajustes',
+    sectionId: '04-acessibilidade-e-criterios-propostos',
     tag: 'Arquitetura e navegação',
-    title: 'Clareza dos destinos, persistência do retorno pela URL e limites externos',
+    title: 'Critérios de acessibilidade, retorno contextual e validação dos fluxos',
   },
   {
     chapterId: 'cap-03',
