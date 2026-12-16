@@ -23,7 +23,7 @@
           "k": [
             {
               "n": "Arara 1 - Ideias",
-              "img": "10058:20490",
+              "img": "10372:1597",
               "w": 384,
               "h": 244
             },
@@ -34,7 +34,7 @@
                   "n": "Frame 2147241392",
                   "k": [
                     "Do problema público ao próximo passo",
-                    "O conteúdo reúne a oferta publicada, as tarefas dos públicos, o funcionamento institucional e as decisões que orientam a experiência. As propostas de UX estão identificadas junto de sua finalidade."
+                    "Este capítulo reúne a oferta publicada, as tarefas dos públicos e o funcionamento institucional."
                   ]
                 },
                 {
@@ -62,27 +62,19 @@
                 {
                   "n": "Frame 2147241394",
                   "k": [
-                    "01  O produto e seu contexto",
-                    "02  Públicos e tarefas"
+                    "01 · O produto e seu contexto",
+                    "02 · Públicos e tarefas"
                   ]
                 },
                 {
                   "n": "Frame 2147241395",
                   "k": [
-                    "03  Escopo disponível",
-                    "04  Acervo e limites do serviço"
-                  ]
-                },
-                {
-                  "n": "Frame 2147241396",
-                  "k": [
-                    "05  Ecossistema e governança",
-                    "06  Leitura de UX do site publicado"
+                    "03 · Escopo",
+                    "04 · Acervo, limites e governança"
                   ]
                 }
               ]
-            },
-            "07  Alinhamento e evolução do escopo"
+            }
           ]
         }
       ]
@@ -94,20 +86,103 @@
         "01 · O produto e seu contexto",
         "Um ponto de encontro entre necessidades públicas, iniciativas de IA e pessoas capazes de colaborar.",
         {
-          "n": "Perspectivas",
+          "n": "Sobre o Banco Brasileiro de Soluções de IA",
           "k": [
             {
-              "n": "O que é o BBSIA",
+              "n": "Abertura",
               "k": [
-                "O que é o BBSIA",
-                "Um ecossistema de descoberta e compartilhamento de iniciativas de inteligência artificial voltadas à gestão pública. A consulta ao portal conecta problemas, ativos e oportunidades de participação. "
+                "Sobre o Banco Brasileiro de Soluções de IA",
+                "Um ecossistema aberto de descoberta e compartilhamento de iniciativas de inteligência artificial voltadas à gestão pública. A consulta ao portal conecta problemas reais do setor público, ativos tecnológicos e oportunidades de participação."
               ]
             },
             {
-              "n": "Por que existe",
+              "n": "Propósito",
               "k": [
-                "Por que existe",
-                "A comunicação institucional apresenta o banco como uma base aberta para dar alcance a experiências locais, favorecer cooperação entre instituições e apoiar o reaproveitamento de tecnologias. "
+                "Por que o banco existe?",
+                "A administração pública brasileira já desenvolve e aplica diversas soluções de inteligência artificial, mas muitas iniciativas ficam isoladas em seus órgãos de origem. O portal nasce para dar visibilidade a esses projetos, evitar o retrabalho e acelerar a troca de conhecimento entre gestores, pesquisadores e desenvolvedores em todo o país."
+              ]
+            },
+            {
+              "n": "Oferta do portal",
+              "k": [
+                "O que o portal oferece",
+                {
+                  "n": "Linha 1 · Oferta",
+                  "k": [
+                    {
+                      "n": "Mapeamento de Iniciativas",
+                      "k": [
+                        "Mapeamento de Iniciativas",
+                        "Catálogo organizado de soluções de IA aplicadas no setor público, filtradas por área temática, órgão responsável e estágio de maturidade."
+                      ]
+                    },
+                    {
+                      "n": "Conexão entre Problemas e Respostas",
+                      "k": [
+                        "Conexão entre Problemas e Respostas",
+                        "Detalhamento dos desafios reais enfrentados pela gestão pública e como a tecnologia foi estruturada para resolvê-los na prática."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Linha 2 · Oferta",
+                  "k": [
+                    {
+                      "n": "Ativos e Referências Técnicas",
+                      "k": [
+                        "Ativos e Referências Técnicas",
+                        "Informações sobre metodologias, arquiteturas, bases de dados e lições aprendidas que podem inspirar ou ser adaptadas por outras equipes."
+                      ]
+                    },
+                    {
+                      "n": "Oportunidades de Participação",
+                      "k": [
+                        "Oportunidades de Participação",
+                        "Espaço aberto para submissão de novos projetos, articulação institucional e contato direto entre quem desenvolve e quem precisa implementar."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Escopo e limites",
+              "k": [
+                "O que o banco não é",
+                {
+                  "n": "Limites comerciais e licitatórios",
+                  "k": [
+                    {
+                      "n": "Não é uma vitrine comercial",
+                      "k": [
+                        "Não é uma vitrine comercial",
+                        "A plataforma não realiza vendas de softwares, intermediação financeira ou contratações diretas. O foco é o compartilhamento de conhecimento e transparência pública."
+                      ]
+                    },
+                    {
+                      "n": "Não substitui processos licitatórios",
+                      "k": [
+                        "Não substitui processos licitatórios",
+                        "A presença de uma iniciativa no portal não dispensa as etapas legais de aquisição, contratação ou conformidade exigidas pela legislação brasileira."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "n": "Não é um selo de certificação oficial",
+                  "k": [
+                    "Não é um selo de certificação oficial",
+                    "O cadastro funciona como um registro de referência e descoberta, não representando auditoria técnica, validação jurídica ou chancela governamental sobre as ferramentas listadas."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Participação",
+              "k": [
+                "Faça parte desse ecossistema",
+                "Explore as iniciativas já mapeadas ou contribua registrando uma solução desenvolvida pela sua instituição."
               ]
             }
           ]
@@ -217,10 +292,44 @@
           ]
         },
         {
-          "n": "Premissa de produto",
+          "n": "Fluxo de avaliação",
           "k": [
-            "Premissa de produto",
-            "Descoberta, avaliação e participação precisam funcionar para pessoas com diferentes níveis de familiaridade técnica. A validação dessa premissa requer pesquisa com usuários."
+            "Fluxo de avaliação",
+            {
+              "n": "Ciclo de curadoria",
+              "k": [
+                {
+                  "n": "Envio",
+                  "k": [
+                    "1. Envio",
+                    "Informações e link"
+                  ]
+                },
+                {
+                  "n": "Triagem",
+                  "k": [
+                    "2. Triagem",
+                    "Conferência e complementos"
+                  ]
+                },
+                {
+                  "n": "Avaliação",
+                  "k": [
+                    "3. Avaliação",
+                    "Aplicação dos critérios"
+                  ]
+                },
+                {
+                  "n": "Publicação",
+                  "k": [
+                    "4. Publicação",
+                    "Decisão da coordenação"
+                  ]
+                }
+              ]
+            },
+            "O envio não garante aprovação nem publicação. A página de voluntariado apresenta a revisão a técnicos do governo e pessoas indicadas.",
+            "A listagem e a página “Como funciona” descrevem a avaliação com níveis diferentes de detalhe. A sequência acima representa o fluxo público descrito, sem estabelecer o histórico de avaliação de cada item publicado."
           ]
         }
       ]
@@ -230,7 +339,7 @@
       "k": [
         "PARA QUEM PROJETAMOS",
         "02 · Públicos e tarefas",
-        "Segmentação por necessidade e papel no serviço. Perfis de uso derivados das entradas públicas do portal.",
+        "Os públicos estão organizados pelas tarefas e pelos papéis identificados nas entradas públicas do portal.",
         {
           "n": "Matriz",
           "k": [
@@ -246,13 +355,7 @@
                 {
                   "n": "O que busca realizar",
                   "k": [
-                    "O que busca realizar"
-                  ]
-                },
-                {
-                  "n": "Informação decisiva",
-                  "k": [
-                    "Informação decisiva"
+                    "Tarefa ou forma de participação"
                   ]
                 }
               ]
@@ -263,19 +366,13 @@
                 {
                   "n": "Gestão e equipes de órgãos públicos",
                   "k": [
-                    "Gestão e equipes de órgãos públicos"
+                    "Gestores e equipes de órgãos públicos"
                   ]
                 },
                 {
                   "n": "Investigar um problema e conhecer altern",
                   "k": [
                     "Investigar um problema e conhecer alternativas"
-                  ]
-                },
-                {
-                  "n": "Problema atendido, instituição de origem",
-                  "k": [
-                    "Problema atendido, instituição e estágio de uso"
                   ]
                 }
               ]
@@ -286,19 +383,13 @@
                 {
                   "n": "Desenvolvimento, dados e pesquisa",
                   "k": [
-                    "Desenvolvimento, dados e pesquisa"
+                    "Desenvolvedores de soluções de IA e pesquisadores"
                   ]
                 },
                 {
                   "n": "Avaliar condições de adaptação e integra",
                   "k": [
                     "Avaliar condições de adaptação e integração"
-                  ]
-                },
-                {
-                  "n": "Documentação, fonte, requisitos, licença",
-                  "k": [
-                    "Documentação, fonte, requisitos, licença e limitações"
                   ]
                 }
               ]
@@ -317,12 +408,6 @@
                   "k": [
                     "Compartilhar uma solução existente"
                   ]
-                },
-                {
-                  "n": "Critérios, informações exigidas e etapas",
-                  "k": [
-                    "Critérios, informações exigidas e etapas de avaliação"
-                  ]
                 }
               ]
             },
@@ -339,12 +424,6 @@
                   "n": "Descrever uma necessidade ou proposta in",
                   "k": [
                     "Descrever uma necessidade ou proposta inicial"
-                  ]
-                },
-                {
-                  "n": "Canal adequado, tratamento da contribuiç",
-                  "k": [
-                    "Canal adequado, tratamento da contribuição e retorno"
                   ]
                 }
               ]
@@ -363,12 +442,6 @@
                   "k": [
                     "Avaliar iniciativas ou mobilizar a rede"
                   ]
-                },
-                {
-                  "n": "Papel, elegibilidade e disponibilidade e",
-                  "k": [
-                    "Papel, elegibilidade e disponibilidade esperada"
-                  ]
                 }
               ]
             },
@@ -378,7 +451,7 @@
                 {
                   "n": "Pessoas em aprendizagem",
                   "k": [
-                    "Pessoas em aprendizagem"
+                    "Cidadãos comuns"
                   ]
                 },
                 {
@@ -386,11 +459,22 @@
                   "k": [
                     "Localizar cursos, materiais e instruções práticas"
                   ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 7",
+              "k": [
+                {
+                  "n": "Instituições e/ou pessoas dispostas a co",
+                  "k": [
+                    "Instituições e/ou pessoas dispostas a contribuir para resolver problemas"
+                  ]
                 },
                 {
-                  "n": "Tema, nível, instituição e caminho de ac",
+                  "n": "Acompanhar demandas e desafios públicos ",
                   "k": [
-                    "Tema, nível, instituição e caminho de acesso"
+                    "Acompanhar demandas e desafios públicos para propor, desenvolver ou adaptar soluções colaborativas de IA"
                   ]
                 }
               ]
@@ -398,54 +482,85 @@
           ]
         },
         {
-          "n": "Perspectivas",
+          "n": "Representação e mobilização",
           "k": [
-            {
-              "n": "Revisão de soluções",
-              "k": [
-                "Revisão de soluções",
-                "O voluntariado realiza a revisão. A página pública direciona esse papel a técnicos do governo e pessoas indicadas. "
-              ]
-            },
-            {
-              "n": "Representação e mobilização",
-              "k": [
-                "Representação e mobilização",
-                "Embaixadores podem atuar por instituição, região ou tema, inclusive com apoio a conteúdo e formação. O portal tem pessoas de diferentes repertórios técnicos. "
-              ]
-            }
-          ]
-        },
-        {
-          "n": "O que a pesquisa deve esclarecer",
-          "k": [
-            "O que a pesquisa deve esclarecer",
-            "Prioridade dos públicos, vocabulário, frequência de uso, autonomia para adoção e barreiras de acesso. Esses atributos ainda precisam de evidências para a criação das personas."
+            "Representação e mobilização",
+            "Embaixadores podem atuar por instituição, região ou tema, inclusive com apoio a conteúdo e formação. O portal tem pessoas de diferentes repertórios técnicos. "
           ]
         }
       ]
     },
     {
-      "n": "03 · Escopo disponível",
+      "n": "03 · Escopo",
       "k": [
         "O QUE O PORTAL OFERECE",
-        "03 · Escopo disponível",
-        "Inventário funcional observado no site publicado. O mapa organiza a oferta por intenção do usuário.",
+        "03 · Escopo",
+        "Visão abrangente do que é possível consultar, compartilhar e acompanhar no BBSIA — da descoberta de ativos de IA à colaboração em rede, capacitação e participação em desafios públicos.",
         {
           "n": "Perspectivas",
           "k": [
             {
-              "n": "Encontrar e avaliar",
+              "n": "Linha de escopo 1",
               "k": [
-                "Encontrar e avaliar",
-                "Soluções de IA • Recursos reutilizáveis • Dados para IA • Modelos abertos • Prompts • Projetos do Judiciário"
+                {
+                  "n": "Buscar e explorar ativos de IA",
+                  "k": [
+                    "Buscar e explorar ativos de IA",
+                    "Acessar um catálogo com soluções de IA aplicadas ao setor público (incluindo projetos do Judiciário/CNJ), recursos reutilizáveis, bases de dados, modelos abertos e bibliotecas de prompts."
+                  ]
+                },
+                {
+                  "n": "Filtrar iniciativas por região",
+                  "k": [
+                    "Filtrar iniciativas por região",
+                    "Consultar soluções publicadas e embaixadores ativos divididos por estado brasileiro."
+                  ]
+                }
               ]
             },
             {
-              "n": "Aprender e acompanhar",
+              "n": "Linha de escopo 2",
               "k": [
-                "Aprender e acompanhar",
-                "Capacitação • Notícias • Desafios públicos • Consulta de problemas e ideias • Informações institucionais"
+                {
+                  "n": "Compartilhar soluções e sugerir recursos",
+                  "k": [
+                    "Compartilhar soluções e sugerir recursos",
+                    "Cadastrar soluções de IA já desenvolvidas por órgãos públicos ou indicar bases de dados, modelos e ferramentas para passarem por triagem, avaliação e publicação."
+                  ]
+                },
+                {
+                  "n": "Cadastrar problemas e ideias públicas",
+                  "k": [
+                    "Cadastrar problemas e ideias públicas",
+                    "Descrever um desafio enfrentado na gestão pública (para ser encaminhado a universidades e parceiros) ou registrar uma ideia inicial de solução ainda sem código ou protótipo."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha de escopo 3",
+              "k": [
+                {
+                  "n": "Acompanhar desafios e editais",
+                  "k": [
+                    "Acompanhar desafios e editais",
+                    "Consultar chamadas públicas, editais e hackathons abertos por órgãos federais, estaduais e municipais para startups, universidades e cidadãos."
+                  ]
+                },
+                {
+                  "n": "Atuar como voluntário",
+                  "k": [
+                    "Atuar como voluntário",
+                    "Inscrever-se para ser revisor(a) por pares das soluções submetidas (voltado a técnicos do governo e indicados) ou embaixador(a) para representar a plataforma, curar conteúdos e apoiar instituições."
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Acessar capacitação e notícias",
+              "k": [
+                "Acessar capacitação e notícias",
+                "Encontrar trilhas e materiais de formação sobre IA no setor público, além de acompanhar notícias e atualizações regulatórias e institucionais da área."
               ]
             }
           ]
@@ -613,33 +728,119 @@
                   ]
                 }
               ]
+            },
+            {
+              "n": "Linha 7",
+              "k": [
+                {
+                  "n": "Judiciário",
+                  "k": [
+                    "Judiciário"
+                  ]
+                },
+                {
+                  "n": "Explorar projetos e iniciativas de IA ap",
+                  "k": [
+                    "Explorar projetos e iniciativas de IA aplicados ao Poder Judiciário (CNJ)"
+                  ]
+                },
+                {
+                  "n": "/judiciario",
+                  "k": [
+                    "/judiciario"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 8",
+              "k": [
+                {
+                  "n": "Desafios e editais",
+                  "k": [
+                    "Desafios e editais"
+                  ]
+                },
+                {
+                  "n": "Acompanhar chamadas públicas, editais e ",
+                  "k": [
+                    "Acompanhar chamadas públicas, editais e hackathons abertos por órgãos públicos"
+                  ]
+                },
+                {
+                  "n": "/desafios",
+                  "k": [
+                    "/desafios"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 9",
+              "k": [
+                {
+                  "n": "Capacitação e notícias",
+                  "k": [
+                    "Capacitação e notícias"
+                  ]
+                },
+                {
+                  "n": "Acessar trilhas, cursos e materiais form",
+                  "k": [
+                    "Acessar trilhas, cursos e materiais formativos, além de notícias e atualizações regulatórias"
+                  ]
+                },
+                {
+                  "n": "/capacitacao · /noticias",
+                  "k": [
+                    "/capacitacao · /noticias"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha 10",
+              "k": [
+                {
+                  "n": "Mapa regional e embaixadores",
+                  "k": [
+                    "Mapa regional e embaixadores"
+                  ]
+                },
+                {
+                  "n": "Filtrar soluções publicadas e consultar ",
+                  "k": [
+                    "Filtrar soluções publicadas e consultar embaixadores ativos por estado brasileiro"
+                  ]
+                },
+                {
+                  "n": "/catalogo · /voluntarios",
+                  "k": [
+                    "/catalogo · /voluntarios"
+                  ]
+                }
+              ]
             }
-          ]
-        },
-        {
-          "n": "Camadas complementares",
-          "k": [
-            "Camadas complementares",
-            "Busca transversal e consulta de números apoiam a exploração. A Home também apresenta um mapa por estado e um acesso ao assistente Oby. A presença desses controles foi observada; os fluxos completos de conversa e envio precisam de teste dedicado."
           ]
         }
       ]
     },
     {
-      "n": "04 · Acervo e limites do serviço",
+      "n": "04 · Acervo, limites e governança",
       "k": [
         "DIMENSÃO E RESPONSABILIDADE",
         {
           "n": "Frame 1",
           "k": [
-            "04 · Acervo e limites do serviço"
+            "04 · Acervo, limites e governança",
+            "Leitura do acervo: os dados de participação são apresentados separadamente e não entram no total de itens disponíveis."
           ]
         },
         {
           "n": "O que a pesquisa deve esclarecer",
           "k": [
-            "Atenção!",
-            "A consultado dessas informações foi realizada no dia 16/11/2026. Os números e informações precisam ser atualizados junto da fonte quando o acervo mudar."
+            "Data de referência",
+            "Consulta ao portal em 14/12/2026. Os totais desta seção retratam o acervo naquela data."
           ]
         },
         {
@@ -648,21 +849,21 @@
             {
               "n": "itens mapeados",
               "k": [
-                "766",
+                "1.165",
                 "itens mapeados"
               ]
             },
             {
               "n": "disponíveis",
               "k": [
-                "511",
+                "838",
                 "disponíveis"
               ]
             },
             {
               "n": "em curadoria",
               "k": [
-                "255",
+                "327",
                 "em curadoria"
               ]
             }
@@ -700,42 +901,19 @@
                 {
                   "n": "Soluções de IA",
                   "k": [
-                    "Soluções de IA"
+                    "Soluções de IA e recursos reutilizáveis"
                   ]
                 },
                 {
                   "n": "48",
                   "k": [
-                    "48"
+                    "284"
                   ]
                 },
                 {
                   "n": "Itens publicados no catálogo",
                   "k": [
                     "Itens publicados no catálogo"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 2",
-              "k": [
-                {
-                  "n": "Recursos reutilizáveis",
-                  "k": [
-                    "Recursos reutilizáveis"
-                  ]
-                },
-                {
-                  "n": "54",
-                  "k": [
-                    "54"
-                  ]
-                },
-                {
-                  "n": "Acervo para reaproveitamento",
-                  "k": [
-                    "Acervo para reaproveitamento"
                   ]
                 }
               ]
@@ -798,7 +976,7 @@
                 {
                   "n": "84",
                   "k": [
-                    "84"
+                    "225"
                   ]
                 },
                 {
@@ -821,7 +999,7 @@
                 {
                   "n": "198",
                   "k": [
-                    "198"
+                    "202"
                   ]
                 },
                 {
@@ -832,13 +1010,6 @@
                 }
               ]
             }
-          ]
-        },
-        {
-          "n": "Como interpretar",
-          "k": [
-            "Como interpretar",
-            "Os 511 itens disponíveis correspondem à soma das seis categorias acima. A Home apresenta 177 desafios, 3 problemas e 0 ideias em uma área própria de participação. Essas quantidades ficam fora do total de acervo informado."
           ]
         },
         {
@@ -859,15 +1030,7 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "n": "05 · Ecossistema e governança",
-      "k": [
-        "QUEM PARTICIPA",
-        "05 · Ecossistema e governança",
-        "A estrutura de colaboração precisa indicar quem contribui, quem avalia e quem decide.",
+        },
         {
           "n": "Perspectivas",
           "k": [
@@ -875,14 +1038,14 @@
               "n": "Parceria institucional",
               "k": [
                 "Parceria institucional",
-                "Identifica-se a parceria entre Ibict, CIIA e LIIA, vinculado à Enap, no desenvolvimento da iniciativa. [F2]"
+                "Ibict, CIIA e LIIA, vinculado à Enap, são apresentados como parceiros no desenvolvimento da iniciativa."
               ]
             },
             {
               "n": "Rede participante",
               "k": [
                 "Rede participante",
-                "A Home apresenta instituições de governo, controle, justiça e academia. A exibição de uma instituição identifica participação, enquanto suas atribuições específicas dependem de confirmação. "
+                "A Home apresenta instituições de governo, controle, justiça e academia como participantes da rede. Essa presença não atribui a elas as responsabilidades das instituições parceiras."
               ]
             }
           ]
@@ -1028,483 +1191,6 @@
                 }
               ]
             }
-          ]
-        },
-        {
-          "n": "Ciclo de curadoria",
-          "k": [
-            {
-              "n": "Envio",
-              "k": [
-                "1. Envio",
-                "Informações e link"
-              ]
-            },
-            {
-              "n": "Triagem",
-              "k": [
-                "2. Triagem",
-                "Conferência e complementos"
-              ]
-            },
-            {
-              "n": "Avaliação",
-              "k": [
-                "3. Avaliação",
-                "Aplicação dos critérios"
-              ]
-            },
-            {
-              "n": "Publicação",
-              "k": [
-                "4. Publicação",
-                "Decisão da coordenação"
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Dependências operacionais",
-          "k": [
-            "Dependências operacionais",
-            "Confirmar responsáveis pelo produto, atualização dos acervos, revisão editorial, atendimento e manutenção. Registrar responsáveis nominais, substitutos e prazos de resposta no alinhamento da equipe."
-          ]
-        }
-      ]
-    },
-    {
-      "n": "06 · Leitura de UX do site publicado",
-      "k": [
-        "EVIDÊNCIAS E IMPLICAÇÕES",
-        "06 · Leitura de UX do site publicado",
-        "Observações da interface e hipóteses que orientam o próximo ciclo de trabalho.",
-        {
-          "n": "Matriz",
-          "k": [
-            {
-              "n": "Cabeçalho",
-              "k": [
-                {
-                  "n": "Observação",
-                  "k": [
-                    "Observação"
-                  ]
-                },
-                {
-                  "n": "Implicação para o produto",
-                  "k": [
-                    "Implicação para o produto"
-                  ]
-                },
-                {
-                  "n": "Verificação recomendada",
-                  "k": [
-                    "Verificação recomendada"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 1",
-              "k": [
-                {
-                  "n": "Busca e atalhos por acervo aparecem na a",
-                  "k": [
-                    "Busca e atalhos por acervo aparecem na abertura"
-                  ]
-                },
-                {
-                  "n": "Existem entradas por necessidade e por t",
-                  "k": [
-                    "Existem entradas por necessidade e por tipo de ativo"
-                  ]
-                },
-                {
-                  "n": "Pedir descoberta com palavras do partici",
-                  "k": [
-                    "Pedir descoberta com palavras do participante"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 2",
-              "k": [
-                {
-                  "n": "Soluções, recursos, dados, modelos e pro",
-                  "k": [
-                    "Soluções, recursos, dados, modelos e prompts coexistem"
-                  ]
-                },
-                {
-                  "n": "As diferenças entre categorias precisam ",
-                  "k": [
-                    "As diferenças entre categorias precisam ser compreensíveis"
-                  ]
-                },
-                {
-                  "n": "Testar classificação de exemplos e prime",
-                  "k": [
-                    "Testar classificação de exemplos e primeiro clique"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 3",
-              "k": [
-                {
-                  "n": "Solução, problema, ideia e sugestão têm ",
-                  "k": [
-                    "Solução, problema, ideia e sugestão têm entradas próprias"
-                  ]
-                },
-                {
-                  "n": "A pessoa precisa escolher corretamente c",
-                  "k": [
-                    "A pessoa precisa escolher corretamente como contribuir"
-                  ]
-                },
-                {
-                  "n": "Testar cenários de contribuição com dife",
-                  "k": [
-                    "Testar cenários de contribuição com diferentes níveis de prontidão"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 4",
-              "k": [
-                {
-                  "n": "A Home reúne acervo, curadoria, particip",
-                  "k": [
-                    "A Home reúne acervo, curadoria, participação, princípios e mapa"
-                  ]
-                },
-                {
-                  "n": "A página atende várias intenções de leit",
-                  "k": [
-                    "A página atende várias intenções de leitura"
-                  ]
-                },
-                {
-                  "n": "Medir tempo para encontrar a ação princi",
-                  "k": [
-                    "Medir tempo para encontrar a ação principal"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 5",
-              "k": [
-                {
-                  "n": "Números e situação de avaliação aparecem",
-                  "k": [
-                    "Números e situação de avaliação aparecem no conteúdo"
-                  ]
-                },
-                {
-                  "n": "Estado e atualização influenciam a inter",
-                  "k": [
-                    "Estado e atualização influenciam a interpretação de confiança"
-                  ]
-                },
-                {
-                  "n": "Verificar entendimento de disponível, cu",
-                  "k": [
-                    "Verificar entendimento de disponível, curadoria e avaliação"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 6",
-              "k": [
-                {
-                  "n": "Papéis de voluntariado têm critérios dis",
-                  "k": [
-                    "Papéis de voluntariado têm critérios distintos"
-                  ]
-                },
-                {
-                  "n": "A elegibilidade precisa aparecer antes d",
-                  "k": [
-                    "A elegibilidade precisa aparecer antes do esforço de inscrição"
-                  ]
-                },
-                {
-                  "n": "Testar compreensão das condições de cada",
-                  "k": [
-                    "Testar compreensão das condições de cada papel"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 7",
-              "k": [
-                {
-                  "n": "Catálogo mostra itens publicados com ava",
-                  "k": [
-                    "Catálogo mostra itens publicados com avaliação em andamento"
-                  ]
-                },
-                {
-                  "n": "Disponibilidade e conclusão da avaliação",
-                  "k": [
-                    "Disponibilidade e conclusão da avaliação são estados diferentes"
-                  ]
-                },
-                {
-                  "n": "Confirmar regra operacional e refletir o",
-                  "k": [
-                    "Confirmar regra operacional e refletir os dois estados no vocabulário"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Perspectivas",
-          "k": [
-            {
-              "n": "Prioridade proposta • compreensão",
-              "k": [
-                "Prioridade proposta • compreensão",
-                "Validar a distinção entre os acervos e entre os canais de contribuição. A escolha inicial direciona todo o percurso."
-              ]
-            },
-            {
-              "n": "Prioridade proposta • confiança",
-              "k": [
-                "Prioridade proposta • confiança",
-                "Conferir se a pessoa identifica origem, situação e responsabilidade antes de decidir consultar ou reutilizar uma iniciativa."
-              ]
-            }
-          ]
-        },
-        "As implicações e prioridades são hipóteses de UX. O estudo não mede desempenho real nem substitui testes com participantes. A listagem e a página Como funciona descrevem a avaliação com níveis de detalhe diferentes; confirmar o fluxo aplicável a itens já publicados."
-      ]
-    },
-    {
-      "n": "07 · Alinhamento e evolução do escopo",
-      "k": [
-        "DECISÕES PARA A EQUIPE",
-        "07 · Alinhamento e evolução do escopo",
-        "Um registro objetivo do que precisa ser decidido para orientar entregas e avaliar resultados.",
-        {
-          "n": "Matriz",
-          "k": [
-            {
-              "n": "Cabeçalho",
-              "k": [
-                {
-                  "n": "Decisão",
-                  "k": [
-                    "Decisão"
-                  ]
-                },
-                {
-                  "n": "Impacto no trabalho",
-                  "k": [
-                    "Impacto no trabalho"
-                  ]
-                },
-                {
-                  "n": "Responsável sugerido",
-                  "k": [
-                    "Responsável sugerido"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 1",
-              "k": [
-                {
-                  "n": "Públicos prioritários e tarefas principa",
-                  "k": [
-                    "Públicos prioritários e tarefas principais"
-                  ]
-                },
-                {
-                  "n": "Define ordem de pesquisa e refinamento",
-                  "k": [
-                    "Define ordem de pesquisa e refinamento"
-                  ]
-                },
-                {
-                  "n": "Produto + UX",
-                  "k": [
-                    "Produto + UX"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 2",
-              "k": [
-                {
-                  "n": "Definições oficiais dos acervos e situaç",
-                  "k": [
-                    "Definições oficiais dos acervos e situações"
-                  ]
-                },
-                {
-                  "n": "Orienta rótulos, filtros e conteúdo de a",
-                  "k": [
-                    "Orienta rótulos, filtros e conteúdo de ajuda"
-                  ]
-                },
-                {
-                  "n": "Curadoria + conteúdo",
-                  "k": [
-                    "Curadoria + conteúdo"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 3",
-              "k": [
-                {
-                  "n": "Retorno para cada tipo de contribuição",
-                  "k": [
-                    "Retorno para cada tipo de contribuição"
-                  ]
-                },
-                {
-                  "n": "Define confirmação e acompanhamento",
-                  "k": [
-                    "Define confirmação e acompanhamento"
-                  ]
-                },
-                {
-                  "n": "Coordenação",
-                  "k": [
-                    "Coordenação"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 4",
-              "k": [
-                {
-                  "n": "Fonte e frequência de atualização dos in",
-                  "k": [
-                    "Fonte e frequência de atualização dos indicadores"
-                  ]
-                },
-                {
-                  "n": "Mantém coerência dos números publicados",
-                  "k": [
-                    "Mantém coerência dos números publicados"
-                  ]
-                },
-                {
-                  "n": "Dados + curadoria",
-                  "k": [
-                    "Dados + curadoria"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 5",
-              "k": [
-                {
-                  "n": "Critérios de entrega por dispositivo e t",
-                  "k": [
-                    "Critérios de entrega por dispositivo e tema"
-                  ]
-                },
-                {
-                  "n": "Define cobertura de qualidade",
-                  "k": [
-                    "Define cobertura de qualidade"
-                  ]
-                },
-                {
-                  "n": "UX + engenharia",
-                  "k": [
-                    "UX + engenharia"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha 6",
-              "k": [
-                {
-                  "n": "Metas e calendário de evolução",
-                  "k": [
-                    "Metas e calendário de evolução"
-                  ]
-                },
-                {
-                  "n": "Permite acompanhar resultados e dependên",
-                  "k": [
-                    "Permite acompanhar resultados e dependências"
-                  ]
-                },
-                {
-                  "n": "Coordenação + produto",
-                  "k": [
-                    "Coordenação + produto"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Marcos propostos para esta revisão",
-          "k": [
-            "Marcos propostos para esta revisão",
-            "Consolidar o escopo publicado → validar públicos e definições → priorizar cenários de pesquisa → revisar os fluxos → registrar o aceite. Datas precisam ser organizadas  pela equipe."
-          ]
-        },
-        {
-          "n": "Perspectivas",
-          "k": [
-            {
-              "n": "Indicadores de experiência propostos",
-              "k": [
-                "Indicadores de experiência propostos",
-                "Êxito de descoberta, compreensão do tipo de ativo, confiança na origem e conclusão de contribuição. Fixar metas após estabelecer uma linha de base."
-              ]
-            },
-            {
-              "n": "Evidência para decisões futuras",
-              "k": [
-                "Evidência para decisões futuras",
-                "Vincular cada alteração a uma necessidade, fonte ou achado. Manter data, responsável, tela afetada e condição de revisão no registro de decisão."
-              ]
-            }
-          ]
-        },
-        "Proposta de governança da documentação e do ciclo de UX."
-      ]
-    },
-    {
-      "n": "O que a pesquisa deve esclarecer",
-      "k": [
-        "Atenção!",
-        "A consultado dessas informações foi realizada no dia 16/11/2026. Os números e informações precisam ser atualizados junto da fonte quando o acervo mudar."
-      ]
-    },
-    {
-      "n": "08 · Fontes e direção visual",
-      "k": [
-        {
-          "n": "Manutenção deste capítulo",
-          "k": [
-            "Manutenção deste capítulo",
-            "Atualizar o retrato do acervo e as referências sempre que mudar o escopo público. Confirmar com a equipe os papéis, prazos e prioridades ainda em aberto."
           ]
         }
       ]

@@ -54,7 +54,7 @@ export const Chapter01Page: React.FC<ChapterPageProps> = ({
 
   const subsections = root.k.filter(
     (c): c is { n: string; k?: DocNode[] } =>
-      isNodeObj(c) && (/^\d{2}\s*·/.test(c.n) || c.n === 'O que a pesquisa deve esclarecer')
+      isNodeObj(c) && /^\d{2}\s*·/.test(c.n)
   );
 
   const nesteCap = findChild(frameTop, 'Neste capítulo');

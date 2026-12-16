@@ -12,7 +12,7 @@ interface DocsHomePageProps {
 
 const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> = {
   'cap-01': {
-    desc: 'Contexto, públicos, proposta de valor, inventário do acervo e decisões de escopo do BBSIA.',
+    desc: 'Contexto, públicos, escopo completo de uso, acervo atualizado (14/12/2026), limites e governança do BBSIA.',
     badges: ['ESSENCIAL', 'OBSERVADO', 'PROPOSTO'],
   },
   'cap-02': {
@@ -40,9 +40,9 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
 const P1_HIGHLIGHTS = [
   {
     chapterId: 'cap-01',
-    sectionId: '07-alinhamento-e-evolucao-do-escopo',
+    sectionId: '04-acervo-limites-e-governanca',
     tag: 'Produto, públicos e escopo',
-    title: 'Públicos prioritários, definições dos acervos e retorno de contribuições',
+    title: 'Acervo atualizado (14/12/2026), limites de responsabilidade e governança',
   },
   {
     chapterId: 'cap-02',

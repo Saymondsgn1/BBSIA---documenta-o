@@ -105,10 +105,11 @@ export const ChapterSectionBody: React.FC<{
       lead = child;
       continue;
     }
-    // Special case: Cap 01.04 wraps title in Frame 1
+    // Special case: Cap 01.04 wraps title and lead in Frame 1
     if (!passedTitle && isNodeObj(child) && child.n === 'Frame 1') {
       const strs = collectLeafStrings(child);
       if (strs[0]) title = strs[0];
+      if (strs[1]) lead = strs[1];
       passedTitle = true;
       continue;
     }
@@ -307,6 +308,101 @@ export const ChapterSectionBody: React.FC<{
             return { value: s[0] ?? '', label: s.slice(1).join(' ') };
           });
           return <KpiRow key={idx} items={kpis} />;
+        }
+
+        // 2b. Sobre o Banco Brasileiro de Soluções de IA (Cap 01.01)
+        if (name === 'Sobre o Banco Brasileiro de Soluções de IA' && Array.isArray(node.k)) {
+          const aberturaNode = node.k.find((c) => isNodeObj(c) && c.n === 'Abertura');
+          const propositoNode = node.k.find((c) => isNodeObj(c) && c.n === 'Propósito');
+          const ofertaNode = node.k.find((c) => isNodeObj(c) && c.n === 'Oferta do portal');
+          const limitesNode = node.k.find((c) => isNodeObj(c) && c.n === 'Escopo e limites');
+          const partNode = node.k.find((c) => isNodeObj(c) && c.n === 'Participação');
+
+          const abStrs = collectLeafStrings(aberturaNode);
+          const propStrs = collectLeafStrings(propositoNode);
+          const ofertaStrs = (isNodeObj(ofertaNode) ? ofertaNode.k ?? [] : []).filter((x): x is string => typeof x === 'string');
+          const ofertaCards: CardItem[] = (isNodeObj(ofertaNode) ? ofertaNode.k ?? [] : [])
+            .filter((x) => isNodeObj(x))
+            .flatMap((row) => (isNodeObj(row) ? row.k ?? [] : []))
+            .map(parseCardNode)
+            .filter((x): x is CardItem => !!x);
+
+          const limTitle = isNodeObj(limitesNode) && typeof limitesNode.k?.[0] === 'string' ? limitesNode.k[0] : 'O que o banco não é';
+          const limSubWrap = isNodeObj(limitesNode) ? limitesNode.k?.find((c) => isNodeObj(c) && c.n === 'Limites comerciais e licitatórios') : undefined;
+          const limExtra = isNodeObj(limitesNode) ? limitesNode.k?.find((c) => isNodeObj(c) && c.n === 'Não é um selo de certificação oficial') : undefined;
+          const limCards: CardItem[] = [
+            ...(isNodeObj(limSubWrap) ? limSubWrap.k ?? [] : []).map(parseCardNode),
+            limExtra ? parseCardNode(limExtra) : null,
+          ].filter((x): x is CardItem => !!x);
+
+          const partStrs = collectLeafStrings(partNode);
+
+          return (
+            <div key={idx} className="space-y-6">
+              {abStrs.length > 0 && (
+                <CalloutCard
+                  title={abStrs[0]}
+                  body={abStrs.slice(1).join('\n\n')}
+                  tone="info"
+                />
+              )}
+              {propStrs.length > 0 && (
+                <CalloutCard
+                  title={propStrs[0]}
+                  body={propStrs.slice(1).join('\n\n')}
+                />
+              )}
+              {ofertaCards.length > 0 && (
+                <div className="space-y-3">
+                  {ofertaStrs[0] && (
+                    <h3 className="font-rawline font-bold text-[18px] leading-[26px] text-[#071D41]">
+                      {ofertaStrs[0]}
+                    </h3>
+                  )}
+                  <PerspectiveGrid items={ofertaCards} cols={2} />
+                </div>
+              )}
+              {limCards.length > 0 && (
+                <div className="space-y-3">
+                  <h3 className="font-rawline font-bold text-[18px] leading-[26px] text-[#071D41]">
+                    {limTitle}
+                  </h3>
+                  <PerspectiveGrid items={limCards} cols={3} />
+                </div>
+              )}
+              {partStrs.length > 0 && (
+                <CalloutCard
+                  title={partStrs[0]}
+                  body={partStrs.slice(1).join('\n\n')}
+                  tone="info"
+                />
+              )}
+            </div>
+          );
+        }
+
+        // 2c. Fluxo de avaliação (Cap 01.01)
+        if (name === 'Fluxo de avaliação' && Array.isArray(node.k)) {
+          const heading = typeof node.k[0] === 'string' ? node.k[0] : name;
+          const ciclo = node.k.find((c) => isNodeObj(c) && c.n === 'Ciclo de curadoria');
+          const steps = (isNodeObj(ciclo) ? ciclo.k ?? [] : []).map((k) => {
+            const s = collectLeafStrings(k);
+            return { title: s[0] ?? '', desc: s.slice(1).join(' ') };
+          });
+          const trailingNotes = node.k.slice(1).filter((c): c is string => typeof c === 'string');
+          return (
+            <div key={idx} className="space-y-3">
+              {steps.length > 0 && <StepFlow title={heading} steps={steps} />}
+              {trailingNotes.map((noteText, nIdx) => (
+                <p
+                  key={nIdx}
+                  className="font-rawline text-[14px] sm:text-[15px] leading-[22px] text-[#565C65] bg-[#F8F8F8] border border-[#DFE1E2] rounded-[10px] px-4 py-3"
+                >
+                  {noteText}
+                </p>
+              ))}
+            </div>
+          );
         }
 
         // 3. Ciclo de curadoria
@@ -526,7 +622,10 @@ export const ChapterSectionBody: React.FC<{
           ) &&
           Array.isArray(node.k)
         ) {
-          const items = node.k.map(parseCardNode).filter((x): x is CardItem => !!x);
+          const flatCards = node.k.flatMap((c) =>
+            isNodeObj(c) && /^Linha de escopo/i.test(c.n) && Array.isArray(c.k) ? c.k : [c]
+          );
+          const items = flatCards.map(parseCardNode).filter((x): x is CardItem => !!x);
           if (items.length > 0) {
             return <PerspectiveGrid key={idx} items={items} cols={items.length === 3 ? 3 : 2} />;
           }

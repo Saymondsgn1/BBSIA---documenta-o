@@ -43,45 +43,15 @@ export const DOC_CHAPTERS: NavChapter[] = [
         "selos": []
       },
       {
-        "id": "03-escopo-disponivel",
-        "rawName": "03 · Escopo disponível",
-        "title": "03 · Escopo disponível",
+        "id": "03-escopo",
+        "rawName": "03 · Escopo",
+        "title": "03 · Escopo",
         "selos": []
       },
       {
-        "id": "04-acervo-e-limites-do-servico",
-        "rawName": "04 · Acervo e limites do serviço",
-        "title": "04 · Acervo e limites do serviço",
-        "selos": []
-      },
-      {
-        "id": "05-ecossistema-e-governanca",
-        "rawName": "05 · Ecossistema e governança",
-        "title": "05 · Ecossistema e governança",
-        "selos": []
-      },
-      {
-        "id": "06-leitura-de-ux-do-site-publicado",
-        "rawName": "06 · Leitura de UX do site publicado",
-        "title": "06 · Leitura de UX do site publicado",
-        "selos": []
-      },
-      {
-        "id": "07-alinhamento-e-evolucao-do-escopo",
-        "rawName": "07 · Alinhamento e evolução do escopo",
-        "title": "07 · Alinhamento e evolução do escopo",
-        "selos": []
-      },
-      {
-        "id": "o-que-a-pesquisa-deve-esclarecer",
-        "rawName": "O que a pesquisa deve esclarecer",
-        "title": "O que a pesquisa deve esclarecer",
-        "selos": []
-      },
-      {
-        "id": "08-fontes-e-direcao-visual",
-        "rawName": "08 · Fontes e direção visual",
-        "title": "08 · Fontes e direção visual",
+        "id": "04-acervo-limites-e-governanca",
+        "rawName": "04 · Acervo, limites e governança",
+        "title": "04 · Acervo, limites e governança",
         "selos": []
       }
     ]
@@ -411,7 +381,7 @@ export const DOC_SEARCH_INDEX: SearchEntry[] = [
     "sectionId": "topo",
     "sectionTitle": "01 · Produto, públicos e escopo — Visão inicial",
     "selos": [],
-    "text": "Do problema público ao próximo passo · O conteúdo reúne a oferta publicada, as tarefas dos públicos, o funcionamento institucional e as decisões que orientam a experiência. As propostas de UX estão identificadas junto de sua finalidade. · Site do bbsia · Conteúdo · 01  O produto e seu contexto · 02  Públicos e tarefas · 03  Escopo disponível · 04  Acervo e limites do serviço · 05  Ecossistema e governança · 06  Leitura de UX do site publicado · 07  Alinhamento e evolução do escopo"
+    "text": "Produto, públicos e escopo · Contexto, públicos, proposta de valor e limites do Banco Brasileiro de Soluções de IA para a Gestão Pública. · Pesquisa documental e leitura do site • 16 de novembro de 2026 · Do problema público ao próximo passo · Este capítulo reúne a oferta publicada, as tarefas dos públicos e o funcionamento institucional. · Site do bbsia · Conteúdo · 01 · O produto e seu contexto · 02 · Públicos e tarefas · 03 · Escopo · 04 · Acervo, limites e governança"
   },
   {
     "chapterId": "cap-01",
@@ -419,7 +389,7 @@ export const DOC_SEARCH_INDEX: SearchEntry[] = [
     "sectionId": "01-o-produto-e-seu-contexto",
     "sectionTitle": "01 · O produto e seu contexto",
     "selos": [],
-    "text": "VISÃO GERAL · 01 · O produto e seu contexto · Um ponto de encontro entre necessidades públicas, iniciativas de IA e pessoas capazes de colaborar. · O que é o BBSIA · Um ecossistema de descoberta e compartilhamento de iniciativas de inteligência artificial voltadas à gestão pública. A consulta ao portal conecta problemas, ativos e oportunidades de participação.  · Por que existe · A comunicação institucional apresenta o banco como uma base aberta para dar alcance a experiências locais, favorecer cooperação entre instituições e apoiar o reaproveitamento de tecnologias.  · Desafio de design · Como ajudar uma pessoa a partir de uma necessidade concreta, reconhecer o tipo de conteúdo adequado e reunir informação suficiente para decidir seu próximo passo? Esta formulação é uma síntese de UX da proposta pública do banco. · Perspectiva · Resultado desejado · Sinal de sucesso proposto · Usuário · Encontrar uma iniciativa e entender seu contexto · Concluir uma tarefa de descoberta e justificar a escolha · Instituição · Dar visibilidade às iniciativas e facilitar conexões · Consultas qualificadas à fonte e contatos de interesse · Ecossistema · Favorecer contribuições e reaproveitamento · Envios completos e relatos verificáveis de reuso · Premissa de produto · Descoberta, avaliação e participação precisam funcionar para pessoas com diferentes níveis de familiaridade técnica. A validação dessa premissa requer pesquisa com usuários."
+    "text": "VISÃO GERAL · 01 · O produto e seu contexto · Um ponto de encontro entre necessidades públicas, iniciativas de IA e pessoas capazes de colaborar. · Sobre o Banco Brasileiro de Soluções de IA · Um ecossistema aberto de descoberta e compartilhamento de iniciativas de inteligência artificial voltadas à gestão pública. A consulta ao portal conecta problemas reais do setor público, ativos tecnológicos e oportunidades de participação. · Por que o banco existe? · A administração pública brasileira já desenvolve e aplica diversas soluções de inteligência artificial, mas muitas iniciativas ficam isoladas em seus órgãos de origem. O portal nasce para dar visibilidade a esses projetos, evitar o retrabalho e acelerar a troca de conhecimento entre gestores, pesquisadores e desenvolvedores em todo o país. · O que o portal oferece · Mapeamento de Iniciativas · Catálogo organizado de soluções de IA aplicadas no setor público, filtradas por área temática, órgão responsável e estágio de maturidade. · Conexão entre Problemas e Respostas · Detalhamento dos desafios reais enfrentados pela gestão pública e como a tecnologia foi estruturada para resolvê-los na prática. · Ativos e Referências Técnicas · Informações sobre metodologias, arquiteturas, bases de dados e lições aprendidas que podem inspirar ou ser adaptadas por outras equipes. · Oportunidades de Participação · Espaço aberto para submissão de novos projetos, articulação institucional e contato direto entre quem desenvolve e quem precisa implementar. · O que o banco não é · Não é uma vitrine comercial · A plataforma não realiza vendas de softwares, intermediação financeira ou contratações diretas. O foco é o compartilhamento de conhecimento e transparência pública. · Não substitui processos licitatórios · A presença de uma iniciativa no portal não dispensa as etapas legais de aquisição, contratação ou conformidade exigidas pela legislação brasileira. · Não é um selo de certificação oficial · O cadastro funciona como um registro de referência e descoberta, não representando auditoria técnica, validação jurídica ou chancela governamental sobre as ferramentas listadas. · Faça parte desse ecossistema · Explore as iniciativas já mapeadas ou contribua registrando uma solução desenvolvida pela sua instituição. · Desafio de design · Como ajudar uma pessoa a partir de uma necessidade concreta, reconhecer o tipo de conteúdo adequado e reunir informação suficiente para decidir seu próximo passo? Esta formulação é uma síntese de UX da proposta pública do banco. · Perspectiva · Resultado desejado · Sinal de sucesso proposto · Usuário · Encontrar uma iniciativa e entender seu contexto · Concluir uma tarefa de descoberta e justificar a escolha · Instituição · Dar visibilidade às iniciativas e facilitar conexões · Consultas qualificadas à fonte e contatos de interesse · Ecossistema · Favorecer contribuições e reaproveitamento · Envios completos e relatos verificáveis de reuso · Fluxo de avaliação · 1. Envio · Informações e link · 2. Triagem · Conferência e complementos · 3. Avaliação · Aplicação dos critérios · 4. Publicação · Decisão da coordenação · O envio não garante aprovação nem publicação. A página de voluntariado apresenta a revisão a técnicos do governo e pessoas indicadas. · A listagem e a página “Como funciona” descrevem a avaliação com níveis diferentes de detalhe. A sequência acima representa o fluxo público descrito, sem estabelecer o histórico de avaliação de cada item publicado."
   },
   {
     "chapterId": "cap-01",
@@ -427,63 +397,23 @@ export const DOC_SEARCH_INDEX: SearchEntry[] = [
     "sectionId": "02-publicos-e-tarefas",
     "sectionTitle": "02 · Públicos e tarefas",
     "selos": [],
-    "text": "PARA QUEM PROJETAMOS · 02 · Públicos e tarefas · Segmentação por necessidade e papel no serviço. Perfis de uso derivados das entradas públicas do portal. · Público / contexto · O que busca realizar · Informação decisiva · Gestão e equipes de órgãos públicos · Investigar um problema e conhecer alternativas · Problema atendido, instituição e estágio de uso · Desenvolvimento, dados e pesquisa · Avaliar condições de adaptação e integração · Documentação, fonte, requisitos, licença e limitações · Responsáveis por iniciativas · Compartilhar uma solução existente · Critérios, informações exigidas e etapas de avaliação · Pessoas com problemas ou ideias · Descrever uma necessidade ou proposta inicial · Canal adequado, tratamento da contribuição e retorno · Revisores e embaixadores · Avaliar iniciativas ou mobilizar a rede · Papel, elegibilidade e disponibilidade esperada · Pessoas em aprendizagem · Localizar cursos, materiais e instruções práticas · Tema, nível, instituição e caminho de acesso · Revisão de soluções · O voluntariado realiza a revisão. A página pública direciona esse papel a técnicos do governo e pessoas indicadas.  · Representação e mobilização · Embaixadores podem atuar por instituição, região ou tema, inclusive com apoio a conteúdo e formação. O portal tem pessoas de diferentes repertórios técnicos.  · O que a pesquisa deve esclarecer · Prioridade dos públicos, vocabulário, frequência de uso, autonomia para adoção e barreiras de acesso. Esses atributos ainda precisam de evidências para a criação das personas."
+    "text": "PARA QUEM PROJETAMOS · 02 · Públicos e tarefas · Os públicos estão organizados pelas tarefas e pelos papéis identificados nas entradas públicas do portal. · Público / contexto · Tarefa ou forma de participação · Gestores e equipes de órgãos públicos · Investigar um problema e conhecer alternativas · Desenvolvedores de soluções de IA e pesquisadores · Avaliar condições de adaptação e integração · Responsáveis por iniciativas · Compartilhar uma solução existente · Pessoas com problemas ou ideias · Descrever uma necessidade ou proposta inicial · Revisores e embaixadores · Avaliar iniciativas ou mobilizar a rede · Cidadãos comuns · Localizar cursos, materiais e instruções práticas · Instituições e/ou pessoas dispostas a contribuir para resolver problemas · Acompanhar demandas e desafios públicos para propor, desenvolver ou adaptar soluções colaborativas de IA · Representação e mobilização · Embaixadores podem atuar por instituição, região ou tema, inclusive com apoio a conteúdo e formação. O portal tem pessoas de diferentes repertórios técnicos. "
   },
   {
     "chapterId": "cap-01",
     "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "03-escopo-disponivel",
-    "sectionTitle": "03 · Escopo disponível",
+    "sectionId": "03-escopo",
+    "sectionTitle": "03 · Escopo",
     "selos": [],
-    "text": "O QUE O PORTAL OFERECE · 03 · Escopo disponível · Inventário funcional observado no site publicado. O mapa organiza a oferta por intenção do usuário. · Encontrar e avaliar · Soluções de IA • Recursos reutilizáveis • Dados para IA • Modelos abertos • Prompts • Projetos do Judiciário · Aprender e acompanhar · Capacitação • Notícias • Desafios públicos • Consulta de problemas e ideias • Informações institucionais · Área · Valor para o usuário · Referência publicada · Soluções · Identificar iniciativas aplicadas a necessidades públicas · /catalogo · Recursos · Localizar software, repositórios, APIs e referências reutilizáveis · /fundacao · Dados · Examinar fontes e condições de acesso para uso em IA · /prontidao · Modelos · Conhecer modelos e suas condições de uso · /modelos · Prompts · Encontrar instruções organizadas por tarefas e temas · /prompts · Participação · Enviar solução, problema, ideia ou sugestão e aderir ao voluntariado · /contribuir · /problemas · /ideias · /sugerir · /voluntarios · Camadas complementares · Busca transversal e consulta de números apoiam a exploração. A Home também apresenta um mapa por estado e um acesso ao assistente Oby. A presença desses controles foi observada; os fluxos completos de conversa e envio precisam de teste dedicado."
+    "text": "O QUE O PORTAL OFERECE · 03 · Escopo · Visão abrangente do que é possível consultar, compartilhar e acompanhar no BBSIA — da descoberta de ativos de IA à colaboração em rede, capacitação e participação em desafios públicos. · Buscar e explorar ativos de IA · Acessar um catálogo com soluções de IA aplicadas ao setor público (incluindo projetos do Judiciário/CNJ), recursos reutilizáveis, bases de dados, modelos abertos e bibliotecas de prompts. · Filtrar iniciativas por região · Consultar soluções publicadas e embaixadores ativos divididos por estado brasileiro. · Compartilhar soluções e sugerir recursos · Cadastrar soluções de IA já desenvolvidas por órgãos públicos ou indicar bases de dados, modelos e ferramentas para passarem por triagem, avaliação e publicação. · Cadastrar problemas e ideias públicas · Descrever um desafio enfrentado na gestão pública (para ser encaminhado a universidades e parceiros) ou registrar uma ideia inicial de solução ainda sem código ou protótipo. · Acompanhar desafios e editais · Consultar chamadas públicas, editais e hackathons abertos por órgãos federais, estaduais e municipais para startups, universidades e cidadãos. · Atuar como voluntário · Inscrever-se para ser revisor(a) por pares das soluções submetidas (voltado a técnicos do governo e indicados) ou embaixador(a) para representar a plataforma, curar conteúdos e apoiar instituições. · Acessar capacitação e notícias · Encontrar trilhas e materiais de formação sobre IA no setor público, além de acompanhar notícias e atualizações regulatórias e institucionais da área. · Área · Valor para o usuário · Referência publicada · Soluções · Identificar iniciativas aplicadas a necessidades públicas · /catalogo · Recursos · Localizar software, repositórios, APIs e referências reutilizáveis · /fundacao · Dados · Examinar fontes e condições de acesso para uso em IA · /prontidao · Modelos · Conhecer modelos e suas condições de uso · /modelos · Prompts · Encontrar instruções organizadas por tarefas e temas · /prompts · Participação · Enviar solução, problema, ideia ou sugestão e aderir ao voluntariado · /contribuir · /problemas · /ideias · /sugerir · /voluntarios · Judiciário · Explorar projetos e iniciativas de IA aplicados ao Poder Judiciário (CNJ) · /judiciario · Desafios e editais · Acompanhar chamadas públicas, editais e hackathons abertos por órgãos públicos · /desafios · Capacitação e notícias · Acessar trilhas, cursos e materiais formativos, além de notícias e atualizações regulatórias · /capacitacao · /noticias · Mapa regional e embaixadores · Filtrar soluções publicadas e consultar embaixadores ativos por estado brasileiro · /catalogo · /voluntarios"
   },
   {
     "chapterId": "cap-01",
     "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "04-acervo-e-limites-do-servico",
-    "sectionTitle": "04 · Acervo e limites do serviço",
+    "sectionId": "04-acervo-limites-e-governanca",
+    "sectionTitle": "04 · Acervo, limites e governança",
     "selos": [],
-    "text": "DIMENSÃO E RESPONSABILIDADE · 04 · Acervo e limites do serviço · Atenção! · A consultado dessas informações foi realizada no dia 16/11/2026. Os números e informações precisam ser atualizados junto da fonte quando o acervo mudar. · 766 · itens mapeados · 511 · disponíveis · 255 · em curadoria · Conteúdo disponível · Quantidade · Leitura · Soluções de IA · 48 · Itens publicados no catálogo · Recursos reutilizáveis · 54 · Acervo para reaproveitamento · Fontes de dados · 105 · Fontes publicadas · Modelos abertos · 22 · Modelos apresentados no banco · Prompts · 84 · Instruções publicadas · Projetos do Judiciário · 198 · Integração de fonte pública do CNJ · Como interpretar · Os 511 itens disponíveis correspondem à soma das seis categorias acima. A Home apresenta 177 desafios, 3 problemas e 0 ideias em uma área própria de participação. Essas quantidades ficam fora do total de acervo informado. · Responsabilidade do BBSIA · Organizar informações, realizar o processo de curadoria e apresentar caminhos de acesso. A decisão de publicação cabe à coordenação.  · Responsabilidade da origem · Hospedagem, licenciamento e condições de uso permanecem com os responsáveis pelos ativos. A presença no catálogo deve ser interpretada dentro desses limites. "
-  },
-  {
-    "chapterId": "cap-01",
-    "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "05-ecossistema-e-governanca",
-    "sectionTitle": "05 · Ecossistema e governança",
-    "selos": [],
-    "text": "QUEM PARTICIPA · 05 · Ecossistema e governança · A estrutura de colaboração precisa indicar quem contribui, quem avalia e quem decide. · Parceria institucional · Identifica-se a parceria entre Ibict, CIIA e LIIA, vinculado à Enap, no desenvolvimento da iniciativa. [F2] · Rede participante · A Home apresenta instituições de governo, controle, justiça e academia. A exibição de uma instituição identifica participação, enquanto suas atribuições específicas dependem de confirmação.  · Papel · Atribuição identificada · Base · Responsável pela solução · Enviar informações e endereço de acesso · Fluxo público · Coordenação · Realizar triagem, pedir complementos e decidir publicação · Como funciona · Avaliador · Aplicar critérios e fornecer avaliação · Como funciona · Embaixador · Mobilizar instituições, regiões ou temas · Voluntariado · UX, engenharia e conteúdo · Manter experiência, implementação e informação · Responsáveis nominais a confirmar · 1. Envio · Informações e link · 2. Triagem · Conferência e complementos · 3. Avaliação · Aplicação dos critérios · 4. Publicação · Decisão da coordenação · Dependências operacionais · Confirmar responsáveis pelo produto, atualização dos acervos, revisão editorial, atendimento e manutenção. Registrar responsáveis nominais, substitutos e prazos de resposta no alinhamento da equipe."
-  },
-  {
-    "chapterId": "cap-01",
-    "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "06-leitura-de-ux-do-site-publicado",
-    "sectionTitle": "06 · Leitura de UX do site publicado",
-    "selos": [],
-    "text": "EVIDÊNCIAS E IMPLICAÇÕES · 06 · Leitura de UX do site publicado · Observações da interface e hipóteses que orientam o próximo ciclo de trabalho. · Observação · Implicação para o produto · Verificação recomendada · Busca e atalhos por acervo aparecem na abertura · Existem entradas por necessidade e por tipo de ativo · Pedir descoberta com palavras do participante · Soluções, recursos, dados, modelos e prompts coexistem · As diferenças entre categorias precisam ser compreensíveis · Testar classificação de exemplos e primeiro clique · Solução, problema, ideia e sugestão têm entradas próprias · A pessoa precisa escolher corretamente como contribuir · Testar cenários de contribuição com diferentes níveis de prontidão · A Home reúne acervo, curadoria, participação, princípios e mapa · A página atende várias intenções de leitura · Medir tempo para encontrar a ação principal · Números e situação de avaliação aparecem no conteúdo · Estado e atualização influenciam a interpretação de confiança · Verificar entendimento de disponível, curadoria e avaliação · Papéis de voluntariado têm critérios distintos · A elegibilidade precisa aparecer antes do esforço de inscrição · Testar compreensão das condições de cada papel · Catálogo mostra itens publicados com avaliação em andamento · Disponibilidade e conclusão da avaliação são estados diferentes · Confirmar regra operacional e refletir os dois estados no vocabulário · Prioridade proposta • compreensão · Validar a distinção entre os acervos e entre os canais de contribuição. A escolha inicial direciona todo o percurso. · Prioridade proposta • confiança · Conferir se a pessoa identifica origem, situação e responsabilidade antes de decidir consultar ou reutilizar uma iniciativa. · As implicações e prioridades são hipóteses de UX. O estudo não mede desempenho real nem substitui testes com participantes. A listagem e a página Como funciona descrevem a avaliação com níveis de detalhe diferentes; confirmar o fluxo aplicável a itens já publicados."
-  },
-  {
-    "chapterId": "cap-01",
-    "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "07-alinhamento-e-evolucao-do-escopo",
-    "sectionTitle": "07 · Alinhamento e evolução do escopo",
-    "selos": [],
-    "text": "DECISÕES PARA A EQUIPE · 07 · Alinhamento e evolução do escopo · Um registro objetivo do que precisa ser decidido para orientar entregas e avaliar resultados. · Decisão · Impacto no trabalho · Responsável sugerido · Públicos prioritários e tarefas principais · Define ordem de pesquisa e refinamento · Produto + UX · Definições oficiais dos acervos e situações · Orienta rótulos, filtros e conteúdo de ajuda · Curadoria + conteúdo · Retorno para cada tipo de contribuição · Define confirmação e acompanhamento · Coordenação · Fonte e frequência de atualização dos indicadores · Mantém coerência dos números publicados · Dados + curadoria · Critérios de entrega por dispositivo e tema · Define cobertura de qualidade · UX + engenharia · Metas e calendário de evolução · Permite acompanhar resultados e dependências · Coordenação + produto · Marcos propostos para esta revisão · Consolidar o escopo publicado → validar públicos e definições → priorizar cenários de pesquisa → revisar os fluxos → registrar o aceite. Datas precisam ser organizadas  pela equipe. · Indicadores de experiência propostos · Êxito de descoberta, compreensão do tipo de ativo, confiança na origem e conclusão de contribuição. Fixar metas após estabelecer uma linha de base. · Evidência para decisões futuras · Vincular cada alteração a uma necessidade, fonte ou achado. Manter data, responsável, tela afetada e condição de revisão no registro de decisão. · Proposta de governança da documentação e do ciclo de UX."
-  },
-  {
-    "chapterId": "cap-01",
-    "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "o-que-a-pesquisa-deve-esclarecer",
-    "sectionTitle": "O que a pesquisa deve esclarecer",
-    "selos": [],
-    "text": "Atenção! · A consultado dessas informações foi realizada no dia 16/11/2026. Os números e informações precisam ser atualizados junto da fonte quando o acervo mudar."
-  },
-  {
-    "chapterId": "cap-01",
-    "chapterTitle": "01 · Produto, públicos e escopo",
-    "sectionId": "08-fontes-e-direcao-visual",
-    "sectionTitle": "08 · Fontes e direção visual",
-    "selos": [],
-    "text": "Manutenção deste capítulo · Atualizar o retrato do acervo e as referências sempre que mudar o escopo público. Confirmar com a equipe os papéis, prazos e prioridades ainda em aberto."
+    "text": "DIMENSÃO E RESPONSABILIDADE · 04 · Acervo, limites e governança · Leitura do acervo: os dados de participação são apresentados separadamente e não entram no total de itens disponíveis. · Data de referência · Consulta ao portal em 14/12/2026. Os totais desta seção retratam o acervo naquela data. · 1.165 · itens mapeados · 838 · disponíveis · 327 · em curadoria · Conteúdo disponível · Quantidade · Leitura · Soluções de IA e recursos reutilizáveis · 284 · Itens publicados no catálogo · Fontes de dados · 105 · Fontes publicadas · Modelos abertos · 22 · Modelos apresentados no banco · Prompts · 225 · Instruções publicadas · Projetos do Judiciário · 202 · Integração de fonte pública do CNJ · Responsabilidade do BBSIA · Organizar informações, realizar o processo de curadoria e apresentar caminhos de acesso. A decisão de publicação cabe à coordenação.  · Responsabilidade da origem · Hospedagem, licenciamento e condições de uso permanecem com os responsáveis pelos ativos. A presença no catálogo deve ser interpretada dentro desses limites.  · Parceria institucional · Ibict, CIIA e LIIA, vinculado à Enap, são apresentados como parceiros no desenvolvimento da iniciativa. · Rede participante · A Home apresenta instituições de governo, controle, justiça e academia como participantes da rede. Essa presença não atribui a elas as responsabilidades das instituições parceiras. · Papel · Atribuição identificada · Base · Responsável pela solução · Enviar informações e endereço de acesso · Fluxo público · Coordenação · Realizar triagem, pedir complementos e decidir publicação · Como funciona · Avaliador · Aplicar critérios e fornecer avaliação · Como funciona · Embaixador · Mobilizar instituições, regiões ou temas · Voluntariado · UX, engenharia e conteúdo · Manter experiência, implementação e informação · Responsáveis nominais a confirmar"
   },
   {
     "chapterId": "cap-02",
