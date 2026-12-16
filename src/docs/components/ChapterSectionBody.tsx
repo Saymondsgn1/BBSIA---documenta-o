@@ -422,27 +422,29 @@ export const ChapterSectionBody: React.FC<{
         // 3b. Exemplos visuais de cartão/lista em Cap 03.02
         if (name === 'Frame 2147241550' && Array.isArray(node.k)) {
           return (
-            <ScreenMockupFigure
-              key={idx}
-              title="Card-solução compacto · exemplo do catálogo"
-              caption="Componente de cartão compacto usado no catálogo de soluções."
-              src="/docs-assets/cap03-card-solucao-exemplo.png"
-            />
+            <div key={idx} className="flex justify-center">
+              <img
+                src="/docs-assets/cap03-card-solucao-exemplo.png"
+                alt="Card-solução compacto"
+                className="block max-w-full h-auto"
+              />
+            </div>
           );
         }
 
         if (node.mockup && MOCKUP_ASSETS[node.mockup]) {
           return (
-            <ScreenMockupFigure
-              key={idx}
-              title={
-                name === 'Lista'
-                  ? 'Exemplo de listagem · Dados Abertos (IBAMA)'
-                  : 'Exemplo de cartão compacto · solução'
-              }
-              caption="Recorte do componente no catálogo do BBSIA."
-              src={MOCKUP_ASSETS[node.mockup]}
-            />
+            <div key={idx} className="flex justify-start">
+              <img
+                src={MOCKUP_ASSETS[node.mockup]}
+                alt={
+                  name === 'Lista'
+                    ? 'Lista · Dados Abertos (IBAMA)'
+                    : 'Card - item solução (compacto)'
+                }
+                className="block max-w-full h-auto"
+              />
+            </div>
           );
         }
 
@@ -662,21 +664,18 @@ export const ChapterSectionBody: React.FC<{
             return (
               <div
                 key={idx}
-                className={`grid grid-cols-1 ${flatCards.length > 1 ? 'md:grid-cols-2' : ''} gap-4`}
+                className={`grid grid-cols-1 ${flatCards.length > 1 ? 'md:grid-cols-2' : ''} gap-8 items-start`}
               >
                 {flatCards.map((card, cIdx) => {
                   const parsed = parseCardNode(card);
                   const src = findMockupRef(card);
                   if (!parsed) return null;
                   return (
-                    <div
-                      key={cIdx}
-                      className="rounded-[12px] border border-[#DFE1E2] bg-white p-5 flex flex-col gap-3"
-                    >
-                      <h4 className="font-rawline font-bold text-[17px] text-[#071D41]">
+                    <div key={cIdx} className="flex flex-col gap-3">
+                      <h4 className="font-rawline font-bold text-[18px] leading-[26px] text-[#1351B4]">
                         {parsed.title}
                       </h4>
-                      <p className="font-rawline text-[14px] leading-[21px] text-[#3D4551] whitespace-pre-line">
+                      <p className="font-rawline text-[15px] leading-[23px] text-[#071D41] whitespace-pre-line">
                         {parsed.body}
                       </p>
                       {src && (
@@ -684,7 +683,7 @@ export const ChapterSectionBody: React.FC<{
                           <img
                             src={src}
                             alt={parsed.title}
-                            className="w-full max-w-[460px] h-auto rounded-[8px] border border-[#DFE1E2] bg-white"
+                            className="block max-w-full h-auto"
                           />
                         </div>
                       )}
