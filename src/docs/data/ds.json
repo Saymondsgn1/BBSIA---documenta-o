@@ -50,7 +50,7 @@
             },
             {
               "n": "Arara 3",
-              "mockup": "10058:21919",
+              "img": "10372:6986",
               "w": 260,
               "h": 261
             }
@@ -65,7 +65,7 @@
         {
           "n": "Atalhos do capítulo",
           "k": [
-            "01 · Modelo, princípios e propriedade",
+            "01 · Modelo do sistema",
             "02 · Composição do sistema",
             "03 · Cores e tokens semânticos"
           ]
@@ -77,50 +77,18 @@
             "05 · Layout e responsividade",
             "06 · Componentes BBSIA em Light e Dark"
           ]
-        },
-        {
-          "n": "Atalhos do capítulo",
-          "k": [
-            "07 · Estados, acessibilidade e conteúdo"
-          ]
         }
       ]
     },
     {
-      "n": "01 · Modelo, princípios e propriedade",
+      "n": "01 · Modelo do sistema",
       "k": [
         {
           "n": "Bloco editorial",
           "k": [
-            "DESIGN SYSTEM BBSIA  /  FUNDAMENTOS",
-            "01 · Modelo, princípios e propriedade",
-            "Como a base GOV.BR e as decisões próprias do BBSIA se conectam e como o sistema deve evoluir com clareza, consistência e responsabilidade."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 4",
-          "k": [
-            {
-              "n": "Legenda editorial · OBSERVADO",
-              "k": [
-                "OBSERVADO",
-                "Biblioteca GOV.BR, variáveis e componentes identificados no Figma."
-              ]
-            },
-            {
-              "n": "Legenda editorial · PROPOSTA",
-              "k": [
-                "PROPOSTA",
-                "Princípios, papéis e fluxo de contribuição recomendados para o BBSIA."
-              ]
-            },
-            {
-              "n": "Legenda editorial · A VALIDAR",
-              "k": [
-                "A VALIDAR",
-                "Responsáveis, aprovação, publicação e vínculo com o código."
-              ]
-            }
+            "DESIGN SYSTEM BBSIA  /  ARQUITETURA DO SISTEMA",
+            "01 · Modelo do sistema",
+            "Como o Design System do BBSIA parte da base compartilhada do GOV.BR e se organiza em camadas conectadas até os fluxos do produto."
           ]
         },
         {
@@ -128,7 +96,7 @@
           "k": [
             "01 / MODELO DO SISTEMA",
             "Uma base compartilhada, uma expressão própria",
-            "Reutilizar padrões públicos e estendê-los com decisões semânticas e componentes do produto."
+            "O sistema parte de fundamentos e componentes do GOV.BR e os organiza em camadas encadeadas — de primitivos e tokens semânticos Light/Dark até componentes, padrões de tela e fluxos do BBSIA, detalhados na composição a seguir."
           ]
         },
         {
@@ -137,340 +105,36 @@
             {
               "n": "Camada 1",
               "k": [
-                "01 · BASE COMPARTILHADA",
-                "Biblioteca GOV.BR",
-                "Fundamentos e componentes públicos reutilizados como referência, com a origem registrada no arquivo."
+                "01 · PRIMITIVOS E BASE",
+                "Base GOV.BR",
+                "Escalas de cor, família tipográfica Rawline e componentes públicos reutilizados como referência, com origem e limites registrados."
               ]
             },
             "→",
             {
               "n": "Camada 2",
               "k": [
-                "02 · CAMADA SEMÂNTICA",
-                "Variáveis BBSIA",
-                "Papéis de cor e modos Light/Dark traduzem a base em significados e superfícies da experiência."
+                "02 · TOKENS SEMÂNTICOS",
+                "Variáveis Light e Dark",
+                "Coleção light/darkmode traduz cores-base em papéis de fundo, texto, CTA, chips, bordas e estados para os dois temas."
               ]
             },
             "→",
             {
               "n": "Camada 3",
               "k": [
-                "03 · EXPRESSÃO DO PRODUTO",
+                "03 · COMPONENTES",
                 "Componentes BBSIA",
-                "Banners, sessões, filtros, menus, botões, chips, ícones e cards resolvem tarefas próprias do banco."
+                "Botões, chips, filtros, cards, banners e headers combinam tokens e tipografia em peças reutilizáveis nos modos claro e escuro."
               ]
             },
             "→",
             {
               "n": "Camada 4",
               "k": [
-                "04 · EXPERIÊNCIA",
-                "Padrões e páginas",
-                "Combinações de componentes estruturam catálogo, busca, detalhes, participação e outros percursos."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "02 / FRONTEIRAS DE PROPRIEDADE",
-            "O que é compartilhado e o que pertence ao produto",
-            "Separar origem, adaptação e responsabilidade evita duplicação e divergência de implementação."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 12",
-          "k": [
-            {
-              "n": "Biblioteca de referência",
-              "k": [
-                "BASE GOV.BR",
-                "Reutilizar com rastreabilidade",
-                "Consultar a orientação pública e manter a origem dos componentes reconhecível. Se houver adaptação local, registrar o que mudou, por que mudou e onde a variação é aplicada."
-              ]
-            },
-            {
-              "n": "Camada do produto",
-              "k": [
-                "EXTENSÃO BBSIA",
-                "Evoluir com contexto",
-                "Manter tokens semânticos, temas e componentes específicos do banco. A mudança precisa indicar os acervos, tarefas e estados afetados, além da compatibilidade entre Figma e implementação."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "03 / PRINCÍPIOS DE DECISÃO",
-            "Princípios que orientam cada escolha",
-            "Critérios para avaliar novos componentes, tokens, variantes e exceções."
-          ]
-        },
-        {
-          "n": "Conjunto de cards · intervalo 16",
-          "k": [
-            {
-              "n": "Linha de conteúdo 16",
-              "k": [
-                {
-                  "n": "Princípio 01",
-                  "k": [
-                    {
-                      "n": "Frame 2147241418",
-                      "k": [
-                        {
-                          "n": "Frame 2147241414",
-                          "k": [
-                            {
-                              "n": "Frame 2147241413",
-                              "k": [
-                                "01"
-                              ]
-                            },
-                            "Começar pela tarefa pública"
-                          ]
-                        },
-                        "Organizar navegação e conteúdo pelo que a pessoa precisa resolver; usar termos que façam sentido mesmo sem familiaridade com IA.",
-                        "NA PRÁTICA  ·  A pessoa entende o próximo passo sem conhecer a estrutura interna do banco."
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "n": "Princípio 02",
-                  "k": [
-                    {
-                      "n": "Frame 2147241412",
-                      "k": [
-                        {
-                          "n": "Frame 2147241411",
-                          "k": [
-                            "02"
-                          ]
-                        },
-                        "Reutilizar antes de criar"
-                      ]
-                    },
-                    "Buscar primeiro uma solução existente na biblioteca GOV.BR e no catálogo BBSIA; criar uma exceção somente quando a necessidade não for coberta.",
-                    "NA PRÁTICA  ·  Toda extensão registra a lacuna que resolve e o custo de manter mais uma variante."
-                  ]
-                },
-                {
-                  "n": "Princípio 03",
-                  "k": [
-                    {
-                      "n": "Frame 2147241406",
-                      "k": [
-                        {
-                          "n": "Frame 2147241405",
-                          "k": [
-                            "03"
-                          ]
-                        },
-                        "Acessibilidade como padrão"
-                      ]
-                    },
-                    "Projetar contraste, foco, teclado, leitura, zoom, conteúdo e estados como requisitos do componente desde o início.",
-                    "NA PRÁTICA  ·  A validação cobre uso por teclado, tecnologias assistivas e diferentes condições de leitura."
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha de conteúdo 17",
-              "k": [
-                {
-                  "n": "Princípio 04",
-                  "k": [
-                    {
-                      "n": "Frame 2147241417",
-                      "k": [
-                        {
-                          "n": "Frame 2147241416",
-                          "k": [
-                            {
-                              "n": "Frame 2147241415",
-                              "k": [
-                                "04"
-                              ]
-                            },
-                            "Um sistema, dois temas"
-                          ]
-                        },
-                        "Preservar significado e hierarquia no Light e no Dark, usando tokens semânticos em vez de cores improvisadas.",
-                        "NA PRÁTICA  ·  O componente mantém contraste, estado e reconhecimento nos dois modos."
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "n": "Princípio 05",
-                  "k": [
-                    {
-                      "n": "Frame 2147241410",
-                      "k": [
-                        {
-                          "n": "Frame 2147241409",
-                          "k": [
-                            "05"
-                          ]
-                        },
-                        "Mostrar origem e limites"
-                      ]
-                    },
-                    "Distinguir informação declarada, verificada, indisponível ou ainda pendente; deixar a fonte e o contexto próximos do dado.",
-                    "NA PRÁTICA  ·  A pessoa consegue identificar quem publicou o dado e quando ele foi conferido."
-                  ]
-                },
-                {
-                  "n": "Princípio 06",
-                  "k": [
-                    {
-                      "n": "Frame 2147241408",
-                      "k": [
-                        {
-                          "n": "Frame 2147241407",
-                          "k": [
-                            "06"
-                          ]
-                        },
-                        "Consistência sem rigidez"
-                      ]
-                    },
-                    "Manter padrões compartilhados e permitir variações justificadas por tarefa, conteúdo, dispositivo ou acervo.",
-                    "NA PRÁTICA  ·  A exceção tem justificativa, responsável e plano de revisão."
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "04 / CICLO DE EVOLUÇÃO",
-            "Da necessidade à manutenção",
-            "Fluxo recomendado para tornar mudanças rastreáveis, testáveis e sustentáveis."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 21",
-          "k": [
-            {
-              "n": "Etapa 01 · PROPOR",
-              "k": [
-                "01 · PROPOR",
-                "Problema e evidência",
-                "Qual tarefa ou lacuna precisa de suporte? Quem é afetado?"
-              ]
-            },
-            "→",
-            {
-              "n": "Etapa 02 · AVALIAR",
-              "k": [
-                "02 · AVALIAR",
-                "Reuso e impacto",
-                "Há solução GOV.BR/BBSIA? Quais temas, telas e times serão afetados?"
-              ]
-            },
-            "→",
-            {
-              "n": "Etapa 03 · ESPECIFICAR",
-              "k": [
-                "03 · ESPECIFICAR",
-                "Design e conteúdo",
-                "Definir anatomia, tokens, variantes, estados, conteúdo e comportamento responsivo."
-              ]
-            },
-            "→",
-            {
-              "n": "Etapa 04 · VALIDAR",
-              "k": [
-                "04 · VALIDAR",
-                "Uso e implementação",
-                "Revisar acessibilidade, testar o fluxo e conferir paridade com engenharia."
-              ]
-            },
-            "→",
-            {
-              "n": "Etapa 05 · PUBLICAR",
-              "k": [
-                "05 · PUBLICAR",
-                "Versão e manutenção",
-                "Registrar responsável, estado, mudanças, compatibilidade e próxima revisão."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Nota do ciclo",
-          "k": [
-            "Critério de pronto  ·  Um item só deve ser apresentado como estável quando especificação, comportamento, acessibilidade, documentação e implementação estiverem alinhados."
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "05 / CONTRATO DE DOCUMENTAÇÃO",
-            "O que registrar em cada ativo",
-            "Checklist de handoff para design, conteúdo e engenharia."
-          ]
-        },
-        {
-          "n": "Conjunto de cards · intervalo 16",
-          "k": [
-            {
-              "n": "Linha de conteúdo 26",
-              "k": [
-                {
-                  "n": "Contrato · PROPÓSITO",
-                  "k": [
-                    "PROPÓSITO",
-                    "Quando usar, para quem e que tarefa apoia."
-                  ]
-                },
-                {
-                  "n": "Contrato · CONFIGURAÇÃO",
-                  "k": [
-                    "CONFIGURAÇÃO",
-                    "Anatomia, propriedades, variantes e limites."
-                  ]
-                },
-                {
-                  "n": "Contrato · COMPORTAMENTO",
-                  "k": [
-                    "COMPORTAMENTO",
-                    "Ações, foco, hover, selecionado, carregamento, vazio, erro e desabilitado."
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha de conteúdo 27",
-              "k": [
-                {
-                  "n": "Contrato · RESPONSIVIDADE",
-                  "k": [
-                    "RESPONSIVIDADE",
-                    "Reflow, conteúdo longo, zoom e comportamento em telas estreitas."
-                  ]
-                },
-                {
-                  "n": "Contrato · ACESSIBILIDADE",
-                  "k": [
-                    "ACESSIBILIDADE",
-                    "Contraste, teclado, nome acessível, semântica e anúncio de estados."
-                  ]
-                },
-                {
-                  "n": "Contrato · MANUTENÇÃO",
-                  "k": [
-                    "MANUTENÇÃO",
-                    "Responsável, origem, versão, dependências e histórico de mudança."
-                  ]
-                }
+                "04 · PADRÕES E PÁGINAS",
+                "Templates e fluxos",
+                "Padrões de busca, catálogo e detalhe conectam os componentes nos fluxos de Soluções, Recursos, Dados, Modelos e participação."
               ]
             }
           ]
@@ -483,141 +147,15 @@
         {
           "n": "Bloco editorial",
           "k": [
+            "DESIGN SYSTEM BBSIA  /  COMPOSIÇÃO E CAMADAS",
             "02 · Composição do sistema",
-            "Como valores, componentes e padrões se combinam para transformar decisões do Design System em experiências completas do BBSIA.",
-            "ESTRUTURA DO SISTEMA  ·  BASE GOV.BR + CAMADA BBSIA"
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 4",
-          "k": [
-            {
-              "n": "Legenda editorial · INVENTÁRIO OBSERVADO",
-              "k": [
-                "INVENTÁRIO OBSERVADO",
-                "Bibliotecas, variáveis e componentes identificados no arquivo."
-              ]
-            },
-            {
-              "n": "Legenda editorial · ORGANIZAÇÃO PROPOSTA",
-              "k": [
-                "ORGANIZAÇÃO PROPOSTA",
-                "Níveis de composição usados para explicar relações e dependências."
-              ]
-            },
-            {
-              "n": "Legenda editorial · A VALIDAR",
-              "k": [
-                "A VALIDAR",
-                "Correspondência entre componentes Figma, código e publicação."
-              ]
-            }
+            "Exemplos práticos de composição de interface, matriz de responsabilidades entre camadas e regras para estruturar e rastrear mudanças."
           ]
         },
         {
           "n": "Bloco editorial",
           "k": [
-            "01 / HIERARQUIA",
-            "Da origem do valor à experiência",
-            "A sequência representa dependências de design. Os nomes são uma estrutura de leitura para o BBSIA; não exigem uma taxonomia rígida por átomos, moléculas ou organismos."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 8",
-          "k": [
-            {
-              "n": "Nível 1",
-              "k": [
-                "01 · ORIGEM",
-                "Primitivos e base",
-                "Escalas de cor, medidas, tipografia e referências reutilizadas."
-              ]
-            },
-            "→",
-            {
-              "n": "Nível 2",
-              "k": [
-                "02 · SIGNIFICADO",
-                "Tokens semânticos",
-                "Papéis de cor e propriedades que mudam por tema Light/Dark."
-              ]
-            },
-            "→",
-            {
-              "n": "Nível 3",
-              "k": [
-                "03 · INTERFACE",
-                "Componentes",
-                "Peças reutilizáveis com variantes, conteúdo, comportamento e estados."
-              ]
-            },
-            "→",
-            {
-              "n": "Nível 4",
-              "k": [
-                "04 · TAREFA",
-                "Padrões e templates",
-                "Combinações que apoiam um objetivo e definem estrutura recorrente."
-              ]
-            },
-            "→",
-            {
-              "n": "Nível 5",
-              "k": [
-                "05 · CONTEXTO",
-                "Páginas e fluxos",
-                "Acervos e jornadas do BBSIA com conteúdo e estados reais."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Regra de composição",
-          "k": [
-            "O nível depende da função do ativo: classifique pelo papel que cumpre, pela relação com outros elementos e pela tarefa que viabiliza."
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "02 / INVENTÁRIO DO ARQUIVO",
-            "Onde cada parte do BBSIA vive",
-            "A organização observada no Figma combina uma biblioteca pública de referência com páginas próprias, variáveis e conjuntos de componentes do produto."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 13",
-          "k": [
-            {
-              "n": "Base GOV.BR",
-              "k": [
-                "BIBLIOTECA DE REFERÊNCIA",
-                "Biblioteca GOV.BR",
-                "Base compartilhada de estilos e componentes públicos. Consultar sua documentação e manter a origem visível quando uma peça é reutilizada."
-              ]
-            },
-            {
-              "n": "Fundamentos BBSIA",
-              "k": [
-                "VARIÁVEIS E FUNDAMENTOS",
-                "Papéis do produto",
-                "As variáveis organizam paletas de origem e papéis semânticos. A coleção de tema mapeia valores para Light e Dark; tipografia e ícones completam a linguagem visual."
-              ]
-            },
-            {
-              "n": "Componentes BBSIA",
-              "k": [
-                "BIBLIOTECA DO PRODUTO",
-                "Peças reutilizáveis",
-                "O arquivo separa Banner, Sessões, Bandeiras, Filtro, Header, Menu, Botões, Chips, Ícones e Cards em bibliotecas/páginas próprias."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "03 / EXEMPLOS DE COMPOSIÇÃO",
+            "01 / EXEMPLOS DE COMPOSIÇÃO",
             "Componentes ganham sentido em conjunto",
             "Os exemplos conectam peças que aparecem no arquivo a decisões de experiência. A combinação final precisa ser conferida com o protótipo vigente."
           ]
@@ -633,7 +171,21 @@
                   "k": [
                     "A · AÇÃO",
                     "Botão primário",
-                    "Token de CTA + rótulo Rawline + ícone. Definir hierarquia, alvo clicável, estados, foco visível e diferença entre ação principal e secundária."
+                    "Token de CTA + rótulo Rawline + ícone. Definir hierarquia, alvo clicável, estados, foco visível e diferença entre ação principal e secundária.",
+                    {
+                      "n": "Exemplo visual · Botão primário",
+                      "k": [
+                        {
+                          "n": "Botão / CTA contextual",
+                          "inst": "10450:3185",
+                          "w": 135,
+                          "h": 39,
+                          "k": [
+                            "Próximo"
+                          ]
+                        }
+                      ]
+                    }
                   ]
                 },
                 {
@@ -662,7 +214,37 @@
                   "k": [
                     "D · NAVEGAÇÃO",
                     "Header e menu",
-                    "Marca + navegação + ações + menu responsivo. Manter hierarquia, localização, acesso por teclado e retorno ao foco de origem."
+                    "Marca + navegação + ações + menu responsivo. Manter hierarquia, localização, acesso por teclado e retorno ao foco de origem.",
+                    {
+                      "n": "Exemplo visual · Header e menu",
+                      "k": [
+                        {
+                          "n": "Menu / Itens de navegação",
+                          "k": [
+                            {
+                              "n": "Menu / Item de navegação",
+                              "inst": "10450:3196",
+                              "w": 117,
+                              "h": 39,
+                              "k": [
+                                "City",
+                                "Início"
+                              ]
+                            },
+                            {
+                              "n": "Menu / Item de navegação",
+                              "inst": "10450:3201",
+                              "w": 146,
+                              "h": 39,
+                              "k": [
+                                "City",
+                                "Soluções"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   ]
                 }
               ]
@@ -672,7 +254,7 @@
         {
           "n": "Bloco editorial",
           "k": [
-            "04 / RELAÇÃO ENTRE CAMADAS",
+            "02 / RELAÇÃO ENTRE CAMADAS",
             "O que especificar em cada nível",
             "Uma documentação útil explica de onde vem cada decisão e como ela se propaga até a interface."
           ]
@@ -859,7 +441,7 @@
         {
           "n": "Bloco editorial",
           "k": [
-            "05 / REGRAS DE COMPOSIÇÃO",
+            "03 / REGRAS DE COMPOSIÇÃO",
             "Uma estrutura flexível, com relações explícitas",
             "Use a hierarquia para localizar ativos e explicar dependências, sem classificar por abstração."
           ]
@@ -907,35 +489,10 @@
         {
           "n": "Bloco editorial",
           "k": [
+            "DESIGN SYSTEM BBSIA  /  CORES E TOKENS",
             "03 · Cores e tokens semânticos",
             "Referência de valores e papéis de cor em Light e Dark. Use tokens semânticos e confira transparência e contraste no contexto final.",
-            "INVENTÁRIO DO FIGMA  ·  COLEÇÃO LIGHT/DARKMODE + CORES-BASE GOV.BR"
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 4",
-          "k": [
-            {
-              "n": "Legenda · OBSERVADO",
-              "k": [
-                "OBSERVADO",
-                "49 tokens semânticos com valores Light/Dark e paleta de origem."
-              ]
-            },
-            {
-              "n": "Legenda · ORGANIZADO",
-              "k": [
-                "ORGANIZADO",
-                "12 grupos por uso, com códigos e amostras pareadas."
-              ]
-            },
-            {
-              "n": "Legenda · A VALIDAR",
-              "k": [
-                "A VALIDAR",
-                "Contraste, transparências e estado visual na aplicação final."
-              ]
-            }
+            "INVENTÁRIO DO FIGMA  ·  COLEÇÃO LIGHT/DARKMODE (51 TOKENS: 49 CORES + 2 OPACIDADES) + CORES-BASE GOV.BR"
           ]
         },
         {
@@ -1011,24 +568,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "LIGHT · VALOR"
+                    "LIGHT · COR E HEX"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "DARK · VALOR"
+                    "DARK · COR E HEX"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · CARDS",
+              "n": "Grupo · CARD",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "CARDS"
+                    "CARD"
                   ]
                 },
                 {
@@ -1051,13 +608,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#252F3E"
+                    "BlueWarm/blue-warm-80 · #252F3E"
                   ]
                 }
               ]
@@ -1074,13 +631,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#F8F8F8"
+                    "Gray/gray-02 · #F8F8F8"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#252F3E"
+                    "BlueWarm/blue-warm-80 · #252F3E"
                   ]
                 }
               ]
@@ -1097,13 +654,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#EDF5FF"
+                    "BlueWarmVivid/blue-warm-vivid-05 · #EDF5FF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#252F3E"
+                    "BlueWarm/blue-warm-80 · #252F3E"
                   ]
                 }
               ]
@@ -1137,13 +694,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
@@ -1160,13 +717,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#1351B4"
+                    "BlueWarmVivid/blue-warm-vivid-70 · #1351B4"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#98AFD2"
+                    "BlueWarm/blue-warm-30 · #98AFD2"
                   ]
                 }
               ]
@@ -1183,13 +740,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
@@ -1206,13 +763,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
@@ -1229,13 +786,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#2670E8"
+                    "BlueWarmVivid/blue-warm-vivid-50 · #2670E8"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#98AFD2"
+                    "BlueWarm/blue-warm-30 · #98AFD2"
                   ]
                 }
               ]
@@ -1252,13 +809,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#4C6424"
+                    "Green/green-60 · #4C6424"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#EAF4DD"
+                    "Green/green-05 · #EAF4DD"
                   ]
                 }
               ]
@@ -1275,13 +832,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#B50909"
+                    "RedVivid/red-vivid-60 · #B50909"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#F3E1E4"
+                    "RedCool/red-cool-10 · #F3E1E4"
                   ]
                 }
               ]
@@ -1298,13 +855,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#947100"
+                    "YellowVivid/yellow-vivid-50 · #947100"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FAF3D1"
+                    "Yellow/yellow-05 · #FAF3D1"
                   ]
                 }
               ]
@@ -1321,13 +878,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#D4E5FF"
+                    "BlueWarmVivid/blue-warm-vivid-10 · #D4E5FF"
                   ]
                 }
               ]
@@ -1344,13 +901,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#8D9297 · 75%"
+                    "GrayCool/gray-cool-40 · #8D9297 (75%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#98AFD2 · 65%"
+                    "BlueWarm/blue-warm-30 · #98AFD2 (65%)"
                   ]
                 }
               ]
@@ -1367,24 +924,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#3D4551"
+                    "GrayCool/gray-cool-70 · #3D4551"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#ADCDFF"
+                    "BlueWarmVivid/blue-warm-vivid-20 · #ADCDFF"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · ELEMENTOS DE BAIXO CONTRASTE",
+              "n": "Grupo · ELEMENTOS BAIXO CONTRASTE",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "ELEMENTOS DE BAIXO CONTRASTE"
+                    "ELEMENTOS BAIXO CONTRASTE"
                   ]
                 },
                 {
@@ -1407,13 +964,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#C6CACE"
+                    "GrayCool/gray-cool-20 · #C6CACE"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#2F4668 · 80%"
+                    "BlueWarm/blue-warm-70 · #2F4668 (80%)"
                   ]
                 }
               ]
@@ -1430,24 +987,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#C6CACE · 0%"
+                    "GrayCool/gray-cool-20 · #C6CACE (0%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#2F4668"
+                    "BlueWarm/blue-warm-70 · #2F4668"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · GRADIENTES",
+              "n": "Grupo · GRADIENTE",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "GRADIENTES"
+                    "GRADIENTE"
                   ]
                 },
                 {
@@ -1470,13 +1027,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Fundo/fundo (Pure/pure-0) · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Fundo/fundo (BlueWarm/blue-warm-90) · #13171F"
                   ]
                 }
               ]
@@ -1493,13 +1050,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF · 0%"
+                    "Fundo/fundo (Pure/pure-0) · #FFFFFF (0%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF · 0%"
+                    "Fundo/fundo (BlueWarm/blue-warm-90) · #13171F (0%)"
                   ]
                 }
               ]
@@ -1516,24 +1073,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#000000 · 0%"
+                    "Valor direto · #000000 (0%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#000000 · 25%"
+                    "Valor direto · #000000 (25%)"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · CHIPS E TAGS",
+              "n": "Grupo · CHIP|TAG",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "CHIPS E TAGS"
+                    "CHIP|TAG"
                   ]
                 },
                 {
@@ -1556,13 +1113,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 }
               ]
@@ -1579,13 +1136,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#D4E5FF"
+                    "BlueWarmVivid/blue-warm-vivid-10 · #D4E5FF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#274863"
+                    "Blue/blue-70 · #274863"
                   ]
                 }
               ]
@@ -1602,13 +1159,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#EDF5FF"
+                    "BlueWarmVivid/blue-warm-vivid-05 · #EDF5FF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#2C608A · 60%"
+                    "Blue/blue-60 · #2C608A (60%)"
                   ]
                 }
               ]
@@ -1625,13 +1182,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#F3E1E4"
+                    "RedCool/red-cool-10 · #F3E1E4"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#E52207 · 40%"
+                    "RedVivid/red-vivid-50 · #E52207 (40%)"
                   ]
                 }
               ]
@@ -1648,13 +1205,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FAF3D1"
+                    "Yellow/yellow-05 · #FAF3D1"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#947100 · 50%"
+                    "YellowVivid/yellow-vivid-50 · #947100 (50%)"
                   ]
                 }
               ]
@@ -1671,13 +1228,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#F0F0F0"
+                    "Gray/gray-05 · #F0F0F0"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#345D96 · 20%"
+                    "BlueWarm/blue-warm-60 · #345D96 (20%)"
                   ]
                 }
               ]
@@ -1694,13 +1251,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#EAF4DD"
+                    "Green/green-05 · #EAF4DD"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#607F35 · 50%"
+                    "Green/green-50 · #607F35 (50%)"
                   ]
                 }
               ]
@@ -1717,13 +1274,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF · 10%"
+                    "Pure/pure-0 · #FFFFFF (10%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF · 10%"
+                    "Fundo/fundo (BlueWarm/blue-warm-90) · #13171F (10%)"
                   ]
                 }
               ]
@@ -1740,24 +1297,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#345D96 · 20%"
+                    "BlueWarm/blue-warm-60 · #345D96 (20%)"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · CTAS",
+              "n": "Grupo · CTA",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "CTAS"
+                    "CTA"
                   ]
                 },
                 {
@@ -1780,13 +1337,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 }
               ]
@@ -1803,13 +1360,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#81AEFC"
+                    "BlueWarmVivid/blue-warm-vivid-30 · #81AEFC"
                   ]
                 }
               ]
@@ -1826,13 +1383,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#2670E8"
+                    "BlueWarmVivid/blue-warm-vivid-50 · #2670E8"
                   ]
                 }
               ]
@@ -1849,13 +1406,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Fundo/fundo (Pure/pure-0) · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 }
               ]
@@ -1872,13 +1429,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#155BCB"
+                    "BlueWarmVivid/blue-warm-vivid-60 · #155BCB"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
@@ -1912,13 +1469,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#13171F"
+                    "BlueWarm/blue-warm-90 · #13171F"
                   ]
                 }
               ]
@@ -1935,13 +1492,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
@@ -1958,24 +1515,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#1351B4"
+                    "BlueWarmVivid/blue-warm-vivid-70 · #1351B4"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · ÍCONES",
+              "n": "Grupo · ICON",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "ÍCONES"
+                    "ICON"
                   ]
                 },
                 {
@@ -1998,13 +1555,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Fundo/fundo (BlueWarm/blue-warm-90) · #13171F"
                   ]
                 }
               ]
@@ -2021,13 +1578,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Valor direto · #FFFFFF"
                   ]
                 }
               ]
@@ -2044,30 +1601,30 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#1351B4"
+                    "BlueWarmVivid/blue-warm-vivid-70 · #1351B4"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · FUNDOS",
+              "n": "Grupo · FUNDO",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "FUNDOS"
+                    "FUNDO"
                   ]
                 },
                 {
                   "n": "Célula 2",
                   "k": [
-                    "01 TOKENS"
+                    "01 TOKEN"
                   ]
                 }
               ]
@@ -2084,30 +1641,30 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#13171F"
+                    "BlueWarm/blue-warm-90 · #13171F"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · SOMBRAS",
+              "n": "Grupo · SOMBRA",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "SOMBRAS"
+                    "SOMBRA"
                   ]
                 },
                 {
                   "n": "Célula 2",
                   "k": [
-                    "01 TOKENS"
+                    "01 TOKEN"
                   ]
                 }
               ]
@@ -2124,24 +1681,24 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#333333 · 16%"
+                    "Valor direto · #333333 (16%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#DCDCDC · 5%"
+                    "Valor direto · #DCDCDC (5%)"
                   ]
                 }
               ]
             },
             {
-              "n": "Grupo · ELEMENTOS ESPECIAIS",
+              "n": "Grupo · ESPECIAIS",
               "k": [
                 {
                   "n": "Célula 1",
                   "k": [
-                    "ELEMENTOS ESPECIAIS"
+                    "ESPECIAIS"
                   ]
                 },
                 {
@@ -2164,13 +1721,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#1351B4"
+                    "BlueWarmVivid/blue-warm-vivid-70 · #1351B4"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#0B1A4B"
+                    "Header · #0B1A4B"
                   ]
                 }
               ]
@@ -2187,13 +1744,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#F5F6F7"
+                    "GrayCool/gray-cool-03 · #F5F6F7"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#13171F"
+                    "BlueWarm/blue-warm-90 · #13171F"
                   ]
                 }
               ]
@@ -2210,13 +1767,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#030915"
+                    "BlueWarmVivid/Blue-warm-vivid-95 · #030915"
                   ]
                 }
               ]
@@ -2233,13 +1790,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#EDF5FF"
+                    "BlueWarmVivid/blue-warm-vivid-05 · #EDF5FF"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#13171F"
+                    "BlueWarm/blue-warm-90 · #13171F"
                   ]
                 }
               ]
@@ -2256,13 +1813,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#FFFFFF · 0%"
+                    "Valor direto · #FFFFFF (0%)"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#1351B4"
+                    "BlueWarmVivid/blue-warm-vivid-70 · #1351B4"
                   ]
                 }
               ]
@@ -2279,13 +1836,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#0B1A4B"
+                    "Valor direto · #0B1A4B"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#0B1A4B"
+                    "Valor direto · #0B1A4B"
                   ]
                 }
               ]
@@ -2302,7 +1859,7 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "02 TOKENS"
+                    "04 TOKENS"
                   ]
                 }
               ]
@@ -2319,13 +1876,59 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#C2850C"
+                    "Valor direto · #C2850C"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFBE2E"
+                    "Valor direto · #FFBE2E"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Estados/hover/opacidade",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Estados/hover/opacidade"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "Opacidade · 16%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Opacidade · 30%"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "Linha · Estados/pressionado/opacidade",
+              "k": [
+                {
+                  "n": "Célula 1",
+                  "k": [
+                    "Estados/pressionado/opacidade"
+                  ]
+                },
+                {
+                  "n": "Célula 2",
+                  "k": [
+                    "Opacidade · 45%"
+                  ]
+                },
+                {
+                  "n": "Célula 3",
+                  "k": [
+                    "Opacidade · 65%"
                   ]
                 }
               ]
@@ -2342,13 +1945,13 @@
                 {
                   "n": "Célula 2",
                   "k": [
-                    "#071D41"
+                    "BlueWarmVivid/blue-warm-vivid-90 · #071D41"
                   ]
                 },
                 {
                   "n": "Célula 3",
                   "k": [
-                    "#FFFFFF"
+                    "Pure/pure-0 · #FFFFFF"
                   ]
                 }
               ]
@@ -2358,128 +1961,7 @@
         {
           "n": "Bloco editorial",
           "k": [
-            "03 / CORES DE ORIGEM",
-            "Paleta-base GOV.BR",
-            "Valores de referência que aparecem na biblioteca de cores do arquivo. "
-          ]
-        },
-        {
-          "n": "Conjunto de cards · intervalo 16",
-          "k": [
-            {
-              "n": "Linha de conteúdo 16",
-              "k": [
-                {
-                  "n": "Cor de origem · blue-warm-vivid-50",
-                  "k": [
-                    "blue-warm-vivid-50",
-                    "#2670E8"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · blue-warm-vivid-60",
-                  "k": [
-                    "blue-warm-vivid-60",
-                    "#155BCB"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · blue-warm-vivid-70",
-                  "k": [
-                    "blue-warm-vivid-70",
-                    "#1351B4"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · blue-warm-vivid-80",
-                  "k": [
-                    "blue-warm-vivid-80",
-                    "#0C326F"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · blue-warm-vivid-90",
-                  "k": [
-                    "blue-warm-vivid-90",
-                    "#071D41"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · blue-40",
-                  "k": [
-                    "blue-40",
-                    "#4F97D1"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · blue-60",
-                  "k": [
-                    "blue-60",
-                    "#2C608A"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha de conteúdo 17",
-              "k": [
-                {
-                  "n": "Cor de origem · green-50",
-                  "k": [
-                    "green-50",
-                    "#607F35"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · green-60",
-                  "k": [
-                    "green-60",
-                    "#4C6424"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · gray-cool-10",
-                  "k": [
-                    "gray-cool-10",
-                    "#DFE1E2"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · gray-cool-20",
-                  "k": [
-                    "gray-cool-20",
-                    "#C6CACE"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · gray-cool-70",
-                  "k": [
-                    "gray-cool-70",
-                    "#3D4551"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · pure-0",
-                  "k": [
-                    "pure-0",
-                    "#FFFFFF"
-                  ]
-                },
-                {
-                  "n": "Cor de origem · pure-100",
-                  "k": [
-                    "pure-100",
-                    "#000000"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "04 / USO E VALIDAÇÃO",
+            "03 / USO E VALIDAÇÃO",
             "Cor precisa funcionar em contexto",
             "A amostra isolada ajuda a identificar o valor; a validação acontece com o par real de texto e fundo, em cada tema e estado."
           ]
@@ -2521,6 +2003,7 @@
         {
           "n": "Bloco editorial",
           "k": [
+            "DESIGN SYSTEM BBSIA  /  TIPOGRAFIA",
             "04 · Tipografia",
             "Rawline é a família tipográfica dos estilos locais. A escala de tamanhos e entrelinhas se adapta aos modos de responsividade definidos no arquivo.",
             "RAWLINE",
@@ -3170,135 +2653,6 @@
               ]
             }
           ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "03 / COMPORTAMENTO RESPONSIVO",
-            "Adapte pela tarefa e pelo espaço disponível",
-            "Orientações propostas para validar com produto e engenharia; não representam regras já comprovadas no código."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 18",
-          "k": [
-            {
-              "n": "Regra · reflow",
-              "k": [
-                "PROPOSTA 01",
-                "Reflow antes de reduzir",
-                "Empilhar colunas e controles quando o conteúdo perder legibilidade. Evitar esconder informação essencial ou exigir rolagem horizontal para leitura."
-              ]
-            },
-            {
-              "n": "Regra · largura fluida",
-              "k": [
-                "PROPOSTA 02",
-                "Usar limites claros",
-                "Confirmar quais larguras são fixed, hug ou fill. Cards devem respeitar a largura útil e crescer ou reduzir sem cortar texto, ações ou metadados."
-              ]
-            },
-            {
-              "n": "Regra · sequência",
-              "k": [
-                "PROPOSTA 03",
-                "Preservar hierarquia",
-                "Manter a sequência de leitura, a prioridade da busca e os nomes dos controles ao reorganizar navegação, filtros, paginação e cards."
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "04 / MATRIZ DE VALIDAÇÃO",
-            "Teste em larguras intermediárias",
-            "Os pontos intermediários são checkpoints de teste, não breakpoints oficiais do BBSIA. Ajustar a matriz após confirmar os valores implementados."
-          ]
-        },
-        {
-          "n": "Conjunto de cards · intervalo 16",
-          "k": [
-            {
-              "n": "Linha de conteúdo 22",
-              "k": [
-                {
-                  "n": "Checkpoint 320 px",
-                  "k": [
-                    "REFLOW WCAG",
-                    "320 px",
-                    "Conferir leitura e funcionalidade sem rolagem bidimensional para conteúdo comum."
-                  ]
-                },
-                {
-                  "n": "Checkpoint 420 px",
-                  "k": [
-                    "MODO MOBILE OBSERVADO",
-                    "420 px",
-                    "Validar padding de 24 px, área útil calculada de 372 px e largura dos componentes."
-                  ]
-                }
-              ]
-            },
-            {
-              "n": "Linha de conteúdo 23",
-              "k": [
-                {
-                  "n": "Checkpoint 768 px",
-                  "k": [
-                    "CHECKPOINT PROPOSTO",
-                    "768 px",
-                    "Observar transição entre composições compactas e médias; registrar quando colunas e filtros mudam."
-                  ]
-                },
-                {
-                  "n": "Checkpoint 1280 px",
-                  "k": [
-                    "MODO DESKTOP OBSERVADO",
-                    "1280 px",
-                    "Validar canvas, padding lateral de 64 px, composição de cards e limites de linha."
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "05 / HANDOFF E REFERÊNCIAS",
-            "O que precisa estar definido",
-            "Separar medidas de design, constraints do componente e breakpoints de implementação."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 27",
-          "k": [
-            {
-              "n": "Handoff · BREAKPOINTS",
-              "k": [
-                "BREAKPOINTS",
-                "Confirmar ",
-                "Faixas e condições exatas de mudança do layout; unidade viewport e regra de inclusão."
-              ]
-            },
-            {
-              "n": "Handoff · CONSTRAINTS",
-              "k": [
-                "CONSTRAINTS",
-                "Confirmar ",
-                "Larguras fixed/hug/fill, min/max, wrap e comportamento de conteúdos longos."
-              ]
-            },
-            {
-              "n": "Handoff · MOBILE",
-              "k": [
-                "MOBILE",
-                "Confirmar ",
-                "Estado de filtros, navegação, paginação, foco, ordem de leitura e ausência de overflow."
-              ]
-            }
-          ]
         }
       ]
     },
@@ -3308,6 +2662,7 @@
         {
           "n": "Bloco editorial",
           "k": [
+            "DESIGN SYSTEM BBSIA  /  COMPONENTES",
             "06 · Componentes BBSIA em Light e Dark",
             "Amostras das bibliotecas BBSIA em Light e Dark, com componentes vinculados aos tokens e às instâncias de origem."
           ]
@@ -3331,6 +2686,9 @@
                             "LIGHT",
                             {
                               "n": "Botão · estado habilitado · Light",
+                              "inst": "10372:8102",
+                              "w": 142,
+                              "h": 36,
                               "k": [
                                 "Button"
                               ]
@@ -3343,6 +2701,9 @@
                             "DARK",
                             {
                               "n": "Botão · estado habilitado · Dark",
+                              "inst": "10372:8106",
+                              "w": 142,
+                              "h": 36,
                               "k": [
                                 "Button"
                               ]
@@ -3366,18 +2727,11 @@
                             "LIGHT",
                             {
                               "n": "Ação de filtro · padrão · Light",
+                              "inst": "10372:8114",
+                              "w": 177,
+                              "h": 44,
                               "k": [
-                                {
-                                  "n": "Frame 2147241160",
-                                  "k": [
-                                    {
-                                      "n": "Filtros / Limpar filtros",
-                                      "k": [
-                                        "Limpar Filtros"
-                                      ]
-                                    }
-                                  ]
-                                }
+                                "Limpar Filtros"
                               ]
                             }
                           ]
@@ -3388,18 +2742,11 @@
                             "DARK",
                             {
                               "n": "Ação de filtro · padrão · Dark",
+                              "inst": "10372:8118",
+                              "w": 177,
+                              "h": 44,
                               "k": [
-                                {
-                                  "n": "Frame 2147241160",
-                                  "k": [
-                                    {
-                                      "n": "Filtros / Limpar filtros",
-                                      "k": [
-                                        "Limpar Filtros"
-                                      ]
-                                    }
-                                  ]
-                                }
+                                "Limpar Filtros"
                               ]
                             }
                           ]
@@ -3426,19 +2773,12 @@
                             "LIGHT",
                             {
                               "n": "Chip de status · piloto · Light",
+                              "inst": "10372:8127",
+                              "w": 69,
+                              "h": 21,
                               "k": [
-                                {
-                                  "n": "Frame 635305",
-                                  "k": [
-                                    "circle"
-                                  ]
-                                },
-                                {
-                                  "n": "Frame 122",
-                                  "k": [
-                                    "Piloto"
-                                  ]
-                                }
+                                "circle",
+                                "Piloto"
                               ]
                             }
                           ]
@@ -3449,19 +2789,12 @@
                             "DARK",
                             {
                               "n": "Chip de status · piloto · Dark",
+                              "inst": "10372:8131",
+                              "w": 69,
+                              "h": 21,
                               "k": [
-                                {
-                                  "n": "Frame 635305",
-                                  "k": [
-                                    "circle"
-                                  ]
-                                },
-                                {
-                                  "n": "Frame 122",
-                                  "k": [
-                                    "Piloto"
-                                  ]
-                                }
+                                "circle",
+                                "Piloto"
                               ]
                             }
                           ]
@@ -3483,19 +2816,12 @@
                             "LIGHT",
                             {
                               "n": "Menu · soluções · Light",
+                              "inst": "10372:8139",
+                              "w": 129,
+                              "h": 31,
                               "k": [
-                                {
-                                  "n": "Menu- título",
-                                  "k": [
-                                    {
-                                      "n": "Frame 3",
-                                      "k": [
-                                        "Soluções",
-                                        "chevron-down"
-                                      ]
-                                    }
-                                  ]
-                                }
+                                "Soluções",
+                                "chevron-down"
                               ]
                             }
                           ]
@@ -3506,19 +2832,12 @@
                             "DARK",
                             {
                               "n": "Menu · soluções · Dark",
+                              "inst": "10372:8143",
+                              "w": 126,
+                              "h": 31,
                               "k": [
-                                {
-                                  "n": "Menu- título",
-                                  "k": [
-                                    {
-                                      "n": "Frame 3",
-                                      "k": [
-                                        "Soluções",
-                                        "chevron-down"
-                                      ]
-                                    }
-                                  ]
-                                }
+                                "Soluções",
+                                "chevron-down"
                               ]
                             }
                           ]
@@ -3542,29 +2861,12 @@
                         "LIGHT",
                         {
                           "n": "Card · solução · Light",
+                          "inst": "10372:8151",
+                          "w": 511,
+                          "h": 142,
                           "k": [
-                            {
-                              "n": "Container",
-                              "k": [
-                                {
-                                  "n": "Container",
-                                  "k": [
-                                    {
-                                      "n": "Text",
-                                      "k": [
-                                        "Solução"
-                                      ]
-                                    },
-                                    {
-                                      "n": "Paragraph",
-                                      "k": [
-                                        "Chatbots inteligentes reduzem o tempo de resposta em até 80% e ampliam a disponibilidade 24/7."
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
+                            "Solução",
+                            "Chatbots inteligentes reduzem o tempo de resposta em até 80% e ampliam a disponibilidade 24/7."
                           ]
                         }
                       ]
@@ -3575,29 +2877,12 @@
                         "DARK",
                         {
                           "n": "Card · solução · Dark",
+                          "inst": "10372:8155",
+                          "w": 511,
+                          "h": 142,
                           "k": [
-                            {
-                              "n": "Container",
-                              "k": [
-                                {
-                                  "n": "Container",
-                                  "k": [
-                                    {
-                                      "n": "Text",
-                                      "k": [
-                                        "Solução"
-                                      ]
-                                    },
-                                    {
-                                      "n": "Paragraph",
-                                      "k": [
-                                        "Chatbots inteligentes reduzem o tempo de resposta em até 80% e ampliam a disponibilidade 24/7."
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
+                            "Solução",
+                            "Chatbots inteligentes reduzem o tempo de resposta em até 80% e ampliam a disponibilidade 24/7."
                           ]
                         }
                       ]
@@ -3612,46 +2897,13 @@
                 "Banner compacto  /  LIGHT",
                 {
                   "n": "Banner compacto · Light",
+                  "inst": "10372:8159",
+                  "w": 1128,
+                  "h": 197,
                   "k": [
-                    {
-                      "n": "Banner 3 - compacto",
-                      "k": [
-                        {
-                          "n": "ChatGPT Image 18 de set. de 2026, 14_27_43 1",
-                          "mockup": "I10058:23388;6308:144509",
-                          "w": 477,
-                          "h": 193
-                        },
-                        {
-                          "n": "Frame 2147240968",
-                          "k": [
-                            {
-                              "n": "Frame 2147240966",
-                              "k": [
-                                {
-                                  "n": "Frame 2147241283",
-                                  "k": [
-                                    "Soluções Reutilizáveis",
-                                    "Chatbots & Assistentes"
-                                  ]
-                                },
-                                {
-                                  "n": "Frame 2147240964",
-                                  "k": [
-                                    {
-                                      "n": "Paragraph",
-                                      "k": [
-                                        "Conheça soluções de inteligência artificial em destaque, desenvolvidas para apoiar diferentes áreas, otimizar processos e ampliar o impacto da tecnologia no setor público."
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
+                    "Soluções Reutilizáveis",
+                    "Chatbots & Assistentes",
+                    "Conheça soluções de inteligência artificial em destaque, desenvolvidas para apoiar diferentes áreas, otimizar processos e ampliar o impacto da tecnologia no setor público."
                   ]
                 }
               ]
@@ -3662,46 +2914,13 @@
                 "Banner compacto  /  DARK",
                 {
                   "n": "Banner compacto · Dark",
+                  "inst": "10372:8163",
+                  "w": 1128,
+                  "h": 197,
                   "k": [
-                    {
-                      "n": "Banner 3 - compacto",
-                      "k": [
-                        {
-                          "n": "ChatGPT Image 18 de set. de 2026, 14_27_43 1",
-                          "mockup": "I10058:23392;6308:144509",
-                          "w": 477,
-                          "h": 193
-                        },
-                        {
-                          "n": "Frame 2147240968",
-                          "k": [
-                            {
-                              "n": "Frame 2147240966",
-                              "k": [
-                                {
-                                  "n": "Frame 2147241283",
-                                  "k": [
-                                    "Soluções Reutilizáveis",
-                                    "Chatbots & Assistentes"
-                                  ]
-                                },
-                                {
-                                  "n": "Frame 2147240964",
-                                  "k": [
-                                    {
-                                      "n": "Paragraph",
-                                      "k": [
-                                        "Conheça soluções de inteligência artificial em destaque, desenvolvidas para apoiar diferentes áreas, otimizar processos e ampliar o impacto da tecnologia no setor público."
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
+                    "Soluções Reutilizáveis",
+                    "Chatbots & Assistentes",
+                    "Conheça soluções de inteligência artificial em destaque, desenvolvidas para apoiar diferentes áreas, otimizar processos e ampliar o impacto da tecnologia no setor público."
                   ]
                 }
               ]
@@ -3712,106 +2931,19 @@
                 "Header /  LIGHT",
                 {
                   "n": "Cabeçalho principal · Light",
+                  "inst": "10372:8167",
+                  "w": 1216,
+                  "h": 74,
                   "k": [
-                    {
-                      "n": "Frame 120",
-                      "k": [
-                        {
-                          "n": "Frame 635311",
-                          "k": [
-                            {
-                              "n": "Frame 119",
-                              "k": [
-                                "Banco Brasileiro de Soluções em IA"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "n": "Frame 635281",
-                          "k": [
-                            {
-                              "n": "Frame 635313",
-                              "k": [
-                                "Início"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635315",
-                              "k": [
-                                "Soluções"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635314",
-                              "k": [
-                                "Recursos"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635316",
-                              "k": [
-                                "Dados"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635317",
-                              "k": [
-                                "Modelos"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "n": "Frame 635280",
-                          "k": [
-                            {
-                              "n": "Frame 77",
-                              "k": [
-                                {
-                                  "n": "funcionalidades",
-                                  "k": [
-                                    {
-                                      "n": "button",
-                                      "k": [
-                                        {
-                                          "n": "icon",
-                                          "k": [
-                                            "Adjust"
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "n": "Botão / CTA contextual",
-                              "k": [
-                                {
-                                  "n": "Frame 2147240984",
-                                  "k": [
-                                    "Submeter solução"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "n": "Botão / CTA contextual",
-                              "k": [
-                                {
-                                  "n": "Frame 2147240984",
-                                  "k": [
-                                    "Seja voluntário (a)"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
+                    "Banco Brasileiro de Soluções em IA",
+                    "Início",
+                    "Soluções",
+                    "Recursos",
+                    "Dados",
+                    "Modelos",
+                    "Adjust",
+                    "Submeter solução",
+                    "Seja voluntário (a)"
                   ]
                 }
               ]
@@ -3822,106 +2954,19 @@
                 "Cabeçalho principal  /  DARK",
                 {
                   "n": "Cabeçalho principal · Dark",
+                  "inst": "10372:8171",
+                  "w": 1216,
+                  "h": 74,
                   "k": [
-                    {
-                      "n": "Frame 120",
-                      "k": [
-                        {
-                          "n": "Frame 635311",
-                          "k": [
-                            {
-                              "n": "Frame 119",
-                              "k": [
-                                "Banco Brasileiro de Soluções em IA"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "n": "Frame 635281",
-                          "k": [
-                            {
-                              "n": "Frame 635313",
-                              "k": [
-                                "Início"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635315",
-                              "k": [
-                                "Soluções"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635314",
-                              "k": [
-                                "Recursos"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635316",
-                              "k": [
-                                "Dados"
-                              ]
-                            },
-                            {
-                              "n": "Frame 635317",
-                              "k": [
-                                "Modelos"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "n": "Frame 635280",
-                          "k": [
-                            {
-                              "n": "Frame 77",
-                              "k": [
-                                {
-                                  "n": "funcionalidades",
-                                  "k": [
-                                    {
-                                      "n": "button",
-                                      "k": [
-                                        {
-                                          "n": "icon",
-                                          "k": [
-                                            "Adjust"
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "n": "Botão / CTA contextual",
-                              "k": [
-                                {
-                                  "n": "Frame 2147240984",
-                                  "k": [
-                                    "Submeter solução"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "n": "Botão / CTA contextual",
-                              "k": [
-                                {
-                                  "n": "Frame 2147240984",
-                                  "k": [
-                                    "Seja voluntário (a)"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
+                    "Banco Brasileiro de Soluções em IA",
+                    "Início",
+                    "Soluções",
+                    "Recursos",
+                    "Dados",
+                    "Modelos",
+                    "Adjust",
+                    "Submeter solução",
+                    "Seja voluntário (a)"
                   ]
                 }
               ]
@@ -3932,86 +2977,27 @@
                 {
                   "n": "Amostra · ícone Light",
                   "k": [
-                    "ÍCONE LINEAR  /  LIGHT"
+                    "ÍCONE LINEAR  /  LIGHT",
+                    {
+                      "n": "Ícone de linha · 24 px · Light",
+                      "inst": "10372:8176",
+                      "w": 24,
+                      "h": 24
+                    }
                   ]
                 },
                 {
                   "n": "Amostra · ícone Dark",
                   "k": [
-                    "ÍCONE LINEAR  /  DARK"
+                    "ÍCONE LINEAR  /  DARK",
+                    {
+                      "n": "Ícone de linha · 24 px · Dark",
+                      "inst": "10372:8180",
+                      "w": 24,
+                      "h": 24
+                    }
                   ]
                 }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "n": "07 · Estados, acessibilidade e conteúdo",
-      "k": [
-        {
-          "n": "Bloco editorial",
-          "k": [
-            "07 · Estados, acessibilidade e conteúdo",
-            "A auditoria localiza 49 cores semânticas Light/Dark, 2 tokens de opacidade e 6 strings de conteúdo; também inclui 10 variáveis de scrollbar e 12 chaves na coleção de strings de erro. Contraste e comportamento exigem validação nas superfícies finais."
-          ]
-        },
-        {
-          "n": "Linha estado Foco",
-          "k": [
-            "Foco",
-            "#C2850C Light · #FFBE2E Dark",
-            "Foco visível para teclado; avaliar sobre superfícies e contornos adjacentes."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 4",
-          "k": [
-            "Hover",
-            "16% Light · 30% Dark",
-            "Não depender só da cor; preservar rótulo, affordance e estabilidade."
-          ]
-        },
-        {
-          "n": "Linha estado Pressionado",
-          "k": [
-            "Pressionado",
-            "45% Light · 65% Dark",
-            "Feedback imediato sem deslocar conteúdo nem perder leitura."
-          ]
-        },
-        {
-          "n": "Linha de conteúdo 6",
-          "k": [
-            "Disabled",
-            "Estados disponíveis em botões, filtros e campos",
-            "Mostrar indisponibilidade sem apagar o rótulo e indicar como recuperar."
-          ]
-        },
-        {
-          "n": "Checklist acessibilidade",
-          "k": [
-            "VALIDAR EM AMBOS OS TEMAS",
-            "Contraste de texto, foco e ícones · navegação por teclado · nome acessível para ícones funcionais · área de toque · zoom e reflow · estado não comunicado só por cor · erros com instrução de correção."
-          ]
-        },
-        "Há propriedades genéricas ou inconsistentes em algumas famílias (ex.: “Variante 2”, “Carrousel”). Padronizar nomes semânticos de tema, estado, tamanho, seleção, expansão, orientação e dispositivo após verificar referências e dependências.",
-        {
-          "n": "Linha de conteúdo 9",
-          "k": [
-            {
-              "n": "Scrollbar inventory · card",
-              "k": [
-                "SCROLLBAR · 10 VARIÁVEIS / 4 MODOS",
-                "Interativa e thumb mínimo: 44 px · visual: 6 px\nThumb vertical (Base / Desktop / Tablet / Mobile): 88 / 132 / 196 / 196 px\nThumb horizontal: 88 / 943 / 297 / 55 px\nMínimo vertical: 176 / 220 / 284 / 284 px\nMínimo horizontal: 176 / 1031 / 385 / 143 px\nFoco: 2 px · cores #526680 (default) / #BCC5D1 (disabled)"
-              ]
-            },
-            {
-              "n": "Content variables · card",
-              "k": [
-                "CONTEÚDO · 18 VARIÁVEIS STRING",
-                "Light/Dark: 6 campos de conteúdo do card de solução (número, título, descrição, órgão, desafio e tags); os valores são iguais nos dois modos.\n\nA coleção “Strings da página de erro” contém 12 chaves, incluindo código 404 e textos de erro, mas também campos de card. Revisar organização, nomes e responsabilidade da coleção."
               ]
             }
           ]

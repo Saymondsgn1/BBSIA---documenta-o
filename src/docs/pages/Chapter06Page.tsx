@@ -12,26 +12,13 @@ import {
   ChapterHero,
   ChapterNavFooter,
 } from '../components/DocsBlocks.tsx';
-import { ScreenMockupFigure } from '../components/DocsSpecialBlocks.tsx';
 import { ChapterSectionBody } from '../components/ChapterSectionBody.tsx';
+import { LiveCap06Boards } from '../components/LiveCap06Boards.tsx';
 
 interface ChapterPageProps {
   onNavigate: (chapterId: string, sectionId?: string) => void;
   onJumpToSection: (sectionId: string) => void;
 }
-
-const PRANCHA_ASSETS: { key: string; src: string; wide?: boolean }[] = [
-  { key: 'Cabeçalho', src: '/docs-assets/cap06-prancha-cabecalho.png' },
-  { key: 'Botão de ação', src: '/docs-assets/cap06-prancha-botao.png' },
-  { key: 'Busca e filtros', src: '/docs-assets/cap06-prancha-busca.png' },
-  { key: 'Chip de assunto', src: '/docs-assets/cap06-prancha-chip.png' },
-  { key: 'Cartão de resultado', src: '/docs-assets/cap06-prancha-cartao.png' },
-  { key: 'Localização na hierarquia', src: '/docs-assets/cap06-prancha-breadcrumb.png' },
-  { key: 'Paginação', src: '/docs-assets/cap06-prancha-paginacao.png' },
-  { key: 'Ícone de ação', src: '/docs-assets/cap06-prancha-icone.png' },
-  { key: 'Composições próprias e navegação', src: '/docs-assets/cap06-prancha-composicoes.png', wide: true },
-  { key: 'Mudanças de cor entre instâncias correspondentes', src: '/docs-assets/cap06-prancha-cores.png', wide: true },
-];
 
 export const Chapter06Page: React.FC<ChapterPageProps> = ({
   onNavigate,
@@ -101,24 +88,7 @@ export const Chapter06Page: React.FC<ChapterPageProps> = ({
             )}
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-            {PRANCHA_ASSETS.map((item) => {
-              const boardNode = findChild(pranchasNode, item.key);
-              if (!boardNode) return null;
-              const boardStrs = collectLeafStrings(boardNode);
-              const title = boardStrs[0] ?? item.key;
-              const caption = boardStrs.slice(1).join(' · ') || item.key;
-              return (
-                <div key={item.key} className={item.wide ? 'lg:col-span-2' : undefined}>
-                  <ScreenMockupFigure
-                    title={title}
-                    caption={caption}
-                    src={item.src}
-                  />
-                </div>
-              );
-            })}
-          </div>
+          <LiveCap06Boards pranchasNode={pranchasNode} />
         </section>
       )}
 

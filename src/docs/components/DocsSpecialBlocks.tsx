@@ -348,10 +348,10 @@ export const ComponentSpecimens: React.FC<{
   <div className="space-y-4">
     {/* Row 1: Button + Filter */}
     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div className="rounded-[12px] border border-[#DFE1E2] bg-white p-4 space-y-3">
-        <div className="font-rawline font-bold text-[14px] text-[#071D41]">{buttonSpecimen.title}</div>
+      <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-3">
+        <div className="font-rawline font-bold text-[15px] text-[#071D41]">{buttonSpecimen.title}</div>
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-[8px] bg-[#FCFCFC] border border-[#DFE1E2] p-4 space-y-2">
+          <div className="rounded-[8px] bg-white border border-[#DFE1E2] p-4 space-y-2">
             <div className="text-[11px] font-bold text-[#565C65]">{buttonSpecimen.lightLabel}</div>
             <span className="inline-flex items-center justify-center px-5 h-[36px] rounded-[20px] bg-[#155BCB] text-white font-semibold text-[14px]">
               {buttonSpecimen.lightBtn}
@@ -366,10 +366,10 @@ export const ComponentSpecimens: React.FC<{
         </div>
       </div>
 
-      <div className="rounded-[12px] border border-[#DFE1E2] bg-white p-4 space-y-3">
-        <div className="font-rawline font-bold text-[14px] text-[#071D41]">{filterSpecimen.title}</div>
+      <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-3">
+        <div className="font-rawline font-bold text-[15px] text-[#071D41]">{filterSpecimen.title}</div>
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-[8px] bg-[#FCFCFC] border border-[#DFE1E2] p-4 space-y-2">
+          <div className="rounded-[8px] bg-white border border-[#DFE1E2] p-4 space-y-2">
             <div className="text-[11px] font-bold text-[#565C65]">{filterSpecimen.lightLabel}</div>
             <span className="inline-flex items-center justify-center px-4 h-[32px] rounded-[4px] border border-[#155BCB] text-[#155BCB] font-semibold text-[13px]">
               {filterSpecimen.lightBtn}
@@ -387,10 +387,10 @@ export const ComponentSpecimens: React.FC<{
 
     {/* Row 2: Chip + Menu */}
     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div className="rounded-[12px] border border-[#DFE1E2] bg-white p-4 space-y-3">
-        <div className="font-rawline font-bold text-[14px] text-[#071D41]">{chipSpecimen.title}</div>
+      <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-3">
+        <div className="font-rawline font-bold text-[15px] text-[#071D41]">{chipSpecimen.title}</div>
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-[8px] bg-[#FCFCFC] border border-[#DFE1E2] p-4 space-y-2">
+          <div className="rounded-[8px] bg-white border border-[#DFE1E2] p-4 space-y-2">
             <div className="text-[11px] font-bold text-[#565C65]">{chipSpecimen.lightLabel}</div>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#D4E5FF] text-[#155BCB] font-semibold text-[12px]">
               <Circle className="w-2.5 h-2.5 fill-current" />
@@ -407,10 +407,10 @@ export const ComponentSpecimens: React.FC<{
         </div>
       </div>
 
-      <div className="rounded-[12px] border border-[#DFE1E2] bg-white p-4 space-y-3">
-        <div className="font-rawline font-bold text-[14px] text-[#071D41]">{menuSpecimen.title}</div>
+      <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-3">
+        <div className="font-rawline font-bold text-[15px] text-[#071D41]">{menuSpecimen.title}</div>
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-[8px] bg-[#FCFCFC] border border-[#DFE1E2] p-4 space-y-2">
+          <div className="rounded-[8px] bg-white border border-[#DFE1E2] p-4 space-y-2">
             <div className="text-[11px] font-bold text-[#565C65]">{menuSpecimen.lightLabel}</div>
             <span className="inline-flex items-center gap-1.5 text-[#071D41] font-semibold text-[14px]">
               {menuSpecimen.lightText}
@@ -429,10 +429,10 @@ export const ComponentSpecimens: React.FC<{
     </div>
 
     {/* Card specimen */}
-    <div className="rounded-[12px] border border-[#DFE1E2] bg-white p-4 space-y-3">
-      <div className="font-rawline font-bold text-[14px] text-[#071D41]">{cardSpecimen.title}</div>
+    <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-3">
+      <div className="font-rawline font-bold text-[15px] text-[#071D41]">{cardSpecimen.title}</div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="rounded-[10px] bg-[#FCFCFC] border border-[#DFE1E2] p-4 space-y-2">
+        <div className="rounded-[10px] bg-white border border-[#DFE1E2] p-4 space-y-2">
           <div className="text-[11px] font-bold text-[#565C65]">{cardSpecimen.lightLabel}</div>
           <div className="rounded-[10px] bg-white border border-[#C5D4EB] p-4 shadow-sm space-y-2">
             <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#EDF5FF] text-[#155BCB] font-bold text-[11px]">
@@ -453,9 +453,9 @@ export const ComponentSpecimens: React.FC<{
       </div>
     </div>
 
-    {/* Banners Light & Dark (Figma Banner 3 - compacto 10020:3522 / 10020:3526) */}
-    <div className="space-y-4">
-      <div className="rounded-[8px] border border-[#DCE1E6] bg-white p-4 space-y-4">
+    {/* Banners Light & Dark */}
+    <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-4">
+      <div className="rounded-[10px] border border-[#DCE1E6] bg-white p-4 space-y-4">
         <div className="font-rawline text-[12px] font-bold text-[#1351B4]">{bannerLight.label}</div>
         <div className="rounded-[20px] bg-[#EDF5FF] border border-white px-6 sm:px-[40px] py-[24px] flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-start gap-4 flex-1 min-w-0">
@@ -482,7 +482,7 @@ export const ComponentSpecimens: React.FC<{
         </div>
       </div>
 
-      <div className="rounded-[8px] border border-[#DCE1E6] bg-[#13171F] p-4 space-y-4">
+      <div className="rounded-[10px] border border-[#252F3E] bg-[#13171F] p-4 space-y-4">
         <div className="font-rawline text-[12px] font-bold text-[#98AFD2]">{bannerDark.label}</div>
         <div className="rounded-[20px] bg-[#13171F] border border-[#1351B4] px-6 sm:px-[40px] py-[24px] flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-start gap-4 flex-1 min-w-0">
@@ -511,12 +511,12 @@ export const ComponentSpecimens: React.FC<{
     </div>
 
     {/* Headers Light & Dark */}
-    <div className="space-y-3">
+    <div className="rounded-[12px] bg-[#EDF5FF] p-5 space-y-3">
       {[
         { data: headerLight, bg: 'bg-[#1351B4]', wrap: 'bg-white border-[#DFE1E2]', lbl: 'text-[#565C65]' },
         { data: headerDark, bg: 'bg-[#252F3E]', wrap: 'bg-[#13171F] border-[#252F3E]', lbl: 'text-[#C5D4EB]' },
       ].map((h, i) => (
-        <div key={i} className={`rounded-[12px] border p-4 space-y-2 ${h.wrap}`}>
+        <div key={i} className={`rounded-[10px] border p-4 space-y-2 ${h.wrap}`}>
           <div className={`text-[11px] font-bold ${h.lbl}`}>{h.data.label}</div>
           <div className={`rounded-[8px] ${h.bg} text-white px-4 py-3 flex flex-wrap items-center justify-between gap-3`}>
             <div className="flex items-center gap-3">
@@ -542,12 +542,12 @@ export const ComponentSpecimens: React.FC<{
     </div>
 
     {/* Icon labels */}
-    <div className="grid grid-cols-2 gap-4">
-      <div className="rounded-[12px] border border-[#DFE1E2] bg-white p-4 flex items-center justify-between">
+    <div className="rounded-[12px] bg-[#EDF5FF] p-5 grid grid-cols-2 gap-4">
+      <div className="rounded-[10px] border border-[#DFE1E2] bg-white p-4 flex items-center justify-between">
         <span className="text-[12px] font-bold text-[#565C65]">{iconLabels[0]}</span>
         <img src="/assets/icon-search.svg" alt="Ícone linear Light" className="w-6 h-6" />
       </div>
-      <div className="rounded-[12px] border border-[#252F3E] bg-[#13171F] p-4 flex items-center justify-between">
+      <div className="rounded-[10px] border border-[#252F3E] bg-[#13171F] p-4 flex items-center justify-between">
         <span className="text-[12px] font-bold text-[#C5D4EB]">{iconLabels[1]}</span>
         <img src="/assets/icon-search.svg" alt="Ícone linear Dark" className="w-6 h-6 invert brightness-200" />
       </div>

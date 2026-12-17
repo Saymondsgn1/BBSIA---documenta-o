@@ -23,7 +23,7 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
     badges: ['ESSENCIAL', 'OBSERVADO', 'A VALIDAR'],
   },
   'design-system': {
-    desc: 'Fundamentos GOV.BR + BBSIA, 49 tokens semânticos Light/Dark, tipografia Rawline e espécimes.',
+    desc: 'Fundamentos GOV.BR + BBSIA, 51 tokens semânticos Light/Dark, tipografia Rawline e espécimes.',
     badges: ['ESSENCIAL', 'CONSULTA', 'OBSERVADO'],
   },
   'cap-04': {
@@ -31,7 +31,7 @@ const CHAPTER_DESCRIPTIONS: Record<string, { desc: string; badges: string[] }> =
     badges: ['OBSERVADO', 'PROPOSTO', 'A VALIDAR'],
   },
   'cap-06': {
-    desc: 'Referências do GOV.BR V3, adaptações do BBSIA, pranchas comparativas claro/escuro e variantes novas.',
+    desc: 'Pranchas comparativas ao vivo claro/escuro, componentes adaptados, variantes e componentes novos.',
     badges: ['OBSERVADO', 'PROPOSTO'],
   },
 };
