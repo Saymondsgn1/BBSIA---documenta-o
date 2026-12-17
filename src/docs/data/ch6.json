@@ -3488,9 +3488,20 @@
             "O rastreio segue as instâncias visíveis, inclusive as aninhadas, até seus componentes principais. Camadas desanexadas exigem leitura visual; por exemplo, um menu fechado pode usar definições diferentes das do menu expandido.",
             {
               "n": "Araras",
-              "img": "10372:5376",
-              "w": 1344,
-              "h": 53
+              "k": [
+                {
+                  "n": "Área de origem",
+                  "k": [
+                    "Araras"
+                  ]
+                },
+                {
+                  "n": "Uso e referência",
+                  "k": [
+                    "A arara e os personagens identificam temas por meio de cenas e acompanham os títulos nas composições do produto."
+                  ]
+                }
+              ]
             },
             {
               "n": "Biblioteca BBSIA",

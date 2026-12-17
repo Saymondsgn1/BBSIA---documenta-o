@@ -209,22 +209,20 @@ export const ChapterSectionBody: React.FC<{
 
         // 1b. Cap 06 Índice das onze áreas do design system
         if (name === 'Índice das onze áreas do design system' && Array.isArray(node.k)) {
-          const introStrings = node.k.filter((c): c is string => typeof c === 'string');
+          const introStrings = node.k
+            .filter((c): c is string => typeof c === 'string')
+            .filter((s, i) => !(i === 0 && s.trim() === title.trim()));
           const areaNodes = node.k.filter((c) => isNodeObj(c));
           const rows = areaNodes.map((area) => {
             const s = collectLeafStrings(area);
-            const left = [s[0], s[1]].filter(Boolean).join(' · ');
-            const right = s.slice(2).join(' ');
-            return [left, right];
+            return {
+              area: s[0] ?? area.n,
+              desc: s.slice(1).join(' '),
+            };
           });
           return (
             <div key={idx} className="space-y-4">
-              {introStrings[0] && (
-                <h3 className="font-rawline font-bold text-[18px] text-[#071D41]">
-                  {introStrings[0]}
-                </h3>
-              )}
-              {introStrings.slice(1).map((p, pIdx) => (
+              {introStrings.map((p, pIdx) => (
                 <p
                   key={pIdx}
                   className="font-rawline text-[14px] sm:text-[15px] leading-[22px] text-[#3D4551]"
@@ -233,7 +231,21 @@ export const ChapterSectionBody: React.FC<{
                 </p>
               ))}
               {rows.length > 0 && (
-                <DocsTable headers={['Área de origem', 'Uso e referência']} rows={rows} />
+                <div className="space-y-3 pt-1">
+                  {rows.map((r, rIdx) => (
+                    <div
+                      key={rIdx}
+                      className="rounded-[10px] bg-[#F2F6FC] px-5 sm:px-6 py-4 flex flex-col md:flex-row md:items-center gap-2 md:gap-8"
+                    >
+                      <div className="md:w-[200px] shrink-0 font-rawline font-bold text-[15px] text-[#1351B4]">
+                        {r.area}
+                      </div>
+                      <div className="flex-1 font-rawline text-[14px] leading-[21px] text-[#3D4551]">
+                        {r.desc}
+                      </div>
+                    </div>
+                  ))}
+                </div>
               )}
             </div>
           );

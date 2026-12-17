@@ -1,5 +1,14 @@
 import React from 'react';
-import { Palette, Building2 } from 'lucide-react';
+import {
+  Palette,
+  Building2,
+  Plus,
+  Search,
+  SlidersHorizontal,
+  ChevronDown,
+  LayoutGrid,
+  ListFilter,
+} from 'lucide-react';
 import dsRaw from '../data/ds.json';
 import {
   DocNode,
@@ -26,6 +35,7 @@ import {
   ComponentSpecimens,
 } from '../components/DocsSpecialBlocks.tsx';
 import { ExampleShowcaseCard } from '../components/ExampleShowcaseCard.tsx';
+import { CardRecursoLibreSignExample } from '../components/LiveComponentExamples.tsx';
 import { SeloRow } from '../components/SeloBadge.tsx';
 
 interface DesignSystemPageProps {
@@ -285,58 +295,202 @@ export const DesignSystemPage: React.FC<DesignSystemPageProps> = ({
           {renderBlocoEditorial(s02Blocks[0])}
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {s02Examples.map((ex, i) => (
-              <div
-                key={i}
-                className="rounded-[12px] border border-[#C5D4EB] bg-white p-5 space-y-3 flex flex-col justify-between"
-              >
-                <div className="space-y-1.5">
-                  <div className="font-rawline font-bold text-[11px] tracking-[0.07em] uppercase text-[#155BCB]">
-                    {ex.category}
-                  </div>
-                  <h4 className="font-rawline font-bold text-[18px] text-[#071D41]">
-                    {ex.title}
-                  </h4>
-                  <p className="font-rawline text-[14px] leading-[21px] text-[#3D4551]">
-                    {ex.body}
-                  </p>
-                </div>
+            {s02Examples.map((ex, i) => {
+              const tone =
+                i === 0
+                  ? { wrap: 'bg-[#EDF5FF]', eyebrow: 'text-[#1351B4]' }
+                  : i === 1
+                  ? { wrap: 'bg-[#E9F5EE]', eyebrow: 'text-[#1A6A3E]' }
+                  : i === 2
+                  ? { wrap: 'bg-[#FDF5DC]', eyebrow: 'text-[#8A6100]' }
+                  : { wrap: 'bg-[#F2F4F7]', eyebrow: 'text-[#555E6D]' };
 
-                {ex.visualName?.includes('Botão') && (
-                  <ExampleShowcaseCard centered>
-                    <button
-                      type="button"
-                      onClick={(e) => e.preventDefault()}
-                      className="rounded-full bg-[#155BCB] text-white font-rawline font-semibold text-[14px] px-7 py-2 shadow-xs"
+              return (
+                <div
+                  key={i}
+                  className={`rounded-[16px] ${tone.wrap} p-6 flex flex-col justify-between gap-5`}
+                >
+                  <div className="space-y-1.5">
+                    <div
+                      className={`font-rawline font-bold text-[11px] tracking-[0.07em] uppercase ${tone.eyebrow}`}
                     >
-                      {ex.visualTexts?.[0] ?? 'Próximo'}
-                    </button>
-                  </ExampleShowcaseCard>
-                )}
-
-                {ex.visualName?.includes('Header') && (
-                  <ExampleShowcaseCard centered>
-                    <div className="inline-flex flex-wrap items-center gap-3 rounded-[8px] bg-[#1351B4] px-4 py-2 text-white">
-                      {['Início', 'Soluções'].map((lbl) => (
-                        <span
-                          key={lbl}
-                          className="inline-flex items-center gap-1.5 font-rawline font-semibold text-[13px] px-2.5 py-1 rounded bg-white/10"
-                        >
-                          <Building2 className="w-3.5 h-3.5" />
-                          <span>{lbl}</span>
-                        </span>
-                      ))}
+                      {ex.category}
                     </div>
-                  </ExampleShowcaseCard>
-                )}
-              </div>
-            ))}
+                    <h4 className="font-rawline font-bold text-[18px] text-[#071D41]">
+                      {ex.title}
+                    </h4>
+                    <p className="font-rawline text-[14px] leading-[21px] text-[#3D4551]">
+                      {ex.body}
+                    </p>
+                  </div>
+
+                  {i === 0 && (
+                    <div className="rounded-[12px] bg-white p-6 flex items-center justify-center min-h-[132px]">
+                      <button
+                        type="button"
+                        onClick={(e) => e.preventDefault()}
+                        className="rounded-full bg-[#155BCB] text-white font-rawline font-semibold text-[15px] px-6 py-2.5 inline-flex items-center gap-2 shadow-xs"
+                      >
+                        <span>{ex.visualTexts?.[0] ?? 'Próximo'}</span>
+                        <Plus className="w-4 h-4" />
+                      </button>
+                    </div>
+                  )}
+
+                  {i === 1 && (
+                    <div className="rounded-[12px] bg-white p-4 min-h-[132px] flex items-center">
+                      <div className="w-full space-y-2.5">
+                        <div className="rounded-full border border-[#DFE1E2] bg-white flex items-center overflow-hidden shadow-xs">
+                          <span className="flex-1 min-w-0 truncate px-3.5 py-1.5 font-rawline italic text-[10px] text-[#8D9297]">
+                            Base, API, software público ou tipo de dado...
+                          </span>
+                          <span className="bg-[#155BCB] text-white font-rawline font-bold text-[10px] px-3.5 py-1.5 inline-flex items-center gap-1 shrink-0">
+                            <Search className="w-3 h-3" />
+                            Buscar
+                          </span>
+                        </div>
+
+                        <div className="flex flex-wrap items-center gap-1.5 px-0.5">
+                          {[
+                            'Cases de IA',
+                            'Modelos',
+                            'Prompts',
+                            'APIS',
+                            'Guias',
+                            'Frameworks',
+                            'Eventos',
+                          ].map((chip) => (
+                            <span
+                              key={chip}
+                              className="rounded-full bg-[#EDF5FF] px-2 py-0.5 font-rawline font-bold text-[9px] text-[#155BCB]"
+                            >
+                              {chip}
+                            </span>
+                          ))}
+                        </div>
+
+                        <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <span className="inline-flex items-center gap-1 text-[9px] font-semibold text-[#71767A]">
+                              <SlidersHorizontal className="w-3 h-3 text-[#8D9297]" />
+                              Filtros:
+                            </span>
+                            {[
+                              'Capacidade Técnica',
+                              'Tema Prioritário',
+                              'Fase da Política',
+                              'Maturidade',
+                              'Órgão',
+                            ].map((f) => (
+                              <span
+                                key={f}
+                                className="inline-flex items-center gap-1 rounded-full border border-[#C6CACE] bg-white px-2 py-0.5 text-[9px] font-medium text-[#565C65]"
+                              >
+                                {f}
+                                <ChevronDown className="w-2.5 h-2.5 text-[#8D9297]" />
+                              </span>
+                            ))}
+                          </div>
+                          <div className="flex items-center gap-2 text-[9px]">
+                            <span className="font-bold text-[#155BCB] underline">
+                              Limpar Filtros
+                            </span>
+                            <span className="inline-flex items-center gap-1 text-[#8D9297]">
+                              <LayoutGrid className="w-3 h-3" />
+                              <ListFilter className="w-3 h-3" />
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  {i === 2 && (
+                    <div className="rounded-[12px] bg-[#1351B4] p-4 sm:p-5 flex items-center justify-center">
+                      <CardRecursoLibreSignExample />
+                    </div>
+                  )}
+
+                  {i === 3 && (
+                    <div className="rounded-[12px] bg-white p-4 sm:p-5 space-y-4 flex flex-col items-center justify-center min-h-[180px]">
+                      <div className="w-full rounded-[4px] bg-[#1351B4] text-white px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex items-center gap-1.5 min-w-0">
+                          <img
+                            src="/assets/logo-brand-mark.svg"
+                            alt=""
+                            className="w-4 h-2.5 object-contain shrink-0"
+                          />
+                          <span className="font-rawline text-[8px] font-medium truncate">
+                            Banco Brasileiro de Soluções em IA
+                          </span>
+                        </div>
+                        <div className="flex flex-wrap items-center gap-2 text-[8px] font-semibold">
+                          <span>Início</span>
+                          <span>Soluções</span>
+                          <span>Recursos</span>
+                          <span>Dados</span>
+                          <span>Modelos</span>
+                        </div>
+                        <div className="flex items-center gap-1 shrink-0">
+                          <span className="rounded-full bg-white text-[#1351B4] px-2 py-0.5 text-[8px] font-semibold">
+                            + Submeter solução
+                          </span>
+                          <span className="rounded-full border border-white px-2 py-0.5 text-[8px] font-semibold">
+                            Seja voluntário (a)
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="flex flex-wrap items-center justify-center gap-4">
+                        <span className="inline-flex items-center gap-2 rounded-r-[8px] border-l-[3px] border-[#1351B4] bg-[#EDF5FF] px-4 py-2 font-rawline font-semibold text-[13px] text-[#1351B4]">
+                          <Building2 className="w-4 h-4" />
+                          <span>Início</span>
+                        </span>
+                        <span className="inline-flex items-center gap-2 px-4 py-2 font-rawline font-medium text-[13px] text-[#8D9297]">
+                          <Building2 className="w-4 h-4" />
+                          <span>Soluções</span>
+                        </span>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
 
           {renderBlocoEditorial(s02Blocks[1])}
           <DocsTable headers={s02Matrix.headers} rows={s02Matrix.rows} />
           {renderBlocoEditorial(s02Blocks[2])}
-          <PerspectiveGrid items={s02Rules} cols={3} />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {s02Rules.map((rule, rIdx) => {
+              const rTone =
+                rIdx === 0
+                  ? { wrap: 'bg-[#EDF5FF]', tag: 'text-[#1351B4]' }
+                  : rIdx === 1
+                  ? { wrap: 'bg-[#E9F5EE]', tag: 'text-[#1A6A3E]' }
+                  : { wrap: 'bg-[#F2F4F7]', tag: 'text-[#1351B4]' };
+              return (
+                <div
+                  key={rIdx}
+                  className={`rounded-[12px] ${rTone.wrap} p-5 space-y-2`}
+                >
+                  {rule.category && (
+                    <div
+                      className={`font-rawline font-bold text-[11px] tracking-[0.07em] uppercase ${rTone.tag}`}
+                    >
+                      {rule.category}
+                    </div>
+                  )}
+                  <h4 className="font-rawline font-bold text-[17px] text-[#071D41]">
+                    {rule.title}
+                  </h4>
+                  <p className="font-rawline text-[14px] leading-[21px] text-[#3D4551]">
+                    {rule.body}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
           {s02Refs && (
             <div className="rounded-[10px] border border-[#DFE1E2] bg-[#F8F8F8] px-4 py-3 font-rawline text-[13px] leading-[20px] text-[#565C65]">
               {s02Refs}
